@@ -1,0 +1,5 @@
+# Disk images contain Sierra game data and Apple system files: personal use only, never commit or push them.
+*.po
+*.2mg
+*.hdv
+*.dsk
