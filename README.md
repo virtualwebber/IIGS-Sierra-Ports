@@ -6,8 +6,8 @@ emulator.
 
 | Game | How it works | Where it is | Disk |
 |---|---|---|---|
-| Manhunter 2: San Francisco (1989, AGI) | The DOS game data runs on Sierra's own IIGS AGI interpreter from Manhunter: New York | Boots and plays through. The PC sound is converted to IIGS music. Parked | Unreleased |
-| Space Quest III (1989, SCI) | SCI-IIGS, a new SCI0 interpreter written from scratch in 65816 assembly | Early playable version 0.1: the full opening, then the start of the game in the junk freighter, with walking, typed commands, menus, saved games and AdLib-style music | `SQ3-IIGS.po` |
+| Manhunter 2: San Francisco (1989, AGI) | The DOS game data runs on Sierra's own IIGS AGI interpreter from Manhunter: New York | Boots and plays through. The PC sound is converted to IIGS music. Parked | `ManHunter2-SF-IIGS-v0.1.po` |
+| Space Quest III (1989, SCI) | SCI-IIGS, a new SCI0 interpreter written from scratch in 65816 assembly | Early playable version 0.1: the full opening (with the MT-32 version of the intro music), then the start of the game in the junk freighter, with walking, typed commands, menus, saved games and AdLib-style music | `SQ3-IIGS-v0.1.po` |
 
 ## Manhunter 2: San Francisco
 
@@ -40,6 +40,9 @@ Sierra never made an SCI interpreter for the IIGS, so this one is new: about 22,
 - **Saved games:** save, restore and restart, stored on the ProDOS disk.
 - **Music and sound:** SCI0 music and sound effects, with the AdLib (OPL2) instruments converted to wavetables
   for the IIGS's Ensoniq sound chip.
+- **MT-32 music:** the intro theme plays its Roland MT-32 parts, the richer version, on sampled instruments: each
+  MT-32 instrument the song uses was recorded from an MT-32 emulation, then played back by the Ensoniq chip with
+  its attack, loop, loudness curve and release, 15 voices at once.
 
 Each part was checked against a PC reference model of the original interpreter and against Sierra's DOS
 interpreter, so the game behaves as it does on the PC.
@@ -53,10 +56,11 @@ interpreter, so the game behaves as it does on the PC.
 | ![Space Quest III intro: the scanner scene](images/sq3-scanner-gsplus.png) | ![Space Quest III intro: Roger's escape pod in the junk bay](images/sq3-junkbay-gsplus.png) |
 
 **Status:** early playable version 0.1. The opening and
-the junk freighter play. Pictures take about a second each to draw at 8 MHz, so the opening runs slower than
-on the PC.
+the junk freighter play. Pictures take about 1.2 seconds each to draw at 8 MHz, so the opening runs slower
+than on the PC.
 
-**Next:** the rest of the game room by room, faster drawing, and testing on a real IIGS.
+**Next:** faster drawing and animation, the MT-32 music for the rest of the game, the rest of the game room
+by room, and testing on a real IIGS.
 
 ## Running the disks
 
@@ -79,9 +83,12 @@ Saved games go in the game's folder on the disk.
   MT-32 driver by Tom Lewandowski (Quest Studios). Music by Bob Siebenberg; "Space Quest Theme" by Scott Murphy
   and Mark Crowe. Their [Roland MT-32 Resource Center](https://www.midimusicadventures.com/queststudios/mt32-resource/)
   was also a help.
+- **MT-32 instruments:** sampled from [Munt](https://github.com/munt/munt), the MT-32 emulator, with Sierra's
+  MT-32 start-up taken from Quest Studios' recording above.
 - **Emulator:** development and testing in [GSplus](https://github.com/digarok/gsplus).
 
 ## Legal
 
 This is a personal, non-commercial fan project. Space Quest III and Manhunter 2 belong to their rights holders.
-The disk images contain Sierra's game data and interpreter and Apple's system files. 
+The disk images contain Sierra's game data and interpreter and Apple's system files, and the Space Quest III
+disk also contains instrument samples made from Roland MT-32 ROMs.
