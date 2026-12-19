@@ -7,7 +7,7 @@ emulator.
 | Game | How it works | Where it is | Disk |
 |---|---|---|---|
 | Manhunter 2: San Francisco (1989, AGI) | The DOS game data runs on Sierra's own IIGS AGI interpreter from Manhunter: New York | Boots and plays through. The PC sound is converted to IIGS music. Parked | Unreleased |
-| Space Quest III (1989, SCI) | SCI-IIGS, a new SCI0 interpreter written from scratch in 65816 assembly | The full opening runs, from the Sierra logo through the junk freighter, with AdLib-style music on the Ensoniq chip | Unreleased |
+| Space Quest III (1989, SCI) | SCI-IIGS, a new SCI0 interpreter written from scratch in 65816 assembly | Early playable version 0.1: the full opening, then the start of the game in the junk freighter, with walking, typed commands, menus, saved games and AdLib-style music | `SQ3-IIGS.po` |
 
 ## Manhunter 2: San Francisco
 
@@ -24,19 +24,25 @@ converted to IIGS MIDI sequences played on New York's sampled instruments.
 
 ## Space Quest III: the SCI-IIGS engine
 
-Sierra never made an SCI interpreter for the IIGS, so this one is new: about 15,000 lines of 65816 assembly
+Sierra never made an SCI interpreter for the IIGS, so this one is new: about 22,000 lines of 65816 assembly
 (Merlin 32), aimed at SCI0 games (320×200, 16 colours) on a IIGS running at 8 MHz. It reads the game's original
 `RESOURCE.MAP` and `RESOURCE.00n` files. The engine includes:
 
 - **Resources:** LZW and Huffman decompression.
 - **Pictures:** vector pictures with Sierra's line, fill and brush behaviour.
-- **Sprites:** views, with priority and clipping.
-- **Scripts:** the SCI script interpreter and the kernel calls the intro uses.
-- **Text and windows:** text, fonts and windows.
-- **Music:** SCI0 music, with the AdLib (OPL2) instruments converted to wavetables for the IIGS's Ensoniq
-  sound chip.
+- **Sprites:** views, with priority and clipping, and actors walking around the room.
+- **Scripts:** the SCI script interpreter and the kernel calls the opening and first room use.
+- **Text and windows:** text, fonts and windows, including the About box.
+- **Text parser:** typed commands such as "look at ship", with the game's own vocabulary and grammar.
+- **Input:** the keyboard and the mouse, with a mouse pointer and click to walk.
+- **Menus:** the pull-down menu bar, with IIGS-style shortcuts (for example `<Shift> 5` to save, as in
+  Sierra's own IIGS games).
+- **Saved games:** save, restore and restart, stored on the ProDOS disk.
+- **Music and sound:** SCI0 music and sound effects, with the AdLib (OPL2) instruments converted to wavetables
+  for the IIGS's Ensoniq sound chip.
 
-Each part was checked against a PC reference model of the original interpreter.
+Each part was checked against a PC reference model of the original interpreter and against Sierra's DOS
+interpreter, so the game behaves as it does on the PC.
 
 | Title screen | Junk freighter |
 |---|---|
@@ -46,7 +52,11 @@ Each part was checked against a PC reference model of the original interpreter.
 |---|---|
 | ![Space Quest III intro: the scanner scene](images/sq3-scanner-gsplus.png) | ![Space Quest III intro: Roger's escape pod in the junk bay](images/sq3-junkbay-gsplus.png) |
 
-**Next:** the game itself, which needs the text parser, input, walking and saved games.
+**Status:** early playable version 0.1 (the About box says "Apple IIGS Port version 0.1"). The opening and
+the junk freighter play. Pictures take about a second each to draw at 8 MHz, so the opening runs slower than
+on the PC.
+
+**Next:** the rest of the game room by room, faster drawing, and testing on a real IIGS.
 
 ## Running the disks
 
@@ -56,6 +66,9 @@ Both disks are ProDOS hard-disk images (`.po`) that boot straight into the game.
 2. Mount the disk as slot 7, drive 1. In the config file, that line is `s7d1 = <path to the .po>`.
 3. For Space Quest III, set the speed to 8 MHz (`g_zip_speed_mhz = 8`), like an accelerated IIGS.
 4. Restart the emulated IIGS.
+
+In Space Quest III, press Esc for the menu bar, Enter to skip the opening, and type commands at the prompt.
+Saved games go in the game's folder on the disk.
 
 ## Legal
 
