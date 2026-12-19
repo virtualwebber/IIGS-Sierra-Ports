@@ -52,7 +52,7 @@ interpreter, so the game behaves as it does on the PC.
 |---|---|
 | ![Space Quest III intro: the scanner scene](images/sq3-scanner-gsplus.png) | ![Space Quest III intro: Roger's escape pod in the junk bay](images/sq3-junkbay-gsplus.png) |
 
-**Status:** early playable version 0.1 (the About box says "Apple IIGS Port version 0.1"). The opening and
+**Status:** early playable version 0.1. The opening and
 the junk freighter play. Pictures take about a second each to draw at 8 MHz, so the opening runs slower than
 on the PC.
 
@@ -69,6 +69,17 @@ Both disks are ProDOS hard-disk images (`.po`) that boot straight into the game.
 
 In Space Quest III, press Esc for the menu bar, Enter to skip the opening, and type commands at the prompt.
 Saved games go in the game's folder on the disk.
+
+## Credits and references
+
+- **MT-32 reference:** the Roland MT-32 versions of the Space Quest III music and sound effects are compared using
+  Quest Studios'
+  [complete MIDI soundtracks](https://www.midimusicadventures.com/queststudios/midi-soundtracks/complete-soundtracks/):
+  "Space Quest III: The Pirates Of Pestulon", the MT-32 version recorded directly from the game with Sierra's
+  MT-32 driver by Tom Lewandowski (Quest Studios). Music by Bob Siebenberg; "Space Quest Theme" by Scott Murphy
+  and Mark Crowe. Their [Roland MT-32 Resource Center](https://www.midimusicadventures.com/queststudios/mt32-resource/)
+  was also a help.
+- **Emulator:** development and testing in [GSplus](https://github.com/digarok/gsplus).
 
 ## Legal
 
