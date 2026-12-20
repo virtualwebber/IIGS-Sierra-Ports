@@ -6,15 +6,16 @@ emulator.
 
 | Game | How it works | Where it is | Disk |
 |---|---|---|---|
-| Manhunter 2: San Francisco (1989, AGI) | The DOS game data runs on Sierra's own IIGS AGI interpreter from Manhunter: New York | Boots and plays through. The PC sound is converted to IIGS music. Parked | `ManHunter2-SF-IIGS-v0.1.po` |
-| Space Quest III (1989, SCI) | SCI-IIGS, a new SCI0 interpreter written from scratch in 65816 assembly | Early playable version 0.1: the full opening (with the MT-32 version of the intro music), then the start of the game in the junk freighter, with walking, typed commands, menus, saved games and AdLib-style music | `SQ3-IIGS-v0.1.po` |
+| Manhunter 2: San Francisco (1989, AGI) | The DOS game data runs on Sierra's own IIGS AGI interpreter from Manhunter: New York | Boots and plays through. The PC sound is converted to IIGS music, and the menus show the IIGS keys. Parked | `ManHunter2-SF-IIGS-v0.1.po` |
+| Space Quest III (1989, SCI) | SCI-IIGS, a new SCI0 interpreter written from scratch in 65816 assembly | Early playable version 0.1: the full opening with its MT-32 music and effects, then the junk freighter, with walking, typed commands, menus, AdLib-style music and saved games | `SQ3-IIGS-v0.1.po` |
 
 ## Manhunter 2: San Francisco
 
 Sierra released Manhunter: New York for the IIGS, but not the San Francisco sequel. Sierra's AGI interpreter
 keeps the game data separate from the engine, so the San Francisco DOS data was repacked for the New York
 interpreter: the files were renamed to its game ID, the ID was patched, and the PC's 3-voice sound was
-converted to IIGS MIDI sequences played on New York's sampled instruments.
+converted to IIGS MIDI sequences played on New York's sampled instruments. The menus and help show the IIGS
+keys, as in New York (`<Shift> 5` to save).
 
 ![Manhunter 2: San Francisco title screen on the IIGS](images/mh2-title-gsplus.png)
 
@@ -24,7 +25,7 @@ converted to IIGS MIDI sequences played on New York's sampled instruments.
 
 ## Space Quest III: the SCI-IIGS engine
 
-Sierra never made an SCI interpreter for the IIGS, so this one is new: about 22,000 lines of 65816 assembly
+Sierra never made an SCI interpreter for the IIGS, so this one is new: about 26,000 lines of 65816 assembly
 (Merlin 32), aimed at SCI0 games (320×200, 16 colours) on a IIGS running at 8 MHz. It reads the game's original
 `RESOURCE.MAP` and `RESOURCE.00n` files. The engine includes:
 
@@ -37,12 +38,12 @@ Sierra never made an SCI interpreter for the IIGS, so this one is new: about 22,
 - **Input:** the keyboard and the mouse, with a mouse pointer and click to walk.
 - **Menus:** the pull-down menu bar, with IIGS-style shortcuts (for example `<Shift> 5` to save, as in
   Sierra's own IIGS games).
-- **Saved games:** save, restore and restart, stored on the ProDOS disk.
+- **Saved games:** save, restore and restart, through Apple's standard file dialogs (any folder or disk).
 - **Music and sound:** SCI0 music and sound effects, with the AdLib (OPL2) instruments converted to wavetables
   for the IIGS's Ensoniq sound chip.
-- **MT-32 music:** the intro theme plays its Roland MT-32 parts, the richer version, on sampled instruments: each
-  MT-32 instrument the song uses was recorded from an MT-32 emulation, then played back by the Ensoniq chip with
-  its attack, loop, loudness curve and release, 15 voices at once.
+- **MT-32 music:** the opening's music and effects play their Roland MT-32 parts on instruments sampled from an
+  MT-32 emulation.
+- **Digital sound:** the opening's digitized effect plays alongside the music.
 
 Each part was checked against a PC reference model of the original interpreter and against Sierra's DOS
 interpreter, so the game behaves as it does on the PC.
@@ -59,9 +60,6 @@ interpreter, so the game behaves as it does on the PC.
 the junk freighter play. Pictures take about 1.2 seconds each to draw at 8 MHz, so the opening runs slower
 than on the PC.
 
-**Next:** faster drawing and animation, the MT-32 music for the rest of the game, the rest of the game room
-by room, and testing on a real IIGS.
-
 ## Running the disks
 
 Both disks are ProDOS hard-disk images (`.po`) that boot straight into the game.
@@ -72,7 +70,7 @@ Both disks are ProDOS hard-disk images (`.po`) that boot straight into the game.
 4. Restart the emulated IIGS.
 
 In Space Quest III, press Esc for the menu bar, Enter to skip the opening, and type commands at the prompt.
-Saved games go in the game's folder on the disk.
+Saved games go in the game's folder unless you pick another.
 
 ## Credits and references
 
