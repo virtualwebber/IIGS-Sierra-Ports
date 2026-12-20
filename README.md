@@ -7,7 +7,7 @@ emulator.
 | Game | How it works | Where it is | Disk |
 |---|---|---|---|
 | Manhunter 2: San Francisco (1989, AGI) | The DOS game data runs on Sierra's own IIGS AGI interpreter from Manhunter: New York | Boots and plays through. The PC sound is converted to IIGS music, and the menus show the IIGS keys. Parked | `ManHunter2-SF-IIGS-v0.1.po` |
-| Space Quest III (1989, SCI) | SCI-IIGS, a new SCI0 interpreter written from scratch in 65816 assembly | Early playable version 0.1: the full opening with its MT-32 music and effects, then the junk freighter, with walking, typed commands, menus, AdLib-style music and saved games | `SQ3-IIGS-v0.1.po` |
+| Space Quest III (1989, SCI) | SCI-IIGS, a new SCI0 interpreter written from scratch in 65816 assembly | Early playable version 0.1: the full opening with its MT-32 music and effects, then the junk freighter, with walking, typed commands, menus, music from the AdLib version and saved games | `SQ3-IIGS-v0.1.po` |
 
 ## Manhunter 2: San Francisco
 
