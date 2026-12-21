@@ -1,0 +1,10 @@
+# Manhunter 2: San Francisco (IIGS) changelog
+
+## Unreleased
+
+## 0.1
+
+- Initial release: Manhunter 2's DOS data running on Sierra's own IIGS AGI interpreter (from Manhunter: New York).
+- IIGS sounds: the DOS sounds converted and played with Manhunter: New York's (Manhunter 1's) IIGS instruments.
+- Native IIGS sound effects from Manhunter: New York: its recorded samples for the most used effect and the
+  flying orbs.

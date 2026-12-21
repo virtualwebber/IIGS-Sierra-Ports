@@ -1,27 +1,32 @@
 # Apple IIGS ports of Sierra adventures
 
-Personal fan projects that bring two Sierra On-Line adventure games to the Apple IIGS. Sierra never released
-either game for the IIGS. Both were developed and tested in the [GSplus](https://github.com/digarok/gsplus)
+Personal fan projects that bring Sierra On-Line adventure games to the Apple IIGS. Sierra never released
+these games for the IIGS. They are developed and tested in the [GSplus](https://github.com/digarok/gsplus)
 emulator.
 
 | Game | How it works | Where it is | Disk |
 |---|---|---|---|
-| Manhunter 2: San Francisco (1989, AGI) | The DOS game data runs on Sierra's own IIGS AGI interpreter from Manhunter: New York | Boots and plays through. The PC sound is converted to IIGS music, and the menus show the IIGS keys. Parked | `ManHunter2-SF-IIGS-v0.1.po` |
+| Manhunter 2: San Francisco (1989, AGI) | The DOS game data runs on Sierra's own IIGS AGI interpreter from Manhunter: New York | Version 0.1: boots and plays through. The PC sound is converted to IIGS music, with some of New York's own IIGS sound effects, and the menus show the IIGS keys. Parked | `ManHunter2-SF-IIGS-v0.1.po` |
 | Space Quest III (1989, SCI) | SCI-IIGS, a new SCI0 interpreter written from scratch in 65816 assembly | Early playable version 0.1: the full opening with its MT-32 music and effects, then the junk freighter, with walking, typed commands, menus, music from the AdLib version and saved games | `SQ3-IIGS-v0.1.po` |
+| King's Quest IV (1988, SCI) | The same SCI-IIGS engine | Early version 0.1: boots, the title and the opening play through to Rosella on the beach, with the music from Sierra's own IIGS version | `KQ4-SCI-IIGS-v0.1.po` |
+
+Each game has its own folder: [ManHunter2](ManHunter2), [SpaceQuest3](SpaceQuest3) and
+[KingsQuest4](KingsQuest4), with the disk image, the changelog (`CHANGELOG.md`) and pictures.
 
 ## Manhunter 2: San Francisco
 
 Sierra released Manhunter: New York for the IIGS, but not the San Francisco sequel. Sierra's AGI interpreter
 keeps the game data separate from the engine, so the San Francisco DOS data was repacked for the New York
 interpreter: the files were renamed to its game ID, the ID was patched, and the PC's 3-voice sound was
-converted to IIGS MIDI sequences played on New York's sampled instruments. The menus and help show the IIGS
-keys, as in New York (`<Shift> 5` to save).
+converted to IIGS MIDI sequences played on New York's sampled instruments. Two effects (the most used one and
+the flying orbs) use New York's own recorded IIGS samples. The menus and help show the IIGS keys, as in New
+York (`<Shift> 5` to save).
 
-![Manhunter 2: San Francisco title screen on the IIGS](images/mh2-title-gsplus.png)
+![Manhunter 2: San Francisco title screen on the IIGS](ManHunter2/images/mh2-title-gsplus.png)
 
 | Opening | First street scene |
 |---|---|
-| ![Manhunter 2 opening on the IIGS](images/mh2-opening-gsplus.png) | ![Manhunter 2 street scene on the IIGS](images/mh2-street-gsplus.png) |
+| ![Manhunter 2 opening on the IIGS](ManHunter2/images/mh2-opening-gsplus.png) | ![Manhunter 2 street scene on the IIGS](ManHunter2/images/mh2-street-gsplus.png) |
 
 ## Space Quest III: the SCI-IIGS engine
 
@@ -32,7 +37,7 @@ Sierra never made an SCI interpreter for the IIGS, so this one is new: about 26,
 - **Resources:** LZW and Huffman decompression.
 - **Pictures:** vector pictures with Sierra's line, fill and brush behaviour.
 - **Sprites:** views, with priority and clipping, and actors walking around the room.
-- **Scripts:** the SCI script interpreter and the kernel calls the opening and first room use.
+- **Scripts:** the SCI script interpreter and the kernel calls the games use so far.
 - **Text and windows:** text, fonts and windows, including the About box.
 - **Text parser:** typed commands such as "look at ship", with the game's own vocabulary and grammar.
 - **Input:** the keyboard and the mouse, with a mouse pointer and click to walk.
@@ -50,27 +55,44 @@ interpreter, so the game behaves as it does on the PC.
 
 | Title screen | Junk freighter |
 |---|---|
-| ![Space Quest III title drawn by SCI-IIGS](images/sq3-title-gsplus.png) | ![Space Quest III junk freighter drawn by SCI-IIGS](images/sq3-freighter-gsplus.png) |
+| ![Space Quest III title drawn by SCI-IIGS](SpaceQuest3/images/sq3-title-gsplus.png) | ![Space Quest III junk freighter drawn by SCI-IIGS](SpaceQuest3/images/sq3-freighter-gsplus.png) |
 
 | The scanner | Roger in the junk bay |
 |---|---|
-| ![Space Quest III intro: the scanner scene](images/sq3-scanner-gsplus.png) | ![Space Quest III intro: Roger's escape pod in the junk bay](images/sq3-junkbay-gsplus.png) |
+| ![Space Quest III intro: the scanner scene](SpaceQuest3/images/sq3-scanner-gsplus.png) | ![Space Quest III intro: Roger's escape pod in the junk bay](SpaceQuest3/images/sq3-junkbay-gsplus.png) |
 
-**Status:** early playable version 0.1. The opening and
-the junk freighter play. Pictures take about 1.2 seconds each to draw at 8 MHz, so the opening runs slower
-than on the PC.
+**Status:** early playable version 0.1. The opening and the junk freighter play. Pictures take about 1.2 seconds
+each to draw at 8 MHz, so the opening runs slower than on the PC.
+
+## King's Quest IV
+
+King's Quest IV: The Perils of Rosella runs on the same SCI-IIGS engine as Space Quest III, from the DOS game's
+own resource files. The copy-protection question is skipped, and saving and restoring use Apple's standard file
+dialogs, as in Space Quest III. The music is Sierra's own IIGS version of King's Quest IV (the AGI one), played
+the way that version's interpreter and Apple's Note Synthesizer play it.
+
+| Title screen | The throne room |
+|---|---|
+| ![King's Quest IV title drawn by SCI-IIGS](KingsQuest4/images/kq4-title-gsplus.png) | ![King's Quest IV opening: the throne room](KingsQuest4/images/kq4-opening-gsplus.png) |
+
+| King Graham's bedside | Rosella on the beach |
+|---|---|
+| ![King's Quest IV opening: King Graham's bedside](KingsQuest4/images/kq4-bedside-gsplus.png) | ![King's Quest IV: Rosella on the beach in Tamir](KingsQuest4/images/kq4-beach-gsplus.png) |
+
+**Status:** early version 0.1. The game boots and the opening plays through to Rosella on the beach, with Sierra's
+IIGS music.
 
 ## Running the disks
 
-Both disks are ProDOS hard-disk images (`.po`) that boot straight into the game.
+The disks are ProDOS hard-disk images (`.po`) that boot straight into the game.
 
 1. In GSplus, open the configuration menu (F4) and set a ROM 03 file you own.
 2. Mount the disk as slot 7, drive 1. In the config file, that line is `s7d1 = <path to the .po>`.
-3. For Space Quest III, set the speed to 8 MHz (`g_zip_speed_mhz = 8`), like an accelerated IIGS.
+3. For Space Quest III and King's Quest IV, set the speed to 8 MHz (`g_zip_speed_mhz = 8`), like an accelerated IIGS.
 4. Restart the emulated IIGS.
 
-In Space Quest III, press Esc for the menu bar, Enter to skip the opening, and type commands at the prompt.
-Saved games go in the game's folder unless you pick another.
+In Space Quest III and King's Quest IV, press Esc for the menu bar and type commands at the prompt; in Space
+Quest III, Enter skips the opening. Saved games go in the game's folder unless you pick another.
 
 ## Credits and references
 
@@ -87,6 +109,6 @@ Saved games go in the game's folder unless you pick another.
 
 ## Legal
 
-This is a personal, non-commercial fan project. Space Quest III and Manhunter 2 belong to their rights holders.
+This is a personal, non-commercial fan project. Space Quest III, King's Quest IV and Manhunter 2 belong to their rights holders.
 The disk images contain Sierra's game data and interpreter and Apple's system files, and the Space Quest III
 disk also contains instrument samples made from Roland MT-32 ROMs.
