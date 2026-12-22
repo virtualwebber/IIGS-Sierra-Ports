@@ -1,5 +1,11 @@
 # King's Quest IV (IIGS) changelog
 
+## 0.2
+
+- New: looking at an inventory item now shows a description under its name and picture, taken from Sierra's IIGS (AGI) King's Quest IV (Sierra's SCI version shows none).
+- Skin is a little lighter (`$F55` to `$F76`) and brown a little darker (`$A50` to `$940`), so they no longer look alike and clash; the other 14 colours are unchanged.
+- Characters behind a text box (or a menu) no longer vanish when it closes: they are drawn again, as Sierra's interpreter does.
+
 ## 0.1
 
 - Music is now Sierra's own IIGS (AGI) version of King's Quest IV, played as its interpreter and Apple's Note Synthesizer play it (3 sounds with no IIGS match stay AdLib).

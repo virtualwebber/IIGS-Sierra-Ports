@@ -2,12 +2,13 @@
 
 ## 0.2
 
-- MT-32 music (sound player, not in the game yet): a new conversion, every instrument as wave sequences with the MT-32's own levels, note endings and note cuts.
+- Closing a text box or menu no longer leaves the characters behind it erased (redrawn as Sierra's ReAnimate does).
+- Pictures come on screen with Sierra's transitions (the logo's box opening from the centre, wipes, shutters, dissolves).
+- MT-32 music: each song and sound gone through one by one against the real MT-32 (Munt) and corrected until it matches, fitted to the Ensoniq's 64K of sound RAM.
 - Faster: cels drawn two pixels at a time, quicker picture unpacking and script variables (intro at 2.8 MHz: 13% less lag).
 - Dialog icons are drawn (the Two Guys in the pause and quit boxes, and others).
 - Quitting returns to the IIGS (Start Next Program screen or the Finder), as Space Quest II does, instead of hanging.
 - Long inserted text in messages is no longer cut off at 40 characters.
-- About box: an Apple IIGS SCI version line (Ver 0.2, Dec 2026) with the port credit, as King's Quest IV.
 
 ## 0.1
 
