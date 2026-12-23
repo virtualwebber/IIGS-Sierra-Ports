@@ -4,13 +4,13 @@ Personal fan projects that bring Sierra On-Line adventure games to the Apple IIG
 these games for the IIGS. They are developed and tested in the [GSplus](https://github.com/digarok/gsplus)
 emulator.
 
-| Game | How it works | Where it is | Disk |
-| --- | --- | --- | --- |
-| Manhunter 2: San Francisco (1989, AGI) | The DOS game data runs on Sierra's own IIGS AGI interpreter from Manhunter: New York | Version 0.1: boots and plays through. The PC sound is converted to IIGS music, with some of New York's own IIGS sound effects, and the menus show the IIGS keys. Parked | `ManHunter2-SF-IIGS-v0.1.po` |
-| Space Quest III (1989, SCI) | SCI-IIGS, a new SCI0 interpreter written from scratch in 65816 assembly | Early playable version 0.31: the full opening with its MT-32 music and effects, then the junk freighter, with walking, typed commands, menus, music from the AdLib version and saved games; Sierra's picture transitions, faster drawing and animation, Sierra's own digital recordings for nine effects, and quitting back to the IIGS | `SQ3-IIGS-v0.31.po` |
-| King's Quest IV (1988, SCI) | The same SCI-IIGS engine | Early version 0.22: boots, the title and the opening play through to Rosella on the beach, with the music from Sierra's own IIGS version; inventory items have descriptions, and skin and brown no longer clash; no longer stops when Lolotte's goons appear; faster animation when several characters move | `KQ4-SCI-IIGS-v0.22.po` |
-| King's Quest I (1990, SCI remake) | The same SCI-IIGS engine | First version 0.1: boots to its title screen and starts the game; the music is AdLib based for the moment | `KQ1-SCI-IIGS-v0.1.po` |
-| Space Quest I: The Sarien Encounter, enhanced (1991, SCI1 VGA) | SCI1-IIGS, a new SCI1 (256-colour VGA) engine, a fork of SCI-IIGS, aimed at a 12 MHz IIGS with 4 MB | A demo: the intro pictures and a tour of the game's screens, converted to the IIGS's 16 palettes, over SQ1's intro theme as the MT-32 plays it. The playable port is in progress | `SQ1Enh_IIGS_Demo.po` |
+| Game | How it works | Where it is | Minimum spec | Disk |
+| --- | --- | --- | --- | --- |
+| Manhunter 2: San Francisco (1989, AGI) | The DOS game data runs on Sierra's own IIGS AGI interpreter from Manhunter: New York | Version 0.1: boots and plays through. The PC sound is converted to IIGS music, with some of New York's own IIGS sound effects, and the menus show the IIGS keys. Parked | Stock IIGS (2.8 MHz), 512K RAM*, hard disk | `ManHunter2-SF-IIGS-v0.1.po` |
+| Space Quest III (1989, SCI) | SCI-IIGS, a new SCI0 interpreter written from scratch in 65816 assembly | Early playable version 0.31: the full opening with its MT-32 music and effects, then the junk freighter, with walking, typed commands, menus, music from the AdLib version and saved games; Sierra's picture transitions, faster drawing and animation, Sierra's own digital recordings for nine effects, and quitting back to the IIGS | 8 MHz, 1 MB RAM, hard disk | `SQ3-IIGS-v0.31.po` |
+| King's Quest IV (1988, SCI) | The same SCI-IIGS engine | Early version 0.22: boots, the title and the opening play through to Rosella on the beach, with the music from Sierra's own IIGS version; inventory items have descriptions, and skin and brown no longer clash; no longer stops when Lolotte's goons appear; faster animation when several characters move | 8 MHz, 1 MB RAM, hard disk | `KQ4-SCI-IIGS-v0.22.po` |
+| King's Quest I (1990, SCI remake) | The same SCI-IIGS engine | First version 0.1: boots to its title screen and starts the game; the music is AdLib based for the moment | 8 MHz, 1 MB RAM, hard disk | `KQ1-SCI-IIGS-v0.1.po` |
+| Space Quest I: The Sarien Encounter, enhanced (1991, SCI1 VGA) | SCI1-IIGS, a new SCI1 (256-colour VGA) engine, a fork of SCI-IIGS, aimed at a 12 MHz IIGS with 4 MB | A demo: the intro pictures and a tour of the game's screens, converted to the IIGS's 16 palettes, over SQ1's intro theme as the MT-32 plays it. The playable port is in progress | 12 MHz, 4 MB RAM (tested) | `SQ1Enh_IIGS_Demo.po` |
 
 Each game has its own folder: [ManHunter2](ManHunter2), [SpaceQuest3](SpaceQuest3), [KingsQuest4](KingsQuest4),
 [KingsQuest1](KingsQuest1) and [SpaceQuest1Enhanced](SpaceQuest1Enhanced), with the disk image, the changelog (`CHANGELOG.md`) and pictures.
@@ -126,6 +126,22 @@ plays it and streamed from disk. Any key or click shows the next picture; Esc qu
 **Status:** demo. The engine itself already runs the intro and lets Roger walk around the first rooms, with the
 icon bar, inventory and saved games; it is being made faster and its drawing fixed before a playable release.
 Set GSplus to 12 MHz and 4 MB for it.
+
+## Minimum specs
+
+What each disk is built for. Everything is tested in GSplus with a ROM 03; real hardware is not tested yet.
+
+| Game | CPU | Memory | Storage |
+| --- | --- | --- | --- |
+| Manhunter 2: San Francisco | A stock IIGS (2.8 MHz) | 512K RAM* | A hard disk or 32 MB image (CFFA, BlueSCSI, emulator) |
+| Space Quest III | An accelerated IIGS at 8 MHz | 1 MB RAM | A hard disk or 32 MB image |
+| King's Quest IV | An accelerated IIGS at 8 MHz | 1 MB RAM | A hard disk or 32 MB image |
+| King's Quest I | An accelerated IIGS at 8 MHz | 1 MB RAM | A hard disk or 32 MB image |
+| Space Quest I enhanced (demo) | Tested at 12 MHz | Tested with 4 MB RAM | A 4 MB image |
+
+\* Sierra's usual minimum for its IIGS AGI games (Manhunter 2 runs on Manhunter: New York's interpreter); not
+yet checked on a real 512K machine. The SCI games run on a stock 2.8 MHz IIGS too, but slowly. The SCI1 engine for Space Quest I (still in progress)
+targets a 12 MHz IIGS with 4 MB.
 
 ## Running the disks
 
