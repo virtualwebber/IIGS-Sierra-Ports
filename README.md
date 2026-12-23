@@ -10,9 +10,10 @@ emulator.
 | Space Quest III (1989, SCI) | SCI-IIGS, a new SCI0 interpreter written from scratch in 65816 assembly | Early playable version 0.31: the full opening with its MT-32 music and effects, then the junk freighter, with walking, typed commands, menus, music from the AdLib version and saved games; Sierra's picture transitions, faster drawing and animation, Sierra's own digital recordings for nine effects, and quitting back to the IIGS | `SQ3-IIGS-v0.31.po` |
 | King's Quest IV (1988, SCI) | The same SCI-IIGS engine | Early version 0.22: boots, the title and the opening play through to Rosella on the beach, with the music from Sierra's own IIGS version; inventory items have descriptions, and skin and brown no longer clash; no longer stops when Lolotte's goons appear; faster animation when several characters move | `KQ4-SCI-IIGS-v0.22.po` |
 | King's Quest I (1990, SCI remake) | The same SCI-IIGS engine | First version 0.1: boots to its title screen and starts the game; the music is AdLib based for the moment | `KQ1-SCI-IIGS-v0.1.po` |
+| Space Quest I: The Sarien Encounter, enhanced (1991, SCI1 VGA) | SCI1-IIGS, a new SCI1 (256-colour VGA) engine, a fork of SCI-IIGS, aimed at a 12 MHz IIGS with 4 MB | A demo: the intro pictures and a tour of the game's screens, converted to the IIGS's 16 palettes, over SQ1's intro theme as the MT-32 plays it. The playable port is in progress | `SQ1Enh_IIGS_Demo.po` |
 
-Each game has its own folder: [ManHunter2](ManHunter2), [SpaceQuest3](SpaceQuest3), [KingsQuest4](KingsQuest4)
-and [KingsQuest1](KingsQuest1), with the disk image, the changelog (`CHANGELOG.md`) and pictures.
+Each game has its own folder: [ManHunter2](ManHunter2), [SpaceQuest3](SpaceQuest3), [KingsQuest4](KingsQuest4),
+[KingsQuest1](KingsQuest1) and [SpaceQuest1Enhanced](SpaceQuest1Enhanced), with the disk image, the changelog (`CHANGELOG.md`) and pictures.
 
 ## Manhunter 2: San Francisco
 
@@ -107,6 +108,24 @@ from King's Quest I's own data.
 
 **Status:** first version 0.1. The game boots to its title screen (Introduction, Begin Game, Credits, Continue
 Game), and Begin Game starts the game. The music is AdLib based for the moment.
+
+## Space Quest I enhanced (VGA): a demo of the SCI1 work
+
+Space Quest I: The Sarien Encounter, Sierra's 1991 VGA remake, is an SCI1 game: 256 colours, icons and the mouse
+instead of typing. Sierra never made an SCI1 interpreter for the IIGS either, so this needs a second new engine,
+SCI1-IIGS, aimed at a 12 MHz IIGS with 4 MB.
+
+The disk here is a demo, not the game: the four intro pictures and a tour of twelve screens, converted to the
+IIGS's super hi-res (16 palettes of 16 colours, planned on the PC), over SQ1's intro theme rendered as the MT-32
+plays it and streamed from disk. Any key or click shows the next picture; Esc quits.
+
+| The Sarien Encounter | Roger Wilco in |
+| --- | --- |
+| ![Space Quest I demo on the IIGS: The Sarien Encounter](SpaceQuest1Enhanced/images/sq1-demo-sarien-gsplus.png) | ![Space Quest I demo on the IIGS: Roger Wilco in](SpaceQuest1Enhanced/images/sq1-demo-roger-gsplus.png) |
+
+**Status:** demo. The engine itself already runs the intro and lets Roger walk around the first rooms, with the
+icon bar, inventory and saved games; it is being made faster and its drawing fixed before a playable release.
+Set GSplus to 12 MHz and 4 MB for it.
 
 ## Running the disks
 
