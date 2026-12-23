@@ -1,5 +1,9 @@
 # King's Quest IV (IIGS) changelog
 
+## 0.22
+
+- Faster: characters keep their walking speed better when other animation is on screen (shared engine speed-up).
+
 ## 0.21
 
 - No longer stops when Lolotte's goons appear (a missing engine call, CoordPri, found by a playtester).

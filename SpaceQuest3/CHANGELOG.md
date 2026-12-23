@@ -1,5 +1,14 @@
 # Space Quest III (IIGS) changelog
 
+## 0.31
+
+- Faster: characters keep their walking speed better when other animation is on screen (shared engine speed-up).
+
+## 0.3
+
+- Nine sound effects (18 19 54 56 57 75 76 88 90) play Sierra's own recordings, as with a Sound Blaster. These take far less sound memory than their MT-32 versions, so the room's music no longer has to reload after them.
+- Light grey is a step darker ($999), for more contrast with white (a playtester found it too light).
+
 ## 0.2
 
 - Closing a text box or menu no longer leaves the characters behind it erased (redrawn as Sierra's ReAnimate does).

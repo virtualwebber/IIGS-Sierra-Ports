@@ -7,8 +7,8 @@ emulator.
 | Game | How it works | Where it is | Disk |
 | --- | --- | --- | --- |
 | Manhunter 2: San Francisco (1989, AGI) | The DOS game data runs on Sierra's own IIGS AGI interpreter from Manhunter: New York | Version 0.1: boots and plays through. The PC sound is converted to IIGS music, with some of New York's own IIGS sound effects, and the menus show the IIGS keys. Parked | `ManHunter2-SF-IIGS-v0.1.po` |
-| Space Quest III (1989, SCI) | SCI-IIGS, a new SCI0 interpreter written from scratch in 65816 assembly | Early playable version 0.2: the full opening with its MT-32 music and effects, then the junk freighter, with walking, typed commands, menus, music from the AdLib version and saved games; Sierra's picture transitions, faster drawing, and quitting back to the IIGS | `SQ3-IIGS-v0.2.po` |
-| King's Quest IV (1988, SCI) | The same SCI-IIGS engine | Early version 0.21: boots, the title and the opening play through to Rosella on the beach, with the music from Sierra's own IIGS version; inventory items have descriptions, and skin and brown no longer clash; no longer stops when Lolotte's goons appear | `KQ4-SCI-IIGS-v0.21.po` |
+| Space Quest III (1989, SCI) | SCI-IIGS, a new SCI0 interpreter written from scratch in 65816 assembly | Early playable version 0.31: the full opening with its MT-32 music and effects, then the junk freighter, with walking, typed commands, menus, music from the AdLib version and saved games; Sierra's picture transitions, faster drawing and animation, Sierra's own digital recordings for nine effects, and quitting back to the IIGS | `SQ3-IIGS-v0.31.po` |
+| King's Quest IV (1988, SCI) | The same SCI-IIGS engine | Early version 0.22: boots, the title and the opening play through to Rosella on the beach, with the music from Sierra's own IIGS version; inventory items have descriptions, and skin and brown no longer clash; no longer stops when Lolotte's goons appear; faster animation when several characters move | `KQ4-SCI-IIGS-v0.22.po` |
 | King's Quest I (1990, SCI remake) | The same SCI-IIGS engine | First version 0.1: boots to its title screen and starts the game; the music is AdLib based for the moment | `KQ1-SCI-IIGS-v0.1.po` |
 
 Each game has its own folder: [ManHunter2](ManHunter2), [SpaceQuest3](SpaceQuest3), [KingsQuest4](KingsQuest4)
@@ -63,8 +63,10 @@ interpreter, so the game behaves as it does on the PC.
 | --- | --- |
 | ![Space Quest III intro: the scanner scene](SpaceQuest3/images/sq3-scanner-gsplus.png) | ![Space Quest III intro: Roger's escape pod in the junk bay](SpaceQuest3/images/sq3-junkbay-gsplus.png) |
 
-**Status:** early playable version 0.2. The opening and the junk freighter play, the MT-32 music and effects have
-been checked one by one against a real MT-32 (emulated), and quitting returns to the IIGS. Pictures take about 1.2
+**Status:** early playable version 0.31. The opening and the junk freighter play, the MT-32 music and effects have
+been checked one by one against a real MT-32 (emulated), and quitting returns to the IIGS. Version 0.3 plays
+Sierra's own digital recordings for nine sound effects and makes light grey a step darker; 0.31 speeds up
+animation. Pictures take about 1.2
 seconds each to draw at 8 MHz, so the opening runs slower than on the PC.
 
 ## King's Quest IV
@@ -87,9 +89,9 @@ clash.
 | --- | --- |
 | ![King's Quest IV opening: King Graham's bedside](KingsQuest4/images/kq4-bedside-gsplus.png) | ![King's Quest IV: Rosella on the beach in Tamir](KingsQuest4/images/kq4-beach-gsplus.png) |
 
-**Status:** early version 0.21. The game boots and the opening plays through to Rosella on the beach, with Sierra's
+**Status:** early version 0.22. The game boots and the opening plays through to Rosella on the beach, with Sierra's
 IIGS music. Characters behind a text box or menu now stay drawn when it closes. Version 0.21 fixes a stop when
-Lolotte's goons appear, found by a playtester.
+Lolotte's goons appear, found by a playtester; 0.22 keeps characters moving at speed when several are on screen.
 
 ## King's Quest I
 
