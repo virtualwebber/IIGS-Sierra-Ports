@@ -8,7 +8,7 @@ emulator.
 | --- | --- | --- | --- |
 | Manhunter 2: San Francisco (1989, AGI) | The DOS game data runs on Sierra's own IIGS AGI interpreter from Manhunter: New York | Version 0.1: boots and plays through. The PC sound is converted to IIGS music, with some of New York's own IIGS sound effects, and the menus show the IIGS keys. Parked | `ManHunter2-SF-IIGS-v0.1.po` |
 | Space Quest III (1989, SCI) | SCI-IIGS, a new SCI0 interpreter written from scratch in 65816 assembly | Early playable version 0.2: the full opening with its MT-32 music and effects, then the junk freighter, with walking, typed commands, menus, music from the AdLib version and saved games; Sierra's picture transitions, faster drawing, and quitting back to the IIGS | `SQ3-IIGS-v0.2.po` |
-| King's Quest IV (1988, SCI) | The same SCI-IIGS engine | Early version 0.2: boots, the title and the opening play through to Rosella on the beach, with the music from Sierra's own IIGS version; inventory items have descriptions, and skin and brown no longer clash | `KQ4-SCI-IIGS-v0.2.po` |
+| King's Quest IV (1988, SCI) | The same SCI-IIGS engine | Early version 0.21: boots, the title and the opening play through to Rosella on the beach, with the music from Sierra's own IIGS version; inventory items have descriptions, and skin and brown no longer clash; no longer stops when Lolotte's goons appear | `KQ4-SCI-IIGS-v0.21.po` |
 | King's Quest I (1990, SCI remake) | The same SCI-IIGS engine | First version 0.1: boots to its title screen and starts the game; the music is AdLib based for the moment | `KQ1-SCI-IIGS-v0.1.po` |
 
 Each game has its own folder: [ManHunter2](ManHunter2), [SpaceQuest3](SpaceQuest3), [KingsQuest4](KingsQuest4)
@@ -87,8 +87,9 @@ clash.
 | --- | --- |
 | ![King's Quest IV opening: King Graham's bedside](KingsQuest4/images/kq4-bedside-gsplus.png) | ![King's Quest IV: Rosella on the beach in Tamir](KingsQuest4/images/kq4-beach-gsplus.png) |
 
-**Status:** early version 0.2. The game boots and the opening plays through to Rosella on the beach, with Sierra's
-IIGS music. Characters behind a text box or menu now stay drawn when it closes.
+**Status:** early version 0.21. The game boots and the opening plays through to Rosella on the beach, with Sierra's
+IIGS music. Characters behind a text box or menu now stay drawn when it closes. Version 0.21 fixes a stop when
+Lolotte's goons appear, found by a playtester.
 
 ## King's Quest I
 

@@ -1,5 +1,9 @@
 # King's Quest IV (IIGS) changelog
 
+## 0.21
+
+- No longer stops when Lolotte's goons appear (a missing engine call, CoordPri, found by a playtester).
+
 ## 0.2
 
 - New: looking at an inventory item now shows a description under its name and picture, taken from Sierra's IIGS (AGI) King's Quest IV (Sierra's SCI version shows none).
