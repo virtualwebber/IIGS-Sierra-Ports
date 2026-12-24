@@ -1,5 +1,17 @@
 # Space Quest III (IIGS) changelog
 
+## 0.32
+
+- A sound or music interrupted by a more important sound carries on after it, as in the DOS version (the grabber's motor and the room's music went silent).
+- Music that stops, pauses or changes with the scene fades out in a hundredth of a second instead of being cut dead, which clicked on a real IIGS.
+- When a song ends, its last notes fade out instead of being cut off with a click.
+- The sound of the pod crossing the screen in the intro, and the same tune at the start of the music after it, are redone from the MT-32: its own wobble (vibrato), and no more crackle or ticks, on a real IIGS too.
+- A IIGS with less than 1 MB, or with too little memory free (a RAM disk), gets a message saying so and quits, instead of stopping with a red bar.
+- Runs on a 1 MB IIGS, with the full MT-32 music.
+- The music no longer stops (and scenes waiting on it no longer jump ahead) when a sound effect ends.
+- Typed commands are understood again (in 0.3 and 0.31 every line got "Do me a favor and try rephrasing that thought").
+- Fixed a freeze that could come about every 18 minutes of play (a looping sound's timer).
+
 ## 0.31
 
 - Faster: characters keep their walking speed better when other animation is on screen (shared engine speed-up).
