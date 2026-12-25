@@ -9,11 +9,12 @@ these games for the IIGS. They are tested in Cortland, my own Apple IIGS emulato
 | Space Quest III (1989, SCI) | SCI-IIGS, a new SCI0 interpreter written from scratch in 65816 assembly | Early playable version 0.32: the full opening, then the junk freighter, with walking, typed commands, menus and saved games; MT-32 music and effects for the whole game; Sierra's picture transitions, faster drawing and animation, Sierra's own digital recordings for nine effects, and quitting back to the IIGS | 8 MHz, 1 MB RAM, hard disk | `SQ3-IIGS-v0.32.po` |
 | King's Quest IV (1988, SCI) | The same SCI-IIGS engine | Early version 0.22: boots, the title and the opening play through to Rosella on the beach, with the music from Sierra's own IIGS version; inventory items have descriptions, and skin and brown no longer clash; no longer stops when Lolotte's goons appear; faster animation when several characters move | 8 MHz, 1 MB RAM, hard disk | `KQ4-SCI-IIGS-v0.22.po` |
 | King's Quest I (1990, SCI remake) | The same SCI-IIGS engine | First version 0.1: boots to its title screen and starts the game; the music is AdLib based for the moment | 8 MHz, 1 MB RAM, hard disk | `KQ1-SCI-IIGS-v0.1.po` |
+| Leisure Suit Larry 2 (1988, SCI) | The same SCI-IIGS engine | Initial alpha release 0.1: the whole opening, then Los Angeles with walking, typed commands, menus and saved games; every area of the game opens, but it has not been played through; the music is AdLib based for the moment | 8 MHz, 1.25 MB RAM, hard disk | `LL2-SCI-IIGS-v0.1.po` |
 | Space Quest I: The Sarien Encounter, enhanced (1991, SCI1 VGA) | SCI1-IIGS, a new SCI1 (256-colour VGA) engine, a fork of SCI-IIGS, aimed at a 12 MHz IIGS with 4 MB | A playable demo: the whole intro with its MT-32 theme, then Roger walking the Arcada's first rooms with the mouse, icon bar, inventory and saved games; room 4 has its music and effects | 12 MHz, 4 MB RAM (tested) | `SQ1Enh_IIGS_Demo.po` |
-| King's Quest V (1990, SCI1 VGA, floppy release) | The same SCI1-IIGS engine | Initial alpha release 0.1: the whole intro with its MT-32 music, through to Crispin's house, then Graham walking in the first scene with the mouse, icon bar, inventory and saved games; the rest of the game is untested | 12 MHz, 4 MB RAM (tested) | `KQ5-SCI-IIGS-v0.1.po` |
+| King's Quest V (1990, SCI1 VGA, floppy release) | The same SCI1-IIGS engine | Alpha release 0.2: the whole intro with its MT-32 music, through to Crispin's house, then Graham walking in the first scenes with the mouse, icon bar, inventory and saved games (Restore Game crashed in 0.1); characters in their own colours and talking faces in the message boxes; the rest of the game has not been played through | 12 MHz, 4 MB RAM (tested) | `KQ5-SCI-IIGS-v0.2.po` |
 
 Each game has its own folder: [ManHunter2](ManHunter2), [SpaceQuest3](SpaceQuest3), [KingsQuest4](KingsQuest4),
-[KingsQuest1](KingsQuest1), [SpaceQuest1Enhanced](SpaceQuest1Enhanced) and [KingsQuest5](KingsQuest5), with the disk image, the changelog (`CHANGELOG.md`) and pictures.
+[KingsQuest1](KingsQuest1), [LeisureSuitLarry2](LeisureSuitLarry2), [SpaceQuest1Enhanced](SpaceQuest1Enhanced) and [KingsQuest5](KingsQuest5), with the disk image, the changelog (`CHANGELOG.md`) and pictures.
 
 ## Manhunter 2: San Francisco
 
@@ -113,6 +114,27 @@ from King's Quest I's own data.
 **Status:** first version 0.1. The game boots to its title screen (Introduction, Begin Game, Credits, Continue
 Game), and Begin Game starts the game. The music is AdLib based for the moment.
 
+## Leisure Suit Larry 2
+
+Leisure Suit Larry Goes Looking for Love (in Several Wrong Places), version 1.002.000, on the same SCI-IIGS engine. It
+has an older version of Sierra's interpreter than King's Quest IV: the engine recognises that from the game's data and
+follows the older behaviour. The music is AdLib based for the moment.
+
+The game starts with Sierra's photo and a phone number to complete from the little black book in the manual. After a
+wrong number Sierra's message has a "Click to continue" button, and the game goes on. Then the opening plays; press Return during it to start the game. Press Esc for the menu bar, and type commands
+at any time.
+
+| Title screen | Larry and Eve |
+| --- | --- |
+| ![Leisure Suit Larry 2 title screen on the IIGS](LeisureSuitLarry2/images/ll2-title.png) | ![Leisure Suit Larry 2 opening on the IIGS: Larry mows Eve's lawn](LeisureSuitLarry2/images/ll2-eve.png) |
+
+| Nontoonyt Island | Where the game starts |
+| --- | --- |
+| ![Leisure Suit Larry 2 opening on the IIGS: Nontoonyt Island](LeisureSuitLarry2/images/ll2-island.png) | ![Leisure Suit Larry 2 on the IIGS: Larry walks past Eve's garage](LeisureSuitLarry2/images/ll2-start.png) |
+
+**Status:** initial alpha release, 0.1. The opening plays, and every area of the game was visited and compared with a PC
+reference model of the original interpreter. It has not been played from start to finish.
+
 ## Space Quest I enhanced (VGA): a playable demo of the SCI1 engine
 
 Space Quest I: The Sarien Encounter, Sierra's 1991 VGA remake, is an SCI1 game: 256 colours, icons and the mouse
@@ -154,9 +176,10 @@ saved games (Apple's standard file dialogs).
 | --- | --- |
 | ![King's Quest V intro on the IIGS: Graham and Cedric the owl](KingsQuest5/images/kq5-cedric.png) | ![King's Quest V intro on the IIGS: Graham talks to Crispin in his house](KingsQuest5/images/kq5-crispin.png) |
 
-**Status:** initial alpha release, 0.1. The intro and the first scene play. Known issues: scenes after the first are untested,
-have no music yet, and their colours are rougher; a message can lose its first letter; coloured stripes can show in the
-title's question box and in Apple's file dialogs; walking runs a little under the PC's speed at 12 MHz.
+**Status:** alpha release, 0.2. The intro and the first two scenes play, and saved games can be restored (0.1 crashed). Known
+issues: the later scenes have not been played through (sixteen were only opened and looked at), and have no music yet; a character right at the top of the
+screen has the wrong colours; colours that shimmer on the PC stay still in the later scenes; walking runs a little under the
+PC's speed at 12 MHz.
 
 ## Minimum specs
 
@@ -169,6 +192,7 @@ has also been played on a real IIGS (ROM 01 with a ZipGS accelerator).
 | Space Quest III | An accelerated IIGS at 8 MHz | 1 MB RAM | A hard disk or 32 MB image |
 | King's Quest IV | An accelerated IIGS at 8 MHz | 1 MB RAM | A hard disk or 32 MB image |
 | King's Quest I | An accelerated IIGS at 8 MHz | 1 MB RAM | A hard disk or 32 MB image |
+| Leisure Suit Larry 2 | An accelerated IIGS at 8 MHz | 1.25 MB RAM | A hard disk or 32 MB image |
 | Space Quest I enhanced (demo) | Tested at 12 MHz | Tested with 4 MB RAM | A hard disk or 32 MB image |
 | King's Quest V | Tested at 12 MHz | Tested with 4 MB RAM | A hard disk or 32 MB image |
 
@@ -183,7 +207,7 @@ The disks are ProDOS hard-disk images (`.po`) that boot straight into the game.
 In **Cortland**:
 
 1. File > Disk 1: choose the disk image. The IIGS restarts with it.
-2. Accelerator > Ideal, and Speed > 8 MHz, for Space Quest III, King's Quest IV and King's Quest I; 12 MHz for Space Quest I
+2. Accelerator > Ideal, and Speed > 8 MHz, for Space Quest III, King's Quest IV, King's Quest I and Leisure Suit Larry 2; 12 MHz for Space Quest I
    enhanced and King's Quest V. Manhunter 2 needs no accelerator (None).
 3. Machine > Memory: the 4 MB card, which it starts with, is enough for every game.
 
@@ -193,7 +217,7 @@ In **another IIGS emulator**, or on a real IIGS with a hard-disk card such as a 
 2. Set the speed and memory from the table above.
 3. Restart the IIGS.
 
-In Space Quest III and King's Quest IV, press Esc for the menu bar and type commands at the prompt; in Space
+In Space Quest III, King's Quest IV and Leisure Suit Larry 2, press Esc for the menu bar and type commands at the prompt; in Space
 Quest III, Enter skips the opening. Saved games go in the game's folder unless you pick another.
 
 ## Credits and references
@@ -211,7 +235,7 @@ Quest III, Enter skips the opening. Saved games go in the game's folder unless y
 
 ## Legal
 
-This is a personal, non-commercial fan project. Space Quest III, King's Quest IV, King's Quest I, Space Quest I, King's Quest V and
+This is a personal, non-commercial fan project. Space Quest III, King's Quest IV, King's Quest I, Leisure Suit Larry 2, Space Quest I, King's Quest V and
 Manhunter 2 belong to their rights holders.
 The disk images contain Sierra's game data and interpreter and Apple's system files, and the Space Quest III
 disk also contains instrument samples made from Roland MT-32 ROMs.
