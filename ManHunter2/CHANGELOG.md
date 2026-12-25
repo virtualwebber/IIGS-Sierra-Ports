@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 0.2
+
+- Fixed: the opening could stop with "No memory" in the globe scene if you didn't skip it.
+
 ## 0.1
 
 - Initial release: Manhunter 2's DOS data running on Sierra's own IIGS AGI interpreter (from Manhunter: New York).
