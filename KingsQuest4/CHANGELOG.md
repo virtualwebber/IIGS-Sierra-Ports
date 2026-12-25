@@ -1,5 +1,18 @@
 # King's Quest IV (IIGS) changelog
 
+## 0.23
+
+- The game's volume setting and the Control Panel's are one: change either and both follow.
+- Changing the volume in the Control Panel during the game works at once; 0 is silent.
+- Music interrupted by a more important sound carries on after it, as in the DOS version.
+- Music that stops, pauses or changes with the scene fades out in a hundredth of a second instead of being cut dead, which clicked on a real IIGS.
+- A IIGS with less than 1 MB, or with too little memory free (a RAM disk), gets a message saying so and quits, instead of stopping with a red bar.
+- Runs on a 1 MB IIGS: there the music is the AdLib version; Sierra's IIGS music needs 1.5 MB.
+- Sound effects a room loads ahead start on time, without the short wait for the disk.
+- The start picker (hold Alt as the game starts) lists the opening's scenes and "start playing"; for later places use Sierra's debug teleport.
+- Typed commands are understood again (in 0.21 and 0.22 no typed line was understood).
+- Fixed a freeze that could come about every 18 minutes of play (a looping sound's timer).
+
 ## 0.22
 
 - Faster: characters keep their walking speed better when other animation is on screen (shared engine speed-up).

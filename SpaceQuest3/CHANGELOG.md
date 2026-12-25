@@ -1,5 +1,11 @@
 # Space Quest III (IIGS) changelog
 
+## 0.33
+
+- The music and the game no longer slow down slightly at moments when MT-32 notes fade in or out.
+- The game's volume setting and the Control Panel's are one: change either and both follow.
+- Changing the volume in the Control Panel during the game works at once; 0 is silent.
+
 ## 0.32
 
 - A sound or music interrupted by a more important sound carries on after it, as in the DOS version (the grabber's motor and the room's music went silent).

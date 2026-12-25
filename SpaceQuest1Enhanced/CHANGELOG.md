@@ -1,5 +1,18 @@
 # Space Quest I enhanced (IIGS) changelog
 
+## Playable demo 2
+
+- Engine: a colour an actor brings along is matched to the screen's palettes when it first appears (King's Quest V's later rooms).
+- Engine: a second picture drawn over the first no longer upsets the colours of what is drawn after it.
+- Engine: pictures inside message boxes are drawn (King's Quest V's talking faces).
+- The save and restore boxes are readable in every room, in the grey of the game's own windows; in some they were black or in odd colours.
+- No flash of colour when the save or restore box closes.
+- Restore Game no longer writes the window list over the engine's own code (King's Quest V crashed).
+- The game's volume slider works, and it and the Control Panel's Sound volume are one: change either and both follow.
+- F2 turns the sound off, and on again at the volume it had.
+- Changing the volume in the Control Panel during the game works at once; 0 is silent.
+- Engine: a script that moves the pointer gives its place in the current window, as in Sierra's interpreter (King's Quest V's sliders).
+
 ## Playable demo
 
 - The game itself on the SCI1-IIGS engine, replacing the slideshow: the whole intro, then the Arcada's first
