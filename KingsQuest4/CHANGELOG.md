@@ -1,5 +1,10 @@
 # King's Quest IV (IIGS) changelog
 
+## 0.24
+
+- No AdLib music any more: Sierra's IIGS music, and MT-32 instruments for the three sounds it doesn't have (77, 79, 301).
+- Sierra's IIGS music plays on a 1 MB IIGS too (it needed 1.5 MB).
+
 ## 0.23
 
 - The game's volume setting and the Control Panel's are one: change either and both follow.

@@ -7,7 +7,7 @@ these games for the IIGS. They are tested in Cortland, my own Apple IIGS emulato
 | --- | --- | --- | --- | --- |
 | Manhunter 2: San Francisco (1989, AGI) | The DOS game data runs on Sierra's own IIGS AGI interpreter from Manhunter: New York | Version 0.2: boots and plays its opening through to the first street scenes (0.1 could stop in the opening with "No memory"). The PC sound is converted to IIGS music, with some of New York's own IIGS sound effects, and the menus show the IIGS keys. Parked | Stock IIGS (2.8 MHz), 512K RAM*, hard disk | `ManHunter2-SF-IIGS-v0.2.po` |
 | Space Quest III (1989, SCI) | SCI-IIGS, a new SCI0 interpreter written from scratch in 65816 assembly | Early playable version 0.33: the full opening, then the junk freighter, with walking, typed commands, menus and saved games; MT-32 music and effects for the whole game; Sierra's picture transitions, faster drawing and animation, Sierra's own digital recordings for nine effects, and quitting back to the IIGS | 8 MHz, 1 MB RAM, hard disk | `SQ3-IIGS-v0.33.po` |
-| King's Quest IV (1988, SCI) | The same SCI-IIGS engine | Early version 0.23: boots, the title and the opening play through to Rosella on the beach, with the music from Sierra's own IIGS version (with 1.5 MB; the AdLib version below that); typed commands work again (0.21 and 0.22 understood none); inventory items have descriptions, and skin and brown no longer clash; no longer stops when Lolotte's goons appear; faster animation when several characters move | 8 MHz, 1 MB RAM, hard disk | `KQ4-SCI-IIGS-v0.23.po` |
+| King's Quest IV (1988, SCI) | The same SCI-IIGS engine | Early version 0.24: boots, the title and the opening play through to Rosella on the beach, with the music from Sierra's own IIGS version; typed commands work again (0.21 and 0.22 understood none); inventory items have descriptions, and skin and brown no longer clash; no longer stops when Lolotte's goons appear; faster animation when several characters move | 8 MHz, 1 MB RAM, hard disk | `KQ4-SCI-IIGS-v0.24.po` |
 | King's Quest I (1990, SCI remake) | The same SCI-IIGS engine | Early version 0.2: boots to its title screen and starts the game; typed commands work again (0.1 understood none); the music is AdLib based for the moment | 8 MHz, 1.25 MB RAM, hard disk | `KQ1-SCI-IIGS-v0.2.po` |
 | Space Quest I: The Sarien Encounter, enhanced (1991, SCI1 VGA) | SCI1-IIGS, a new SCI1 (256-colour VGA) engine, a fork of SCI-IIGS, aimed at a 12 MHz IIGS with 4 MB | The second playable demo: the whole intro with its MT-32 theme, then Roger walking the Arcada's first rooms with the mouse, icon bar, inventory and saved games; room 4 has its music and effects | 12 MHz, 4 MB RAM (tested) | `SQ1Enh_IIGS_Demo2.po` |
 | King's Quest V (1990, SCI1 VGA, floppy release) | The same SCI1-IIGS engine | Alpha release 0.2: the whole intro with its MT-32 music, through to Crispin's house, then Graham walking in the first scenes with the mouse, icon bar, inventory and saved games (Restore Game crashed in 0.1); characters in their own colours and talking faces in the message boxes; the rest of the game has not been played through | 12 MHz, 4 MB RAM (tested) | `KQ5-SCI-IIGS-v0.2.po` |
@@ -80,7 +80,8 @@ seconds each to draw at 8 MHz, so the opening runs slower than on the PC.
 King's Quest IV: The Perils of Rosella runs on the same SCI-IIGS engine as Space Quest III, from the DOS game's
 own resource files. The copy-protection question is skipped, and saving and restoring use Apple's standard file
 dialogs, as in Space Quest III. The music is Sierra's own IIGS version of King's Quest IV (the AGI one), played
-the way that version's interpreter and Apple's Note Synthesizer play it.
+the way that version's interpreter and Apple's Note Synthesizer play it. Three sounds that version doesn't have
+play on instruments made from the Roland MT-32.
 
 Two things go beyond Sierra's SCI version, after a playtester's feedback. Looking at an inventory item shows a
 description under its name and picture, taken from Sierra's IIGS version (the SCI version shows only the
@@ -95,11 +96,11 @@ clash.
 | --- | --- |
 | ![King's Quest IV opening: King Graham's bedside](KingsQuest4/images/kq4-bedside.png) | ![King's Quest IV: Rosella on the beach in Tamir](KingsQuest4/images/kq4-beach.png) |
 
-**Status:** early version 0.23. The game boots and the opening plays through to Rosella on the beach, with Sierra's
+**Status:** early version 0.24. The game boots and the opening plays through to Rosella on the beach, with Sierra's
 IIGS music. Characters behind a text box or menu now stay drawn when it closes. Version 0.21 fixes a stop when
 Lolotte's goons appear, found by a playtester; 0.22 keeps characters moving at speed when several are on screen.
-Version 0.23 understands typed commands again (0.21 and 0.22 did not), fixes a freeze after about 18 minutes, runs in 1 MB (with AdLib music;
-Sierra's IIGS music needs 1.5 MB) and removes clicks when music stops or changes.
+Version 0.23 understands typed commands again (0.21 and 0.22 did not), fixes a freeze after about 18 minutes, runs in 1 MB
+and removes clicks when music stops or changes. Version 0.24 plays Sierra's IIGS music in 1 MB too, and has no AdLib music any more.
 
 ## King's Quest I
 
