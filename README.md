@@ -15,11 +15,12 @@ Expect bugs, and changes from one version to the next.
 | King's Quest I (1990, SCI remake) | The same SCI-IIGS engine | Early version 0.2: boots to its title screen and starts the game; typed commands work again (0.1 understood none); the music is AdLib based for the moment | 8 MHz, 1.25 MB RAM, hard disk | `KQ1-SCI-IIGS-v0.2.po` |
 | Police Quest 2: The Vengeance (1988, SCI) | The same SCI-IIGS engine | Early version 0.1: the title, the photo check, then Sonny Bonds at the Lytton police station, with walking, typed commands, menus and saved games; MT-32 music and effects; the story has not been played through | 8 MHz, 1.25 MB RAM, hard disk | `PQ2-SCI-IIGS-v0.1.po` |
 | Codename: Iceman (1989, SCI) | The same SCI-IIGS engine | Early version 0.1: the title and the opening story, then Commander Westland on the beach in Tahiti, with walking, typed commands, menus and saved games; MT-32 music and effects; the story has not been played through | 8 MHz, 1.25 MB RAM, hard disk | `ICE-SCI-IIGS-v0.1.po` |
+| The Colonel's Bequest (1989, SCI) | The same SCI-IIGS engine | Early version 0.1: the title, the fingerprint check, then Laura Bow in her bedroom as Act 1 begins, with walking, typed commands, menus and saved games; MT-32 music and effects; the story has not been played through | 8 MHz, 1.25 MB RAM, hard disk | `LB1-SCI-IIGS-v0.1.po` |
 | Space Quest I: The Sarien Encounter, enhanced (1991, SCI1 VGA) | SCI1-IIGS, a new SCI1 (256-colour VGA) engine, a fork of SCI-IIGS, aimed at a 12 MHz IIGS with 4 MB | Early version 0.3: the whole intro, then Roger walking with the mouse, icon bar, inventory and saved games; music and sound effects in the whole game, much faster rooms, stereo and the characters' own colours throughout; the later rooms have not been played through | 12 MHz, 4 MB RAM (tested) | `SQ1Enh-IIGS-v0.3.po` |
 | King's Quest V (1990, SCI1 VGA, floppy release) | The same SCI1-IIGS engine | Early version 0.2: the whole intro with its MT-32 music, through to Crispin's house, then Graham walking in the first scenes with the mouse, icon bar, inventory and saved games (Restore Game crashed in 0.1); characters in their own colours and talking faces in the message boxes; the rest of the game has not been played through | 12 MHz, 4 MB RAM (tested) | `KQ5-SCI-IIGS-v0.2.po` |
 
 Each game has its own folder: [ManHunter2](ManHunter2), [SpaceQuest3](SpaceQuest3), [KingsQuest4](KingsQuest4),
-[KingsQuest1](KingsQuest1), [PoliceQuest2](PoliceQuest2), [CodenameIceman](CodenameIceman), [SpaceQuest1Enhanced](SpaceQuest1Enhanced) and [KingsQuest5](KingsQuest5), with the disk image, the changelog (`CHANGELOG.md`) and pictures.
+[KingsQuest1](KingsQuest1), [PoliceQuest2](PoliceQuest2), [CodenameIceman](CodenameIceman), [ColonelsBequest](ColonelsBequest), [SpaceQuest1Enhanced](SpaceQuest1Enhanced) and [KingsQuest5](KingsQuest5), with the disk image, the changelog (`CHANGELOG.md`) and pictures.
 
 ## Manhunter 2: San Francisco
 
@@ -152,6 +153,23 @@ file dialogs. As on the PC, the submarine's coded messages need the code words f
 **Status:** early version 0.1. The start plays, and 81 rooms have been opened and checked; the story, the submarine's
 voyage included, has not been played through. A few rooms run a little under the PC's speed at 8 MHz.
 
+## The Colonel's Bequest
+
+The Colonel's Bequest (version 1.000.046, SCI 0.000.631), the first Laura Bow mystery, on the same SCI-IIGS engine, from
+the DOS game's own resource files. The music and effects are the Roland MT-32 version's, on instruments made for the
+IIGS's Ensoniq sound chip; the few sounds with no MT-32 part use the AdLib version. The game's volume setting and the
+Control Panel's Sound volume are one. Saving and restoring use Apple's standard file dialogs.
+
+After the title the game asks whose fingerprint it shows, as on the PC. A wrong name shows Sierra's message, and then
+the game goes on.
+
+| Title screen | Laura's bedroom |
+| --- | --- |
+| ![The Colonel's Bequest title screen on the IIGS](ColonelsBequest/images/lb1-title.png) | ![The Colonel's Bequest on the IIGS: Laura Bow in her bedroom in Act 1](ColonelsBequest/images/lb1-bedroom.png) |
+
+**Status:** early version 0.1. The start plays, and 60 rooms have been opened and checked; the story has not been played
+through. A few rooms run a little under the PC's speed at 8 MHz.
+
 ## Space Quest I enhanced (VGA)
 
 Space Quest I: The Sarien Encounter, Sierra's 1991 VGA remake, is an SCI1 game: 256 colours, icons and the mouse
@@ -212,6 +230,7 @@ has also been played on a real IIGS (ROM 01, ZipGS accelerator, 4 MB RAM).
 | King's Quest I | An accelerated IIGS at 8 MHz | 1.25 MB RAM | A hard disk or 32 MB image |
 | Police Quest 2 | An accelerated IIGS at 8 MHz | 1.25 MB RAM | A hard disk or 32 MB image |
 | Codename: Iceman | An accelerated IIGS at 8 MHz | 1.25 MB RAM | A hard disk or 32 MB image |
+| The Colonel's Bequest | An accelerated IIGS at 8 MHz | 1.25 MB RAM | A hard disk or 32 MB image |
 | Space Quest I enhanced | Tested at 12 MHz | Tested with 4 MB RAM | A hard disk or 32 MB image |
 | King's Quest V | Tested at 12 MHz | Tested with 4 MB RAM | A hard disk or 32 MB image |
 
@@ -226,7 +245,7 @@ The disks are ProDOS hard-disk images (`.po`) that boot straight into the game.
 In **[Cortland](https://github.com/virtualwebber/Cortland-Emulator)**:
 
 1. File > Disk 1: choose the disk image. The IIGS restarts with it.
-2. Accelerator > Ideal, and Speed > 8 MHz, for Space Quest III, King's Quest IV, King's Quest I, Police Quest 2 and Codename: Iceman; 12 MHz for Space Quest I
+2. Accelerator > Ideal, and Speed > 8 MHz, for Space Quest III, King's Quest IV, King's Quest I, Police Quest 2, Codename: Iceman and The Colonel's Bequest; 12 MHz for Space Quest I
    enhanced and King's Quest V. Manhunter 2 needs no accelerator (None).
 3. Machine > Memory: the 4 MB card, which it starts with, is enough for every game.
 
@@ -255,7 +274,7 @@ Quest III, Enter skips the opening. Saved games go in the game's folder unless y
 
 ## Legal
 
-This is a personal, non-commercial fan project. Space Quest III, King's Quest IV, King's Quest I, Police Quest 2, Codename: Iceman, Space Quest I, King's Quest V and
+This is a personal, non-commercial fan project. Space Quest III, King's Quest IV, King's Quest I, Police Quest 2, Codename: Iceman, The Colonel's Bequest, Space Quest I, King's Quest V and
 Manhunter 2 belong to their rights holders.
 The disk images contain Sierra's game data and interpreter and Apple's system files, and the Space Quest III
 disk also contains instrument samples made from Roland MT-32 ROMs.
