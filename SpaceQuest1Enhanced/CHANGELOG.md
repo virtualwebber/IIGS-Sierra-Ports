@@ -1,6 +1,6 @@
 # Space Quest I enhanced (IIGS) changelog
 
-## Playable demo 2
+## 0.2
 
 - Engine: a colour an actor brings along is matched to the screen's palettes when it first appears (King's Quest V's later rooms).
 - Engine: a second picture drawn over the first no longer upsets the colours of what is drawn after it.
@@ -13,7 +13,7 @@
 - Changing the volume in the Control Panel during the game works at once; 0 is silent.
 - Engine: a script that moves the pointer gives its place in the current window, as in Sierra's interpreter (King's Quest V's sliders).
 
-## Playable demo
+## 0.1
 
 - The game itself on the SCI1-IIGS engine, replacing the slideshow: the whole intro, then the Arcada's first
   rooms.
@@ -34,9 +34,9 @@
 - No more stops when loading a script after the intro or leaving room 4: the game kept too many files open.
 - The game clock runs on the IIGS's sound chip timer, so timed scenes play at the right speed.
 
-## Demo (slideshow)
+## Slideshow
 
-- A slideshow demo of the SCI1 (VGA) work: the four intro pictures and a tour of twelve screens from the game,
+- A slideshow of the SCI1 (VGA) work: the four intro pictures and a tour of twelve screens from the game,
   converted to the IIGS's super hi-res (16 palettes of 16 colours, chosen on the PC).
 - SQ1's intro theme as the MT-32 plays it, rendered on the PC and streamed from disk, looping back to the song's
   own loop point as the game does.

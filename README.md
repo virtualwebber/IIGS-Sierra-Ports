@@ -1,19 +1,22 @@
 # Apple IIGS ports of Sierra adventures
 
 Personal fan projects that bring Sierra On-Line adventure games to the Apple IIGS. Sierra never released
-these games for the IIGS. They are tested in Cortland, my own Apple IIGS emulator for Windows (not released yet).
+these games for the IIGS. They are tested in Cortland, my own Apple IIGS emulator for Windows (not released yet), and on a real Apple IIGS with a ZipGS
+accelerator and 4 MB of RAM.
 
 | Game | How it works | Where it is | Minimum spec | Disk |
 | --- | --- | --- | --- | --- |
 | Manhunter 2: San Francisco (1989, AGI) | The DOS game data runs on Sierra's own IIGS AGI interpreter from Manhunter: New York | Version 0.2: boots and plays its opening through to the first street scenes (0.1 could stop in the opening with "No memory"). The PC sound is converted to IIGS music, with some of New York's own IIGS sound effects, and the menus show the IIGS keys. Parked | Stock IIGS (2.8 MHz), 512K RAM*, hard disk | `ManHunter2-SF-IIGS-v0.2.po` |
-| Space Quest III (1989, SCI) | SCI-IIGS, a new SCI0 interpreter written from scratch in 65816 assembly | Early playable version 0.33: the full opening, then the junk freighter, with walking, typed commands, menus and saved games; MT-32 music and effects for the whole game; Sierra's picture transitions, faster drawing and animation, Sierra's own digital recordings for nine effects, and quitting back to the IIGS | 8 MHz, 1 MB RAM, hard disk | `SQ3-IIGS-v0.33.po` |
+| Space Quest III (1989, SCI) | SCI-IIGS, a new SCI0 interpreter written from scratch in 65816 assembly | Early playable version 0.34: the full opening, then the junk freighter, with walking, typed commands, menus and saved games; MT-32 music and effects for the whole game; Sierra's picture transitions, faster animation and room changes, stereo with a stereo card, Sierra's own digital recordings for nine effects, and quitting back to the IIGS | 8 MHz, 1 MB RAM, hard disk | `SQ3-IIGS-v0.34.po` |
 | King's Quest IV (1988, SCI) | The same SCI-IIGS engine | Early version 0.24: boots, the title and the opening play through to Rosella on the beach, with the music from Sierra's own IIGS version; typed commands work again (0.21 and 0.22 understood none); inventory items have descriptions, and skin and brown no longer clash; no longer stops when Lolotte's goons appear; faster animation when several characters move | 8 MHz, 1 MB RAM, hard disk | `KQ4-SCI-IIGS-v0.24.po` |
 | King's Quest I (1990, SCI remake) | The same SCI-IIGS engine | Early version 0.2: boots to its title screen and starts the game; typed commands work again (0.1 understood none); the music is AdLib based for the moment | 8 MHz, 1.25 MB RAM, hard disk | `KQ1-SCI-IIGS-v0.2.po` |
-| Space Quest I: The Sarien Encounter, enhanced (1991, SCI1 VGA) | SCI1-IIGS, a new SCI1 (256-colour VGA) engine, a fork of SCI-IIGS, aimed at a 12 MHz IIGS with 4 MB | The second playable demo: the whole intro with its MT-32 theme, then Roger walking the Arcada's first rooms with the mouse, icon bar, inventory and saved games; room 4 has its music and effects | 12 MHz, 4 MB RAM (tested) | `SQ1Enh_IIGS_Demo2.po` |
-| King's Quest V (1990, SCI1 VGA, floppy release) | The same SCI1-IIGS engine | Alpha release 0.2: the whole intro with its MT-32 music, through to Crispin's house, then Graham walking in the first scenes with the mouse, icon bar, inventory and saved games (Restore Game crashed in 0.1); characters in their own colours and talking faces in the message boxes; the rest of the game has not been played through | 12 MHz, 4 MB RAM (tested) | `KQ5-SCI-IIGS-v0.2.po` |
+| Police Quest 2: The Vengeance (1988, SCI) | The same SCI-IIGS engine | Early version 0.1: the title, the photo check, then Sonny Bonds at the Lytton police station, with walking, typed commands, menus and saved games; MT-32 music and effects; the story has not been played through | 8 MHz, 1.25 MB RAM, hard disk | `PQ2-SCI-IIGS-v0.1.po` |
+| Codename: Iceman (1989, SCI) | The same SCI-IIGS engine | Early version 0.1: the title and the opening story, then Commander Westland on the beach in Tahiti, with walking, typed commands, menus and saved games; MT-32 music and effects; the story has not been played through | 8 MHz, 1.25 MB RAM, hard disk | `ICE-SCI-IIGS-v0.1.po` |
+| Space Quest I: The Sarien Encounter, enhanced (1991, SCI1 VGA) | SCI1-IIGS, a new SCI1 (256-colour VGA) engine, a fork of SCI-IIGS, aimed at a 12 MHz IIGS with 4 MB | Early version 0.2: the whole intro with its MT-32 theme, then Roger walking the Arcada's first rooms with the mouse, icon bar, inventory and saved games; room 4 has its music and effects | 12 MHz, 4 MB RAM (tested) | `SQ1Enh_IIGS_Demo2.po` |
+| King's Quest V (1990, SCI1 VGA, floppy release) | The same SCI1-IIGS engine | Early version 0.2: the whole intro with its MT-32 music, through to Crispin's house, then Graham walking in the first scenes with the mouse, icon bar, inventory and saved games (Restore Game crashed in 0.1); characters in their own colours and talking faces in the message boxes; the rest of the game has not been played through | 12 MHz, 4 MB RAM (tested) | `KQ5-SCI-IIGS-v0.2.po` |
 
 Each game has its own folder: [ManHunter2](ManHunter2), [SpaceQuest3](SpaceQuest3), [KingsQuest4](KingsQuest4),
-[KingsQuest1](KingsQuest1), [SpaceQuest1Enhanced](SpaceQuest1Enhanced) and [KingsQuest5](KingsQuest5), with the disk image, the changelog (`CHANGELOG.md`) and pictures.
+[KingsQuest1](KingsQuest1), [PoliceQuest2](PoliceQuest2), [CodenameIceman](CodenameIceman), [SpaceQuest1Enhanced](SpaceQuest1Enhanced) and [KingsQuest5](KingsQuest5), with the disk image, the changelog (`CHANGELOG.md`) and pictures.
 
 ## Manhunter 2: San Francisco
 
@@ -65,15 +68,15 @@ interpreter, so the game behaves as it does on the PC.
 | --- | --- |
 | ![Space Quest III intro: the scanner scene](SpaceQuest3/images/sq3-scanner.png) | ![Space Quest III intro: Roger's escape pod in the junk bay](SpaceQuest3/images/sq3-junkbay.png) |
 
-**Status:** early playable version 0.33. The opening and the junk freighter play, the MT-32 music and effects have
+**Status:** early playable version 0.34. The opening and the junk freighter play, the MT-32 music and effects have
 been checked one by one against a real MT-32 (emulated), and quitting returns to the IIGS. Version 0.3 plays
 Sierra's own digital recordings for nine sound effects and makes light grey a step darker; 0.31 speeds up
 animation. Version 0.32 understands typed commands again (0.3 and 0.31 did not), runs in 1 MB with the full MT-32
 music, fixes a freeze after about 18 minutes, and brings sound back in step with the DOS version: a sound that is
 interrupted carries on afterwards. It also removes clicks and crackles heard on a real IIGS. Version 0.33 keeps the music at
-full speed while notes fade, and makes the game's volume setting and the Control Panel's Sound volume one. Known issue: the music
-of the message after Roger dies still crackles on a real IIGS. Pictures take about 1.2
-seconds each to draw at 8 MHz, so the opening runs slower than on the PC.
+full speed while notes fade, and makes the game's volume setting and the Control Panel's Sound volume one. Version 0.34 changes rooms
+in about half the time and animates busy scenes faster, plays the music in stereo on a IIGS with a stereo card (Open-Apple+S turns it
+on and off), and no longer crackles in the music after Roger dies. The opening still runs a little slower than on the PC at 8 MHz.
 
 ## King's Quest IV
 
@@ -117,7 +120,36 @@ from King's Quest I's own data.
 **Status:** early version 0.2. The game boots to its title screen (Introduction, Begin Game, Credits, Continue
 Game), and Begin Game starts the game. Typed commands work again (0.1 understood none). It needs 1.25 MB for now. The music is AdLib based for the moment.
 
-## Space Quest I enhanced (VGA): a playable demo of the SCI1 engine
+## Police Quest 2
+
+Police Quest 2: The Vengeance (version 1.001.000) on the same SCI-IIGS engine, from the DOS game's own resource files.
+The music and effects are the Roland MT-32 version's, on instruments made for the IIGS; the few sounds with no MT-32
+part use the AdLib version. Saving and restoring use Apple's standard file dialogs.
+
+After the title the game asks for the name of the person in a photo, as on the PC. A wrong name shows Sierra's
+message, and then the game goes on.
+
+| Title screen | The Lytton police station |
+| --- | --- |
+| ![Police Quest 2 title screen on the IIGS](PoliceQuest2/images/pq2-title.png) | ![Police Quest 2 on the IIGS: Sonny Bonds outside the Lytton police station](PoliceQuest2/images/pq2-station.png) |
+
+**Status:** early version 0.1. The start plays, and 71 rooms have been opened and looked at; the story has not been
+played through.
+
+## Codename: Iceman
+
+Codename: Iceman (version 1.023) on the same SCI-IIGS engine, from the DOS game's own resource files. The music and
+effects are the Roland MT-32 version's, on instruments made for the IIGS. Saving and restoring use Apple's standard
+file dialogs. As on the PC, the submarine's coded messages need the code words from the game's manual.
+
+| Title screen | The beach in Tahiti |
+| --- | --- |
+| ![Codename: Iceman title screen on the IIGS](CodenameIceman/images/ice-title.png) | ![Codename: Iceman on the IIGS: Commander Westland on the beach in Tahiti](CodenameIceman/images/ice-beach.png) |
+
+**Status:** early version 0.1. The start plays, and 81 rooms have been opened and checked; the story, the submarine's
+voyage included, has not been played through. A few rooms run a little under the PC's speed at 8 MHz.
+
+## Space Quest I enhanced (VGA)
 
 Space Quest I: The Sarien Encounter, Sierra's 1991 VGA remake, is an SCI1 game: 256 colours, icons and the mouse
 instead of typing. Sierra never made an SCI1 interpreter for the IIGS either, so this needs a second new engine,
@@ -136,7 +168,7 @@ other rooms are silent for now.
 
 ![Space Quest I on the IIGS: the self-destruct countdown starts on the Arcada](SpaceQuest1Enhanced/images/sq1-room4-countdown.png)
 
-**Status:** playable demo 2. The intro and the first rooms play; in this version the save and restore boxes are readable in every
+**Status:** early version 0.2. The intro and the first rooms play; in this version the save and restore boxes are readable in every
 room, the volume slider works and F2 turns the sound off and on; music and sound beyond the intro and that room, and
 more speed for the intro's busiest scenes, come next. It needs a 12 MHz IIGS with 4 MB.
 
@@ -159,7 +191,7 @@ saved games (Apple's standard file dialogs).
 | --- | --- |
 | ![King's Quest V intro on the IIGS: Graham and Cedric the owl](KingsQuest5/images/kq5-cedric.png) | ![King's Quest V intro on the IIGS: Graham talks to Crispin in his house](KingsQuest5/images/kq5-crispin.png) |
 
-**Status:** alpha release, 0.2. The intro and the first two scenes play, and saved games can be restored (0.1 crashed). Known
+**Status:** early version 0.2. The intro and the first two scenes play, and saved games can be restored (0.1 crashed). Known
 issues: the later scenes have not been played through (sixteen were only opened and looked at), and have no music yet; a character right at the top of the
 screen has the wrong colours; colours that shimmer on the PC stay still in the later scenes; walking runs a little under the
 PC's speed at 12 MHz.
@@ -167,7 +199,7 @@ PC's speed at 12 MHz.
 ## Minimum specs
 
 What each disk is built for. Every disk here starts and plays its opening in Cortland, with a ROM 01 and with a ROM 03. Space Quest III
-has also been played on a real IIGS (ROM 01 with a ZipGS accelerator).
+has also been played on a real IIGS (ROM 01, ZipGS accelerator, 4 MB RAM).
 
 | Game | CPU | Memory | Storage |
 | --- | --- | --- | --- |
@@ -175,7 +207,9 @@ has also been played on a real IIGS (ROM 01 with a ZipGS accelerator).
 | Space Quest III | An accelerated IIGS at 8 MHz | 1 MB RAM | A hard disk or 32 MB image |
 | King's Quest IV | An accelerated IIGS at 8 MHz | 1 MB RAM | A hard disk or 32 MB image |
 | King's Quest I | An accelerated IIGS at 8 MHz | 1.25 MB RAM | A hard disk or 32 MB image |
-| Space Quest I enhanced (demo) | Tested at 12 MHz | Tested with 4 MB RAM | A hard disk or 32 MB image |
+| Police Quest 2 | An accelerated IIGS at 8 MHz | 1.25 MB RAM | A hard disk or 32 MB image |
+| Codename: Iceman | An accelerated IIGS at 8 MHz | 1.25 MB RAM | A hard disk or 32 MB image |
+| Space Quest I enhanced | Tested at 12 MHz | Tested with 4 MB RAM | A hard disk or 32 MB image |
 | King's Quest V | Tested at 12 MHz | Tested with 4 MB RAM | A hard disk or 32 MB image |
 
 \* Sierra's usual minimum for its IIGS AGI games (Manhunter 2 runs on Manhunter: New York's interpreter); not
@@ -189,7 +223,7 @@ The disks are ProDOS hard-disk images (`.po`) that boot straight into the game.
 In **Cortland**:
 
 1. File > Disk 1: choose the disk image. The IIGS restarts with it.
-2. Accelerator > Ideal, and Speed > 8 MHz, for Space Quest III, King's Quest IV and King's Quest I; 12 MHz for Space Quest I
+2. Accelerator > Ideal, and Speed > 8 MHz, for Space Quest III, King's Quest IV, King's Quest I, Police Quest 2 and Codename: Iceman; 12 MHz for Space Quest I
    enhanced and King's Quest V. Manhunter 2 needs no accelerator (None).
 3. Machine > Memory: the 4 MB card, which it starts with, is enough for every game.
 
@@ -214,10 +248,11 @@ Quest III, Enter skips the opening. Saved games go in the game's folder unless y
 - **MT-32 instruments:** sampled from [Munt](https://github.com/munt/munt), the MT-32 emulator, with Sierra's
   MT-32 start-up taken from Quest Studios' recording above.
 - **Emulator:** testing in Cortland, my own Apple IIGS emulator (not released yet).
+- **Real machine:** testing on an Apple IIGS (ROM 01) with a ZipGS accelerator and 4 MB of RAM.
 
 ## Legal
 
-This is a personal, non-commercial fan project. Space Quest III, King's Quest IV, King's Quest I, Space Quest I, King's Quest V and
+This is a personal, non-commercial fan project. Space Quest III, King's Quest IV, King's Quest I, Police Quest 2, Codename: Iceman, Space Quest I, King's Quest V and
 Manhunter 2 belong to their rights holders.
 The disk images contain Sierra's game data and interpreter and Apple's system files, and the Space Quest III
 disk also contains instrument samples made from Roland MT-32 ROMs.
