@@ -4,6 +4,12 @@ Personal fan projects that bring Sierra On-Line adventure games to the Apple IIG
 these games for the IIGS. They are tested in [Cortland](https://github.com/virtualwebber/Cortland-Emulator), my own Apple IIGS emulator for Windows, and on a real Apple IIGS with a ZipGS
 accelerator and 4 MB of RAM.
 
+**Sound accuracy.** The IIGS's sound chip doesn't behave quite as Apple's manual says: quiet notes, for example, come out much quieter. So a real IIGS was
+recorded and measured, and Cortland was changed to match it. That makes it possible to judge the converted Roland MT-32 music in the
+emulator and expect much the same from a real machine. So far this is one IIGS, a ROM 01.
+
+How it was measured, and what was found: [How Cortland's sound was matched to a real Apple IIGS](https://github.com/virtualwebber/Cortland-Emulator/blob/main/SoundAccuracy.md).
+
 **These are not finished games.** They are very much a work in progress, with frequent updates, and the music and sound effects are still being adjusted.
 Expect bugs, and changes from one version to the next.
 
@@ -17,7 +23,7 @@ Expect bugs, and changes from one version to the next.
 | Codename: Iceman (1989, SCI) | The same SCI-IIGS engine | Early version 0.1: the title and the opening story, then Commander Westland on the beach in Tahiti, with walking, typed commands, menus and saved games; MT-32 music and effects; the story has not been played through | 8 MHz, 1.25 MB RAM, hard disk | `ICE-SCI-IIGS-v0.1.po` |
 | The Colonel's Bequest (1989, SCI) | The same SCI-IIGS engine | Early version 0.1: the title, the fingerprint check, then Laura Bow in her bedroom as Act 1 begins, with walking, typed commands, menus and saved games; MT-32 music and effects; the story has not been played through | 8 MHz, 1.25 MB RAM, hard disk | `LB1-SCI-IIGS-v0.1.po` |
 | Space Quest I: The Sarien Encounter, enhanced (1991, SCI1 VGA) | SCI1-IIGS, a new SCI1 (256-colour VGA) engine, a fork of SCI-IIGS, aimed at a 12 MHz IIGS with 4 MB | Early version 0.3: the whole intro, then Roger walking with the mouse, icon bar, inventory and saved games; music and sound effects in the whole game, much faster rooms, stereo and the characters' own colours throughout; the later rooms have not been played through | 12 MHz, 4 MB RAM (tested) | `SQ1Enh-IIGS-v0.3.po` |
-| King's Quest V (1990, SCI1 VGA, floppy release) | The same SCI1-IIGS engine | Early version 0.2: the whole intro with its MT-32 music, through to Crispin's house, then Graham walking in the first scenes with the mouse, icon bar, inventory and saved games (Restore Game crashed in 0.1); characters in their own colours and talking faces in the message boxes; the rest of the game has not been played through | 12 MHz, 4 MB RAM (tested) | `KQ5-SCI-IIGS-v0.2.po` |
+| King's Quest V (1990, SCI1 VGA, floppy release) | The same SCI1-IIGS engine | Early version 0.3: the whole intro, through to Crispin's house, then Graham walking in the first scenes with the mouse, icon bar, inventory and saved games; MT-32 music and sound effects in the whole game, stereo with a stereo card, much faster scenes, characters in their own colours and talking faces in the message boxes; the rest of the game has not been played through | 12 MHz, 4 MB RAM (tested) | `KQ5-SCI-IIGS-v0.3.po` |
 
 Each game has its own folder: [ManHunter2](ManHunter2), [SpaceQuest3](SpaceQuest3), [KingsQuest4](KingsQuest4),
 [KingsQuest1](KingsQuest1), [PoliceQuest2](PoliceQuest2), [CodenameIceman](CodenameIceman), [ColonelsBequest](ColonelsBequest), [SpaceQuest1Enhanced](SpaceQuest1Enhanced) and [KingsQuest5](KingsQuest5), with the disk image, the changelog (`CHANGELOG.md`) and pictures.
@@ -213,8 +219,8 @@ saved games (Apple's standard file dialogs).
 | --- | --- |
 | ![King's Quest V intro on the IIGS: Graham and Cedric the owl](KingsQuest5/images/kq5-cedric.png) | ![King's Quest V intro on the IIGS: Graham talks to Crispin in his house](KingsQuest5/images/kq5-crispin.png) |
 
-**Status:** early version 0.2. The intro and the first two scenes play, and saved games can be restored (0.1 crashed). Known
-issues: the later scenes have not been played through (sixteen were only opened and looked at), and have no music yet; a character right at the top of the
+**Status:** early version 0.3. The intro and the first two scenes play. New in this version: music and sound effects in the whole
+game, several at once; stereo; and nearly every scene runs much faster. Known issues: the later scenes have not been played through; a character right at the top of the
 screen has the wrong colours; colours that shimmer on the PC stay still in the later scenes; walking runs a little under the
 PC's speed at 12 MHz.
 
