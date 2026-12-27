@@ -4,7 +4,7 @@
 
 - Music and sound effects in every room, close to a Roland MT-32, played by the IIGS's own sound chip. Version 0.2 had them only in the intro and the first room.
 - The birds in the first scene with Cedric sing as they do on the MT-32: each chirp is played whole.
-- Soft music and effects are soft, as on the MT-32; many played far too loud.
+- Soft music and effects are softer, closer to the MT-32's balance; many played far too loud.
 - The title music, the Sierra logo's music and the first scene's sound effect are redone, much closer to the MT-32, drums included.
 - Stereo, for a IIGS with a stereo card: the instruments are placed left to right as on the MT-32.
 - Several sounds play at once: the music, a room's sound and effects no longer cut each other off.
