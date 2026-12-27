@@ -4,7 +4,6 @@
 
 - Busy scenes animate faster, and rooms change in about half the time; with enough memory a room you go back to appears almost at once.
 - On a slow IIGS (no accelerator) the finished Sierra logo and the title appear at once, so the opening keeps closer to its music.
-- Stereo, for a IIGS with a stereo card: Open-Apple+S places the instruments left to right as on the MT-32, and again for mono as before.
 - The two tunes for when Roger dies are redone from the MT-32: no more crackle on a real IIGS, and the first one's chords have the MT-32's triple strike and pulse.
 
 ## 0.33
