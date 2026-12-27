@@ -1,5 +1,13 @@
 # Space Quest III (IIGS) changelog
 
+## 0.35
+
+- Stereo on a real IIGS: sounds on the left of the opening no longer cut off, and notes heard on both sides are as loud as they should be.
+- The opening music and sound 14 are redone from the MT-32: its shimmering two-tone instruments, fuller bass and stereo; sound 14 no longer crackles.
+- Stereo: music and sounds stay spread over both sides; one side could go quiet in busy moments.
+- The volume box counts from 0 to 14, as the Control Panel does.
+- The game and its music stand still while the Control Panel is open, and go on together from the same place.
+
 ## 0.34
 
 - Busy scenes animate faster, and rooms change in about half the time; with enough memory a room you go back to appears almost at once.
