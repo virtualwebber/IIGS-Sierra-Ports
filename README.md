@@ -1,8 +1,11 @@
 # Apple IIGS ports of Sierra adventures
 
 Personal fan projects that bring Sierra On-Line adventure games to the Apple IIGS. Sierra never released
-these games for the IIGS. They are tested in Cortland, my own Apple IIGS emulator for Windows (not released yet), and on a real Apple IIGS with a ZipGS
+these games for the IIGS. They are tested in [Cortland](https://github.com/virtualwebber/Cortland-Emulator), my own Apple IIGS emulator for Windows, and on a real Apple IIGS with a ZipGS
 accelerator and 4 MB of RAM.
+
+**These are not finished games.** They are very much a work in progress, with frequent updates, and the music and sound effects are still being adjusted.
+Expect bugs, and changes from one version to the next.
 
 | Game | How it works | Where it is | Minimum spec | Disk |
 | --- | --- | --- | --- | --- |
@@ -12,7 +15,7 @@ accelerator and 4 MB of RAM.
 | King's Quest I (1990, SCI remake) | The same SCI-IIGS engine | Early version 0.2: boots to its title screen and starts the game; typed commands work again (0.1 understood none); the music is AdLib based for the moment | 8 MHz, 1.25 MB RAM, hard disk | `KQ1-SCI-IIGS-v0.2.po` |
 | Police Quest 2: The Vengeance (1988, SCI) | The same SCI-IIGS engine | Early version 0.1: the title, the photo check, then Sonny Bonds at the Lytton police station, with walking, typed commands, menus and saved games; MT-32 music and effects; the story has not been played through | 8 MHz, 1.25 MB RAM, hard disk | `PQ2-SCI-IIGS-v0.1.po` |
 | Codename: Iceman (1989, SCI) | The same SCI-IIGS engine | Early version 0.1: the title and the opening story, then Commander Westland on the beach in Tahiti, with walking, typed commands, menus and saved games; MT-32 music and effects; the story has not been played through | 8 MHz, 1.25 MB RAM, hard disk | `ICE-SCI-IIGS-v0.1.po` |
-| Space Quest I: The Sarien Encounter, enhanced (1991, SCI1 VGA) | SCI1-IIGS, a new SCI1 (256-colour VGA) engine, a fork of SCI-IIGS, aimed at a 12 MHz IIGS with 4 MB | Early version 0.2: the whole intro with its MT-32 theme, then Roger walking the Arcada's first rooms with the mouse, icon bar, inventory and saved games; room 4 has its music and effects | 12 MHz, 4 MB RAM (tested) | `SQ1Enh_IIGS_Demo2.po` |
+| Space Quest I: The Sarien Encounter, enhanced (1991, SCI1 VGA) | SCI1-IIGS, a new SCI1 (256-colour VGA) engine, a fork of SCI-IIGS, aimed at a 12 MHz IIGS with 4 MB | Early version 0.3: the whole intro, then Roger walking with the mouse, icon bar, inventory and saved games; music and sound effects in the whole game, much faster rooms, stereo and the characters' own colours throughout; the later rooms have not been played through | 12 MHz, 4 MB RAM (tested) | `SQ1Enh-IIGS-v0.3.po` |
 | King's Quest V (1990, SCI1 VGA, floppy release) | The same SCI1-IIGS engine | Early version 0.2: the whole intro with its MT-32 music, through to Crispin's house, then Graham walking in the first scenes with the mouse, icon bar, inventory and saved games (Restore Game crashed in 0.1); characters in their own colours and talking faces in the message boxes; the rest of the game has not been played through | 12 MHz, 4 MB RAM (tested) | `KQ5-SCI-IIGS-v0.2.po` |
 
 Each game has its own folder: [ManHunter2](ManHunter2), [SpaceQuest3](SpaceQuest3), [KingsQuest4](KingsQuest4),
@@ -156,11 +159,11 @@ instead of typing. Sierra never made an SCI1 interpreter for the IIGS either, so
 SCI1-IIGS, aimed at a 12 MHz IIGS with 4 MB. It runs the DOS game's own resource files; each room's 256 colours
 are fitted to the IIGS's super hi-res (16 palettes of 16 colours) by a plan made on the PC.
 
-The disk plays the whole intro, with SQ1's theme as the MT-32 plays it, streamed from disk. Click during the intro
+The disk plays the whole intro, with SQ1's theme close to how the MT-32 plays it. Click during the intro
 for Sierra's skip dialog. Then Roger walks the Arcada's first rooms: click to walk (with Sierra's own path-finding),
 move the pointer to the top of the screen for the icon bar, and use the inventory, the control panel and saved
-games (Apple's standard file dialogs). The room where the countdown starts has its music and sound effects; the
-other rooms are silent for now.
+games (Apple's standard file dialogs). The whole game has its music and sound effects, played by the IIGS's own
+sound chip, in stereo with a stereo card.
 
 | The Sarien Encounter | Roger Wilco in |
 | --- | --- |
@@ -168,9 +171,9 @@ other rooms are silent for now.
 
 ![Space Quest I on the IIGS: the self-destruct countdown starts on the Arcada](SpaceQuest1Enhanced/images/sq1-room4-countdown.png)
 
-**Status:** early version 0.2. The intro and the first rooms play; in this version the save and restore boxes are readable in every
-room, the volume slider works and F2 turns the sound off and on; music and sound beyond the intro and that room, and
-more speed for the intro's busiest scenes, come next. It needs a 12 MHz IIGS with 4 MB.
+**Status:** early version 0.3. New in this version: music and sound effects in the whole game, several at once; busy rooms and
+the intro run much faster; stereo; the characters keep their own colours in every room; and the game stands still while the
+Control Panel is open. It has not been played through.
 
 ## King's Quest V
 
@@ -220,7 +223,7 @@ targets a 12 MHz IIGS with 4 MB.
 
 The disks are ProDOS hard-disk images (`.po`) that boot straight into the game.
 
-In **Cortland**:
+In **[Cortland](https://github.com/virtualwebber/Cortland-Emulator)**:
 
 1. File > Disk 1: choose the disk image. The IIGS restarts with it.
 2. Accelerator > Ideal, and Speed > 8 MHz, for Space Quest III, King's Quest IV, King's Quest I, Police Quest 2 and Codename: Iceman; 12 MHz for Space Quest I
@@ -247,7 +250,7 @@ Quest III, Enter skips the opening. Saved games go in the game's folder unless y
   was also a help.
 - **MT-32 instruments:** sampled from [Munt](https://github.com/munt/munt), the MT-32 emulator, with Sierra's
   MT-32 start-up taken from Quest Studios' recording above.
-- **Emulator:** testing in Cortland, my own Apple IIGS emulator (not released yet).
+- **Emulator:** testing in [Cortland](https://github.com/virtualwebber/Cortland-Emulator), my own Apple IIGS emulator.
 - **Real machine:** testing on an Apple IIGS (ROM 01) with a ZipGS accelerator and 4 MB of RAM.
 
 ## Legal

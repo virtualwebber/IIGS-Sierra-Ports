@@ -1,5 +1,16 @@
 # Space Quest I enhanced (IIGS) changelog
 
+## 0.3
+
+- The game and its music stand still while the Control Panel is open, and go on together from the same place.
+- Much faster: busy rooms and the intro run up to seven times as fast, most rooms more than twice; walking may be quicker too.
+- Stereo, for a IIGS with a stereo card: the instruments are placed left to right as on the MT-32, always on.
+- Colours move in the later rooms too: both hyperspace flights, the exploding ship and the glowing eyes in Droids-B-Us.
+- Music and sound effects in the whole game, close to a Roland MT-32, played by the IIGS's own sound chip; only the intro and the first rooms had any.
+- Several sounds play at once: the music, a room's sound and effects no longer cut each other off.
+- The music carries on where it was after a saved game is restored.
+- Roger and the other characters have their own colours in every room, also in the spacesuit and the red uniform; past the first rooms they were mostly grey.
+
 ## 0.2
 
 - Engine: a colour an actor brings along is matched to the screen's palettes when it first appears (King's Quest V's later rooms).
