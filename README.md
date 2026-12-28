@@ -16,7 +16,7 @@ Expect bugs, and changes from one version to the next.
 | Game | How it works | Where it is | Minimum spec | Disk |
 | --- | --- | --- | --- | --- |
 | Manhunter 2: San Francisco (1989, AGI) | The DOS game data runs on Sierra's own IIGS AGI interpreter from Manhunter: New York | Version 0.21: plays from the opening to the ending (checked with a scripted playthrough in an emulator); the last puzzle, where one place could not be selected, is fixed. The PC sound is converted to IIGS music, with some of New York's own IIGS sound effects, and the menus show the IIGS keys. Parked | Stock IIGS (2.8 MHz), 512K RAM*, hard disk | `ManHunter2-SF-IIGS-v0.21.po` |
-| Space Quest III (1989, SCI) | SCI-IIGS, a new SCI0 interpreter written from scratch in 65816 assembly | Early playable version 0.36: the full opening, then the junk freighter, with walking, typed commands, menus and saved games; MT-32 music and effects for the whole game; Sierra's picture transitions, faster animation and room changes, stereo with a stereo card, Sierra's own digital recordings for nine effects, and quitting back to the IIGS | 8 MHz, 1 MB RAM, hard disk | `SQ3-IIGS-v0.36.po` |
+| Space Quest III (1989, SCI) | SCI-IIGS, a new SCI0 interpreter written from scratch in 65816 assembly | Early playable version 0.40: the full opening, then the junk freighter, with walking, typed commands, menus and saved games; MT-32 music and effects for the whole game; Sierra's picture transitions, faster animation and room changes, stereo with a stereo card, Sierra's own digital recordings for nine effects, and quitting back to the IIGS | 8 MHz, 1 MB RAM, hard disk | `SQ3-IIGS-v0.40.po` |
 | King's Quest IV (1988, SCI) | The same SCI-IIGS engine | Early version 0.24: boots, the title and the opening play through to Rosella on the beach, with the music from Sierra's own IIGS version; typed commands work again (0.21 and 0.22 understood none); inventory items have descriptions, and skin and brown no longer clash; no longer stops when Lolotte's goons appear; faster animation when several characters move | 8 MHz, 1 MB RAM, hard disk | `KQ4-SCI-IIGS-v0.24.po` |
 | King's Quest I (1990, SCI remake) | The same SCI-IIGS engine | Early version 0.2: boots to its title screen and starts the game; typed commands work again (0.1 understood none); the music is AdLib based for the moment | 8 MHz, 1.25 MB RAM, hard disk | `KQ1-SCI-IIGS-v0.2.po` |
 | Police Quest 2: The Vengeance (1988, SCI) | The same SCI-IIGS engine | Early version 0.1: the title, the photo check, then Sonny Bonds at the Lytton police station, with walking, typed commands, menus and saved games; MT-32 music and effects; the story has not been played through | 8 MHz, 1.25 MB RAM, hard disk | `PQ2-SCI-IIGS-v0.1.po` |
@@ -78,7 +78,7 @@ interpreter, so the game behaves as it does on the PC.
 | --- | --- |
 | ![Space Quest III intro: the scanner scene](SpaceQuest3/images/sq3-scanner.png) | ![Space Quest III intro: Roger's escape pod in the junk bay](SpaceQuest3/images/sq3-junkbay.png) |
 
-**Status:** early playable version 0.36. The opening and the junk freighter play, the MT-32 music and effects have
+**Status:** early playable version 0.40. The opening and the junk freighter play, the MT-32 music and effects have
 been checked one by one against a real MT-32 (emulated), and quitting returns to the IIGS. Version 0.3 plays
 Sierra's own digital recordings for nine sound effects and makes light grey a step darker; 0.31 speeds up
 animation. Version 0.32 understands typed commands again (0.3 and 0.31 did not), runs in 1 MB with the full MT-32
@@ -88,7 +88,9 @@ full speed while notes fade, and makes the game's volume setting and the Control
 in about half the time and animates busy scenes faster, plays the music in stereo on a IIGS with a stereo card, and
 no longer crackles in the music after Roger dies. Version 0.35 redoes the opening music from the MT-32 and corrects the stereo on a real
 IIGS, where sounds on the left could cut off. Version 0.36 puts the escape pod's tune and Roger's wake-up music in the opening back at their right
-pitch (wrong in 0.35), understands plurals in typed commands, and no longer leaves old pieces of picture on the screen. The opening still runs a little slower than on the PC at 8 MHz.
+pitch (wrong in 0.35), understands plurals in typed commands, and no longer leaves old pieces of picture on the screen. Version 0.40 redoes
+more than thirty sounds from the MT-32, from the cockpit to the end of the game, removes small clicks between sounds, and stops the
+music while the game is paused. The opening still runs a little slower than on the PC at 8 MHz.
 
 ## King's Quest IV
 

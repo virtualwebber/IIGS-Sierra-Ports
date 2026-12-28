@@ -1,5 +1,28 @@
 # Space Quest III (IIGS) changelog
 
+## 0.40
+
+- No more small clicks when one sound cuts another off, or when music starts again after a sound.
+- Pausing the game stops the music and sounds, and they go on from the same place.
+- A sound that is one recording can repeat, and a loud one plays at full volume on both sides.
+- The snake on Phleebhut (sound 37) is redone from the MT-32: a bright hiss, as loud as it plays it.
+- Fourteen sounds from Phleebhut's second half to the end (16, 26, 36, 44, 46, 48, 50, 51, 78, 81, 86, 91, 93, 99) are redone from the MT-32: closer in tone, better placed left and right, and nearer to its loudness.
+- Three effects in the ScumSoft and arrival scenes (84, 85, 103) are no longer far too loud.
+- The three sounds of the scene after the opening (64, 65, 66) are closer to the MT-32 and as loud as it plays them.
+- ScumSoft's face scanner (sound 67) has the right tone, is no longer cut short and is no longer too loud.
+- Arnoid landing and walking unseen (sound 58): the wind howls, both sides are even, the footsteps are clean and the last one rings out.
+- Arnoid's music after the first light speed (sound 10): three instruments were flat, bright and hissy; they waver as on the MT-32 now.
+- The screens that said "PRESS F6" (cockpit, Monolith Burger, Astro Chicken) name the IIGS's key: SHIFT+6.
+- The light speed sound (sound 9) was a flat, hissy tone: it wavers gently now, as on the MT-32.
+- The ship's engine starting (sound 40) was far too quiet, with a trill the MT-32 doesn't have: made again from clean rising tones.
+- Sound 30 is redone from the MT-32: its hits stay in the middle and no longer ring like metal, and the violin doesn't hang on its top note.
+- The ship flying to and from a planet (sound 38) is redone from the MT-32: fuller, even on both sides, and without the false hiss.
+- The scanner's sound (the grid screen) is redone from the MT-32: no more crackle or jumping from side to side.
+- The gun in the fighter battle was far too quiet: now as loud against the explosions as on the MT-32, and clearer.
+- Sound 69 is redone from the MT-32: fuller, and its tone matches the MT-32's.
+- Sound 22 (the wind) is redone from the MT-32: smoother, with less hiss.
+- Sounds 27, 31, 32 and 33 (the explosion) are redone from the MT-32: no more crackle, wobble or hopping from side to side.
+
 ## 0.36
 
 - Music and sounds play at their right pitch again after the opening song; in 0.35 most were wrong, the pod's tune and Roger's wake-up music most of all.
