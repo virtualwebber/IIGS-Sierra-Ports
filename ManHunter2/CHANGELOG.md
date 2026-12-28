@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 0.21
+
+- Fixed: in the last puzzle (the control panel where you free the slaves), one place could not be selected and the figure there was drawn at the left edge.
+
 ## 0.2
 
 - Fixed: the opening could stop with "No memory" in the globe scene if you didn't skip it.
