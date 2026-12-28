@@ -1,5 +1,15 @@
 # Space Quest III (IIGS) changelog
 
+## 0.36
+
+- Music and sounds play at their right pitch again after the opening song; in 0.35 most were wrong, the pod's tune and Roger's wake-up music most of all.
+- No faint extra tone under some notes at the start of a sound.
+- Sounds that play a set number of times tell the game when they have finished, so a scene waiting for one goes on.
+- Blocks of an old picture no longer stay on the screen when a scene draws its picture afresh.
+- A typed line ending in a plural or a word with an ending ("look at guys") is understood; leftovers of an earlier line were read after it.
+- After a long time going between busy rooms, message boxes and moving characters no longer stay behind on the picture.
+- In the GS/OS Finder the game's folder has its own picture.
+
 ## 0.35
 
 - Stereo on a real IIGS: sounds on the left of the opening no longer cut off, and notes heard on both sides are as loud as they should be.
