@@ -2,9 +2,14 @@
 
 ## 0.40
 
+### Engine changes (every SCI0 game gets these)
+
 - No more small clicks when one sound cuts another off, or when music starts again after a sound.
 - Pausing the game stops the music and sounds, and they go on from the same place.
 - A sound that is one recording can repeat, and a loud one plays at full volume on both sides.
+
+### This game only
+
 - The snake on Phleebhut (sound 37) is redone from the MT-32: a bright hiss, as loud as it plays it.
 - Fourteen sounds from Phleebhut's second half to the end (16, 26, 36, 44, 46, 48, 50, 51, 78, 81, 86, 91, 93, 99) are redone from the MT-32: closer in tone, better placed left and right, and nearer to its loudness.
 - Three effects in the ScumSoft and arrival scenes (84, 85, 103) are no longer far too loud.
@@ -25,12 +30,17 @@
 
 ## 0.36
 
+### Engine changes (every SCI0 game gets these)
+
 - Music and sounds play at their right pitch again after the opening song; in 0.35 most were wrong, the pod's tune and Roger's wake-up music most of all.
 - No faint extra tone under some notes at the start of a sound.
 - Sounds that play a set number of times tell the game when they have finished, so a scene waiting for one goes on.
 - Blocks of an old picture no longer stay on the screen when a scene draws its picture afresh.
 - A typed line ending in a plural or a word with an ending ("look at guys") is understood; leftovers of an earlier line were read after it.
 - After a long time going between busy rooms, message boxes and moving characters no longer stay behind on the picture.
+
+### This game only
+
 - In the GS/OS Finder the game's folder has its own picture.
 
 ## 0.35
