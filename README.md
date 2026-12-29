@@ -6,42 +6,29 @@ accelerator and 4 MB of RAM.
 
 **Sound accuracy.** The IIGS's sound chip doesn't behave quite as Apple's manual says: quiet notes, for example, come out much quieter. So a real IIGS was
 recorded and measured, and Cortland was changed to match it. That makes it possible to judge the converted Roland MT-32 music in the
-emulator and expect much the same from a real machine. So far this is one IIGS, a ROM 01.
+emulator and expect much the same from a real machine.
 
 How it was measured, and what was found: [How Cortland's sound was matched to a real Apple IIGS](https://github.com/virtualwebber/Cortland-Emulator/blob/main/SoundAccuracy.md).
 
-**These are not finished games.** They are very much a work in progress, with frequent updates, and the music and sound effects are still being adjusted.
+**These are not finished games.** They should all be playable, but they are very much a work in progress, with frequent updates, and the music and sound effects are still being adjusted.
 Expect bugs, and changes from one version to the next.
+
+The games are listed from the most complete to the least.
 
 | Game | Version | State | How it works | Where it is | Minimum spec | Disk |
 | --- | --- | --- | --- | --- | --- | --- |
-| Manhunter 2: San Francisco (1989, AGI) | 0.21 | In progress | The DOS game data runs on Sierra's own IIGS AGI interpreter from Manhunter: New York | Plays from the opening to the ending (checked with a scripted playthrough in an emulator); the last puzzle, where one place could not be selected, is fixed. The PC sound is converted to IIGS music, with some of New York's own IIGS sound effects, and the menus show the IIGS keys | Stock IIGS (2.8 MHz), 512K RAM*, hard disk | `ManHunter2-SF-IIGS-v0.21.po` |
-| Space Quest III (1989, SCI) | 0.40 | In progress | SCI-IIGS, a new SCI0 interpreter written from scratch in 65816 assembly | The full opening, then the junk freighter, with walking, typed commands, menus and saved games; MT-32 music and effects for the whole game; Sierra's picture transitions, faster animation and room changes, stereo with a stereo card, Sierra's own digital recordings for nine effects, and quitting back to the IIGS | 8 MHz, 1 MB RAM, hard disk | `SQ3-IIGS-v0.40.po` |
-| King's Quest IV (1988, SCI) | 0.24 | In progress | The same SCI-IIGS engine | Boots, the title and the opening play through to Rosella on the beach, with the music from Sierra's own IIGS version; typed commands work again (0.21 and 0.22 understood none); inventory items have descriptions, and skin and brown no longer clash; no longer stops when Lolotte's goons appear; faster animation when several characters move | 8 MHz, 1 MB RAM, hard disk | `KQ4-SCI-IIGS-v0.24.po` |
-| King's Quest I (1990, SCI remake) | 0.2 | In progress | The same SCI-IIGS engine | Boots to its title screen and starts the game; typed commands work again (0.1 understood none); the music is AdLib based for the moment | 8 MHz, 1.25 MB RAM, hard disk | `KQ1-SCI-IIGS-v0.2.po` |
-| Police Quest 2: The Vengeance (1988, SCI) | 0.1 | In progress | The same SCI-IIGS engine | The title, the photo check, then Sonny Bonds at the Lytton police station, with walking, typed commands, menus and saved games; MT-32 music and effects; the story has not been played through | 8 MHz, 1.25 MB RAM, hard disk | `PQ2-SCI-IIGS-v0.1.po` |
-| Codename: Iceman (1989, SCI) | 0.1 | In progress | The same SCI-IIGS engine | The title and the opening story, then Commander Westland on the beach in Tahiti, with walking, typed commands, menus and saved games; MT-32 music and effects; the story has not been played through | 8 MHz, 1.25 MB RAM, hard disk | `ICE-SCI-IIGS-v0.1.po` |
-| The Colonel's Bequest (1989, SCI) | 0.1 | In progress | The same SCI-IIGS engine | The title, the fingerprint check, then Laura Bow in her bedroom as Act 1 begins, with walking, typed commands, menus and saved games; MT-32 music and effects; the story has not been played through | 8 MHz, 1.25 MB RAM, hard disk | `LB1-SCI-IIGS-v0.1.po` |
+| Space Quest III (1989, SCI) | 0.50 | In progress | SCI-IIGS, a new SCI0 interpreter written from scratch in 65816 assembly | The full opening, then the junk freighter, with walking, typed commands, menus and saved games; MT-32 music and effects for the whole game; Sierra's picture transitions, faster animation and room changes, stereo with a stereo card, Sierra's own digital recordings for nine effects, and quitting back to the IIGS | 8 MHz, 1.25 MB RAM, hard disk | `SQ3-IIGS-v0.50.po` |
 | Space Quest I: The Sarien Encounter, enhanced (1991, SCI1 VGA) | 0.3 | In progress | SCI1-IIGS, a new SCI1 (256-colour VGA) engine, a fork of SCI-IIGS, aimed at a 12 MHz IIGS with 4 MB | The whole intro, then Roger walking with the mouse, icon bar, inventory and saved games; music and sound effects in the whole game, much faster rooms, stereo and the characters' own colours throughout; the later rooms have not been played through | 12 MHz, 4 MB RAM (tested) | `SQ1Enh-IIGS-v0.3.po` |
 | King's Quest V (1990, SCI1 VGA, floppy release) | 0.3 | In progress | The same SCI1-IIGS engine | The whole intro, through to Crispin's house, then Graham walking in the first scenes with the mouse, icon bar, inventory and saved games; MT-32 music and sound effects in the whole game, stereo with a stereo card, much faster scenes, characters in their own colours and talking faces in the message boxes; the rest of the game has not been played through | 12 MHz, 4 MB RAM (tested) | `KQ5-SCI-IIGS-v0.3.po` |
+| King's Quest IV (1988, SCI) | 0.25 | In progress | The same SCI-IIGS engine as Space Quest III | Boots, the title and the opening play through to Rosella on the beach, with the opening's music on MT-32 instruments and the rest from Sierra's own IIGS version; typed commands work again (0.21 and 0.22 understood none); inventory items have descriptions, and skin and brown no longer clash; no longer stops when Lolotte's goons appear; faster animation when several characters move | 8 MHz, 1.25 MB RAM, hard disk | `KQ4-SCI-IIGS-v0.25.po` |
+| Manhunter 2: San Francisco (1989, AGI) | 0.21 | In progress | The DOS game data runs on Sierra's own IIGS AGI interpreter from Manhunter: New York | Plays from the opening to the ending (checked with a scripted playthrough in an emulator); the last puzzle, where one place could not be selected, is fixed. The PC sound is converted to IIGS music, with some of New York's own IIGS sound effects, and the menus show the IIGS keys | Stock IIGS (2.8 MHz), 512K RAM*, hard disk | `ManHunter2-SF-IIGS-v0.21.po` |
+| King's Quest I (1990, SCI remake) | 0.2 | In progress | The same SCI-IIGS engine as Space Quest III | Boots to its title screen and starts the game; typed commands work again (0.1 understood none); the music is AdLib based for the moment | 8 MHz, 1.25 MB RAM, hard disk | `KQ1-SCI-IIGS-v0.2.po` |
+| Police Quest 2: The Vengeance (1988, SCI) | 0.1 | In progress | The same SCI-IIGS engine as Space Quest III | The title, the photo check, then Sonny Bonds at the Lytton police station, with walking, typed commands, menus and saved games; MT-32 music and effects; the story has not been played through | 8 MHz, 1.25 MB RAM, hard disk | `PQ2-SCI-IIGS-v0.1.po` |
+| Codename: Iceman (1989, SCI) | 0.1 | In progress | The same SCI-IIGS engine | The title and the opening story, then Commander Westland on the beach in Tahiti, with walking, typed commands, menus and saved games; MT-32 music and effects; the story has not been played through | 8 MHz, 1.25 MB RAM, hard disk | `ICE-SCI-IIGS-v0.1.po` |
+| The Colonel's Bequest (1989, SCI) | 0.1 | In progress | The same SCI-IIGS engine | The title, the fingerprint check, then Laura Bow in her bedroom as Act 1 begins, with walking, typed commands, menus and saved games; MT-32 music and effects; the story has not been played through | 8 MHz, 1.25 MB RAM, hard disk | `LB1-SCI-IIGS-v0.1.po` |
 
-Each game has its own folder: [ManHunter2](ManHunter2), [SpaceQuest3](SpaceQuest3), [KingsQuest4](KingsQuest4),
-[KingsQuest1](KingsQuest1), [PoliceQuest2](PoliceQuest2), [CodenameIceman](CodenameIceman), [ColonelsBequest](ColonelsBequest), [SpaceQuest1Enhanced](SpaceQuest1Enhanced) and [KingsQuest5](KingsQuest5), with the disk image, the changelog (`CHANGELOG.md`) and pictures.
-
-## Manhunter 2: San Francisco
-
-Sierra released Manhunter: New York for the IIGS, but not the San Francisco sequel. Sierra's AGI interpreter
-keeps the game data separate from the engine, so the San Francisco DOS data was repacked for the New York
-interpreter: the files were renamed to its game ID, the ID was patched, and the PC's 3-voice sound was
-converted to IIGS MIDI sequences played on New York's sampled instruments. Two effects (the most used one and
-the flying orbs) use New York's own recorded IIGS samples. The menus and help show the IIGS keys, as in New
-York (`<Shift> 5` to save).
-
-![Manhunter 2: San Francisco title screen on the IIGS](ManHunter2/images/mh2-title.png)
-
-| Opening | First street scene |
-| --- | --- |
-| ![Manhunter 2 opening on the IIGS](ManHunter2/images/mh2-opening.png) | ![Manhunter 2 street scene on the IIGS](ManHunter2/images/mh2-street.png) |
+Each game has its own folder: [SpaceQuest3](SpaceQuest3), [SpaceQuest1Enhanced](SpaceQuest1Enhanced), [KingsQuest5](KingsQuest5),
+[KingsQuest4](KingsQuest4), [ManHunter2](ManHunter2), [KingsQuest1](KingsQuest1), [PoliceQuest2](PoliceQuest2), [CodenameIceman](CodenameIceman) and [ColonelsBequest](ColonelsBequest), with the disk image, the changelog (`CHANGELOG.md`) and pictures.
 
 ## Space Quest III: the SCI-IIGS engine
 
@@ -78,7 +65,7 @@ interpreter, so the game behaves as it does on the PC.
 | --- | --- |
 | ![Space Quest III intro: the scanner scene](SpaceQuest3/images/sq3-scanner.png) | ![Space Quest III intro: Roger's escape pod in the junk bay](SpaceQuest3/images/sq3-junkbay.png) |
 
-**Status:** early playable version 0.40. The opening and the junk freighter play, the MT-32 music and effects have
+**Status:** early playable version 0.50. The opening and the junk freighter play, the MT-32 music and effects have
 been checked one by one against a real MT-32 (emulated), and quitting returns to the IIGS. Version 0.3 plays
 Sierra's own digital recordings for nine sound effects and makes light grey a step darker; 0.31 speeds up
 animation. Version 0.32 understands typed commands again (0.3 and 0.31 did not), runs in 1 MB with the full MT-32
@@ -90,95 +77,9 @@ no longer crackles in the music after Roger dies. Version 0.35 redoes the openin
 IIGS, where sounds on the left could cut off. Version 0.36 puts the escape pod's tune and Roger's wake-up music in the opening back at their right
 pitch (wrong in 0.35), understands plurals in typed commands, and no longer leaves old pieces of picture on the screen. Version 0.40 redoes
 more than thirty sounds from the MT-32, from the cockpit to the end of the game, removes small clicks between sounds, and stops the
-music while the game is paused. The opening still runs a little slower than on the PC at 8 MHz.
-
-## King's Quest IV
-
-King's Quest IV: The Perils of Rosella runs on the same SCI-IIGS engine as Space Quest III, from the DOS game's
-own resource files. The copy-protection question is skipped, and saving and restoring use Apple's standard file
-dialogs, as in Space Quest III. The music is Sierra's own IIGS version of King's Quest IV (the AGI one), played
-the way that version's interpreter and Apple's Note Synthesizer play it. Three sounds that version doesn't have
-play on instruments made from the Roland MT-32.
-
-Two things go beyond Sierra's SCI version, after a playtester's feedback. Looking at an inventory item shows a
-description under its name and picture, taken from Sierra's IIGS version (the SCI version shows only the
-picture). Skin is a little lighter and brown a little darker than the standard EGA colours, so they no longer
-clash.
-
-| Title screen | The throne room |
-| --- | --- |
-| ![King's Quest IV title drawn by SCI-IIGS](KingsQuest4/images/kq4-title.png) | ![King's Quest IV opening: the throne room](KingsQuest4/images/kq4-opening.png) |
-
-| King Graham's bedside | Rosella on the beach |
-| --- | --- |
-| ![King's Quest IV opening: King Graham's bedside](KingsQuest4/images/kq4-bedside.png) | ![King's Quest IV: Rosella on the beach in Tamir](KingsQuest4/images/kq4-beach.png) |
-
-**Status:** early version 0.24. The game boots and the opening plays through to Rosella on the beach, with Sierra's
-IIGS music. Characters behind a text box or menu now stay drawn when it closes. Version 0.21 fixes a stop when
-Lolotte's goons appear, found by a playtester; 0.22 keeps characters moving at speed when several are on screen.
-Version 0.23 understands typed commands again (0.21 and 0.22 did not), fixes a freeze after about 18 minutes, runs in 1 MB
-and removes clicks when music stops or changes. Version 0.24 plays Sierra's IIGS music in 1 MB too, and has no AdLib music any more.
-
-## King's Quest I
-
-King's Quest I: Quest for the Crown, the 1990 SCI remake (version 1.000.051), on the same SCI-IIGS engine. The music
-is AdLib based for the moment.
-
-| Title screen | The opening: the castle of Daventry |
-| --- | --- |
-| ![King's Quest I title screen drawn by SCI-IIGS](KingsQuest1/images/kq1-title.png) | ![King's Quest I opening: the castle of Daventry](KingsQuest1/images/kq1-opening.png) |
-
-The title screen is from the IIGS build. The castle is drawn by the project's PC reference interpreter
-from King's Quest I's own data.
-
-**Status:** early version 0.2. The game boots to its title screen (Introduction, Begin Game, Credits, Continue
-Game), and Begin Game starts the game. Typed commands work again (0.1 understood none). It needs 1.25 MB for now. The music is AdLib based for the moment.
-
-## Police Quest 2
-
-Police Quest 2: The Vengeance (version 1.001.000) on the same SCI-IIGS engine, from the DOS game's own resource files.
-The music and effects are the Roland MT-32 version's, on instruments made for the IIGS; the few sounds with no MT-32
-part use the AdLib version. Saving and restoring use Apple's standard file dialogs.
-
-After the title the game asks for the name of the person in a photo, as on the PC. A wrong name shows Sierra's
-message, and then the game goes on.
-
-| Title screen | The Lytton police station |
-| --- | --- |
-| ![Police Quest 2 title screen on the IIGS](PoliceQuest2/images/pq2-title.png) | ![Police Quest 2 on the IIGS: Sonny Bonds outside the Lytton police station](PoliceQuest2/images/pq2-station.png) |
-
-**Status:** early version 0.1. The start plays, and 71 rooms have been opened and looked at; the story has not been
-played through.
-
-## Codename: Iceman
-
-Codename: Iceman (version 1.023) on the same SCI-IIGS engine, from the DOS game's own resource files. The music and
-effects are the Roland MT-32 version's, on instruments made for the IIGS. Saving and restoring use Apple's standard
-file dialogs. As on the PC, the submarine's coded messages need the code words from the game's manual.
-
-| Title screen | The beach in Tahiti |
-| --- | --- |
-| ![Codename: Iceman title screen on the IIGS](CodenameIceman/images/ice-title.png) | ![Codename: Iceman on the IIGS: Commander Westland on the beach in Tahiti](CodenameIceman/images/ice-beach.png) |
-
-**Status:** early version 0.1. The start plays, and 81 rooms have been opened and checked; the story, the submarine's
-voyage included, has not been played through. A few rooms run a little under the PC's speed at 8 MHz.
-
-## The Colonel's Bequest
-
-The Colonel's Bequest (version 1.000.046, SCI 0.000.631), the first Laura Bow mystery, on the same SCI-IIGS engine, from
-the DOS game's own resource files. The music and effects are the Roland MT-32 version's, on instruments made for the
-IIGS's Ensoniq sound chip; the few sounds with no MT-32 part use the AdLib version. The game's volume setting and the
-Control Panel's Sound volume are one. Saving and restoring use Apple's standard file dialogs.
-
-After the title the game asks whose fingerprint it shows, as on the PC. A wrong name shows Sierra's message, and then
-the game goes on.
-
-| Title screen | Laura's bedroom |
-| --- | --- |
-| ![The Colonel's Bequest title screen on the IIGS](ColonelsBequest/images/lb1-title.png) | ![The Colonel's Bequest on the IIGS: Laura Bow in her bedroom in Act 1](ColonelsBequest/images/lb1-bedroom.png) |
-
-**Status:** early version 0.1. The start plays, and 60 rooms have been opened and checked; the story has not been played
-through. A few rooms run a little under the PC's speed at 8 MHz.
+music while the game is paused. Version 0.50 adds the MT-32 music's drums, which were missing, to thirteen pieces, redoes the sounds of Phleebhut
+(the wind, the lightning, the snake and the pods), and makes chance different at every start, so Arnoid no longer behaves the same each
+time. Any key closes the speech bubbles in and outside Fester's shop. It needs 1.25 MB of memory. The opening still runs a little slower than on the PC at 8 MHz.
 
 ## Space Quest I enhanced (VGA)
 
@@ -227,6 +128,111 @@ game, several at once; stereo; and nearly every scene runs much faster. Known is
 screen has the wrong colours; colours that shimmer on the PC stay still in the later scenes; walking runs a little under the
 PC's speed at 12 MHz.
 
+## King's Quest IV
+
+King's Quest IV: The Perils of Rosella runs on the same SCI-IIGS engine as Space Quest III, from the DOS game's
+own resource files. The copy-protection question is skipped, and saving and restoring use Apple's standard file
+dialogs, as in Space Quest III. The music is Sierra's own IIGS version of King's Quest IV (the AGI one), played
+the way that version's interpreter and Apple's Note Synthesizer play it. The opening's music, and three sounds that
+version doesn't have, play on instruments made from the Roland MT-32.
+
+Two things go beyond Sierra's SCI version, after a playtester's feedback. Looking at an inventory item shows a
+description under its name and picture, taken from Sierra's IIGS version (the SCI version shows only the
+picture). Skin is a little lighter and brown a little darker than the standard EGA colours, so they no longer
+clash.
+
+| Title screen | The throne room |
+| --- | --- |
+| ![King's Quest IV title drawn by SCI-IIGS](KingsQuest4/images/kq4-title.png) | ![King's Quest IV opening: the throne room](KingsQuest4/images/kq4-opening.png) |
+
+| King Graham's bedside | Rosella on the beach |
+| --- | --- |
+| ![King's Quest IV opening: King Graham's bedside](KingsQuest4/images/kq4-bedside.png) | ![King's Quest IV: Rosella on the beach in Tamir](KingsQuest4/images/kq4-beach.png) |
+
+**Status:** early version 0.25. The game boots and the opening plays through to Rosella on the beach, now with its
+music on MT-32 instruments; the rest of the game has Sierra's IIGS music. Characters behind a text box or menu now stay drawn when it closes. Version 0.21 fixes a stop when
+Lolotte's goons appear, found by a playtester; 0.22 keeps characters moving at speed when several are on screen.
+Version 0.23 understands typed commands again (0.21 and 0.22 did not), fixes a freeze after about 18 minutes, runs in 1 MB
+and removes clicks when music stops or changes. Version 0.24 plays Sierra's IIGS music in 1 MB too, and has no AdLib music any more.
+Version 0.25 plays the opening's music on MT-32 instruments, in stereo with a stereo card, changes rooms in about half the time, keeps
+steady time in busy music, stops the music while the game is paused, and makes random events differ each time you start. It needs 1.25 MB of memory.
+
+## Manhunter 2: San Francisco
+
+Sierra released Manhunter: New York for the IIGS, but not the San Francisco sequel. Sierra's AGI interpreter
+keeps the game data separate from the engine, so the San Francisco DOS data was repacked for the New York
+interpreter: the files were renamed to its game ID, the ID was patched, and the PC's 3-voice sound was
+converted to IIGS MIDI sequences played on New York's sampled instruments. Two effects (the most used one and
+the flying orbs) use New York's own recorded IIGS samples. The menus and help show the IIGS keys, as in New
+York (`<Shift> 5` to save).
+
+![Manhunter 2: San Francisco title screen on the IIGS](ManHunter2/images/mh2-title.png)
+
+| Opening | First street scene |
+| --- | --- |
+| ![Manhunter 2 opening on the IIGS](ManHunter2/images/mh2-opening.png) | ![Manhunter 2 street scene on the IIGS](ManHunter2/images/mh2-street.png) |
+
+## King's Quest I
+
+King's Quest I: Quest for the Crown, the 1990 SCI remake (version 1.000.051), on the same SCI-IIGS engine as Space Quest III. The music
+is AdLib based for the moment.
+
+| Title screen | The opening: the castle of Daventry |
+| --- | --- |
+| ![King's Quest I title screen drawn by SCI-IIGS](KingsQuest1/images/kq1-title.png) | ![King's Quest I opening: the castle of Daventry](KingsQuest1/images/kq1-opening.png) |
+
+The title screen is from the IIGS build. The castle is drawn by the project's PC reference interpreter
+from King's Quest I's own data.
+
+**Status:** early version 0.2. The game boots to its title screen (Introduction, Begin Game, Credits, Continue
+Game), and Begin Game starts the game. Typed commands work again (0.1 understood none). It needs 1.25 MB for now. The music is AdLib based for the moment.
+
+## Police Quest 2
+
+Police Quest 2: The Vengeance (version 1.001.000) on the same SCI-IIGS engine as Space Quest III, from the DOS game's own resource files.
+The music and effects are the Roland MT-32 version's, on instruments made for the IIGS; the few sounds with no MT-32
+part use the AdLib version. Saving and restoring use Apple's standard file dialogs.
+
+After the title the game asks for the name of the person in a photo, as on the PC. A wrong name shows Sierra's
+message, and then the game goes on.
+
+| Title screen | The Lytton police station |
+| --- | --- |
+| ![Police Quest 2 title screen on the IIGS](PoliceQuest2/images/pq2-title.png) | ![Police Quest 2 on the IIGS: Sonny Bonds outside the Lytton police station](PoliceQuest2/images/pq2-station.png) |
+
+**Status:** early version 0.1. The start plays, and 71 rooms have been opened and looked at; the story has not been
+played through.
+
+## Codename: Iceman
+
+Codename: Iceman (version 1.023) on the same SCI-IIGS engine, from the DOS game's own resource files. The music and
+effects are the Roland MT-32 version's, on instruments made for the IIGS. Saving and restoring use Apple's standard
+file dialogs. As on the PC, the submarine's coded messages need the code words from the game's manual.
+
+| Title screen | The beach in Tahiti |
+| --- | --- |
+| ![Codename: Iceman title screen on the IIGS](CodenameIceman/images/ice-title.png) | ![Codename: Iceman on the IIGS: Commander Westland on the beach in Tahiti](CodenameIceman/images/ice-beach.png) |
+
+**Status:** early version 0.1. The start plays, and 81 rooms have been opened and checked; the story, the submarine's
+voyage included, has not been played through. A few rooms run a little under the PC's speed at 8 MHz.
+
+## The Colonel's Bequest
+
+The Colonel's Bequest (version 1.000.046, SCI 0.000.631), the first Laura Bow mystery, on the same SCI-IIGS engine, from
+the DOS game's own resource files. The music and effects are the Roland MT-32 version's, on instruments made for the
+IIGS's Ensoniq sound chip; the few sounds with no MT-32 part use the AdLib version. The game's volume setting and the
+Control Panel's Sound volume are one. Saving and restoring use Apple's standard file dialogs.
+
+After the title the game asks whose fingerprint it shows, as on the PC. A wrong name shows Sierra's message, and then
+the game goes on.
+
+| Title screen | Laura's bedroom |
+| --- | --- |
+| ![The Colonel's Bequest title screen on the IIGS](ColonelsBequest/images/lb1-title.png) | ![The Colonel's Bequest on the IIGS: Laura Bow in her bedroom in Act 1](ColonelsBequest/images/lb1-bedroom.png) |
+
+**Status:** early version 0.1. The start plays, and 60 rooms have been opened and checked; the story has not been played
+through. A few rooms run a little under the PC's speed at 8 MHz.
+
 ## Minimum specs
 
 What each disk is built for. Every disk here starts and plays its opening in Cortland, with a ROM 01 and with a ROM 03. Space Quest III
@@ -234,15 +240,15 @@ has also been played on a real IIGS (ROM 01, ZipGS accelerator, 4 MB RAM).
 
 | Game | CPU | Memory | Storage |
 | --- | --- | --- | --- |
+| Space Quest III | An accelerated IIGS at 8 MHz | 1.25 MB RAM | A hard disk or 32 MB image |
+| Space Quest I enhanced | Tested at 12 MHz | Tested with 4 MB RAM | A hard disk or 32 MB image |
+| King's Quest V | Tested at 12 MHz | Tested with 4 MB RAM | A hard disk or 32 MB image |
+| King's Quest IV | An accelerated IIGS at 8 MHz | 1.25 MB RAM | A hard disk or 32 MB image |
 | Manhunter 2: San Francisco | A stock IIGS (2.8 MHz) | 512K RAM* | A hard disk or 32 MB image (CFFA, BlueSCSI, emulator) |
-| Space Quest III | An accelerated IIGS at 8 MHz | 1 MB RAM | A hard disk or 32 MB image |
-| King's Quest IV | An accelerated IIGS at 8 MHz | 1 MB RAM | A hard disk or 32 MB image |
 | King's Quest I | An accelerated IIGS at 8 MHz | 1.25 MB RAM | A hard disk or 32 MB image |
 | Police Quest 2 | An accelerated IIGS at 8 MHz | 1.25 MB RAM | A hard disk or 32 MB image |
 | Codename: Iceman | An accelerated IIGS at 8 MHz | 1.25 MB RAM | A hard disk or 32 MB image |
 | The Colonel's Bequest | An accelerated IIGS at 8 MHz | 1.25 MB RAM | A hard disk or 32 MB image |
-| Space Quest I enhanced | Tested at 12 MHz | Tested with 4 MB RAM | A hard disk or 32 MB image |
-| King's Quest V | Tested at 12 MHz | Tested with 4 MB RAM | A hard disk or 32 MB image |
 
 \* Sierra's usual minimum for its IIGS AGI games (Manhunter 2 runs on Manhunter: New York's interpreter); not
 yet checked on a real 512K machine. The SCI games run on a stock 2.8 MHz IIGS too, but slowly. The SCI1 engine for Space Quest I and King's Quest V (still in progress)

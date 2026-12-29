@@ -1,5 +1,30 @@
 # King's Quest IV (IIGS) changelog
 
+## 0.25
+
+### Engine changes (every SCI0 game gets these)
+
+- Random events, such as who turns up and when, now differ each time you start the game, as in Sierra's original; before, every start gave the same ones in the same order.
+- A new screen opens in one go: buttons that are pictures no longer show before the rest of it.
+- MT-32 music with many notes keeps steady time; it could fall behind and slow the game with it.
+- Characters meant to move slowly do: some moved up to several times too fast.
+- No white box where the pointer should be for a moment after saving or restoring.
+- No more small clicks when one sound cuts another off, or when music starts again after a sound.
+- Pausing the game stops the music and sounds, and they go on from the same place.
+- Sounds that play a set number of times tell the game when they have finished, so a scene waiting for one goes on.
+- Blocks of an old picture no longer stay on the screen when a scene draws its picture afresh.
+- A typed line ending in a plural or a word with an ending ("look at guys") is understood; leftovers of an earlier line were read after it.
+- After a long time going between busy rooms, message boxes and moving characters no longer stay behind on the picture.
+- MT-32 music and sounds are in stereo on a IIGS with a stereo card, placed left and right as on the MT-32; Sierra's IIGS music already was.
+- The game and its music stand still while the Control Panel is open, and go on together from the same place.
+- Busy scenes animate faster, and rooms change in about half the time; with enough memory a room you go back to appears almost at once.
+
+### This game only
+
+- The title music (sound 1), the introduction's music (sound 2), King Graham's hat (sound 103), Genesta and Rosella (sound 105) and the music both scenes share (sound 104) play on MT-32 instruments, 1 and 103 with their drums; the other music is still Sierra's IIGS music.
+- In the GS/OS Finder the game's folder has its own picture.
+- King's Quest IV now needs 1.25 MB of memory; 0.24 ran in 1 MB.
+
 ## 0.24
 
 - No AdLib music any more: Sierra's IIGS music, and MT-32 instruments for the three sounds it doesn't have (77, 79, 301).

@@ -1,5 +1,35 @@
 # Space Quest III (IIGS) changelog
 
+## 0.50
+
+### Engine changes (every SCI0 game gets these)
+
+- Music with many notes, as in Monolith Burger, keeps steady time; it slowed and then hurried, and the game slowed with it.
+- A new screen opens in one go: its buttons no longer show before the rest of it, as on the Mallard's computer.
+- Random events, such as who turns up and when, now differ each time you start the game, as in Sierra's original; before, every start gave the same ones in the same order, so Arnoid could seem never to come after you.
+- Characters meant to move slowly do: some moved up to several times too fast, as Roger did when the snake swallows him.
+- No white box where the pointer should be for a moment after saving or restoring.
+
+### This game only
+
+- Typing "look at pods" or "look at overhang" on Phleebhut now describes them. Because of a mistake in Sierra's game, it said it didn't understand.
+- Space Quest III needs 1.25 MB of memory; 0.40 already did, though it was listed as 1 MB.
+- A pod eating Roger (sound 82) has its rising hiss before the gulp, which was missing, and is no longer too loud.
+- Fester's shop: his speech bubble says "(Press a key)" and any key closes it; before, only Return did.
+- Arnoid outside the shop: his speeches say "(Press a key)" and any key moves on; before, only Return did. They still move on by themselves.
+- Fester's shop: the point of his speech bubble comes and goes with the bubble; it lingered after it.
+- The MT-32 music has its drums, which were missing: thirteen pieces redone, each drum recorded from the MT-32 and matched to it in tone and loudness.
+  - Title (1), junk freighter (11), big feet (13), ScumSoft's hallway (14), Monolith Burger (16), star map (25), sounds 80 and 86, the Mallard's flight at the end (93), Sierra's offices (99), end credits (81).
+  - Two sounds that are drums alone play as on the MT-32 instead of AdLib: the hollow under the chute (60) and one in the Mallard's flight at the end (94).
+- The wind on Phleebhut plays on every outdoor screen but the snake's, also after Arnoid; in Sierra's game it stayed silent there.
+- The snake on Phleebhut (sound 37) no longer echoes, and it rattles as on the MT-32.
+- Phleebhut's wind (sound 22) is smoother, no longer drops out on the right, and no longer drowns the other sounds.
+- The snake eating Roger (sound 89) has its grab at the bite, which was missing, and its full gulp.
+- One effect on Phleebhut (97) takes less sound memory.
+- The lightning by the ship (sounds 31, 32) is closer to the MT-32: no false hiss or clicks, and both are equally loud.
+- The tractor beam in the opening (sound 87) is no longer far louder than the sounds around it.
+- The sounds just after it (64, 65, 66) are a little louder.
+
 ## 0.40
 
 ### Engine changes (every SCI0 game gets these)
