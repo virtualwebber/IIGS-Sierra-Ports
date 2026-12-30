@@ -1,5 +1,20 @@
 # Space Quest III (IIGS) changelog
 
+## 0.60
+
+### Engine changes (SCI-IIGS engine 0.53; every SCI0 game gets these)
+
+- MT-32 music with smooth fades no longer clicks in fast passages when the machine falls behind (heard at about 10 MHz with a stereo card).
+
+### This game only
+
+- The light speed sound no longer clicks as it starts.
+- On the star map, "SCANNING SECTOR" no longer stays on the screen under other messages when Resume Scan is chosen quickly (a fault in the original game).
+- Sound 46 plays as intended with the MT-32 music: most of its changing tones were missing from the game's data.
+- With the AdLib music, sounds 89 (the snake eating Roger, now Sierra's digital recording) and 97 play again: they were silent.
+- The AdLib music for a slow IIGS is made again, closer to the DOS version and lighter on the machine.
+- The music on Ortega (sound 71) no longer crackles: high tones the MT-32 doesn't play are nearly gone, notes play in one piece and fade out instead of being cut off, and the rumble no longer clips in stereo.
+
 ## 0.51
 
 ### Engine changes (SCI-IIGS engine 0.52; every SCI0 game gets these)

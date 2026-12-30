@@ -30,7 +30,7 @@ How it was measured, and what was found: [How Cortland's sound was matched to a 
 
 | Game | Version | How far it plays | Music |
 | --- | --- | --- | --- |
-| [Space Quest III](#space-quest-iii) (1989) | [0.51](SpaceQuest3/CHANGELOG.md) | Start to finish | MT-32; AdLib on slow machines |
+| [Space Quest III](#space-quest-iii) (1989) | [0.60](SpaceQuest3/CHANGELOG.md) | Start to finish | MT-32; AdLib on slow machines |
 | [King's Quest IV](#kings-quest-iv) (1988) | [0.26](KingsQuest4/CHANGELOG.md) | Start to finish | Sierra's IIGS music; MT-32 in the opening |
 | [Manhunter 2: San Francisco](#manhunter-2-san-francisco) (1989) | [0.21](ManHunter2/CHANGELOG.md) | Start to finish | PC music converted for the IIGS, with some of Manhunter: New York's own IIGS sounds |
 | [Police Quest 2](#police-quest-2) (1988) | [0.2](PoliceQuest2/CHANGELOG.md) | Start to finish | MT-32 |
