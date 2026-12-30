@@ -100,7 +100,11 @@ Space Quest III (from version 0.51) and King's Quest IV (from 0.26) play a light
 | King's Quest IV | Sierra's IIGS music, with the MT-32 in the opening | **Sierra's IIGS music** throughout; MT-32 only for the few sounds it lacks |
 
 - **It is automatic.** The game measures the machine's speed as it starts, and picks the music.
-- **You can change it.** The Sound menu shows which music is playing, and lets you switch.
+- **You can change it.** The Sound menu shows which music is playing, and lets you switch. The tick marks the one in use:
+
+<img src="SpaceQuest3/images/sq3-sound-menu.png" width="640" alt="Space Quest III's Sound menu, with a tick at MT-32 Music and AdLib Music below it">
+
+In King's Quest IV, the second choice is Apple IIGS Music.
 
 The other games play the same music at every speed: MT-32 music, or AdLib in King's Quest I.
 
@@ -157,9 +161,9 @@ Once he finds a way out, he learns that the Two Guys from Andromeda, his favouri
 The first game on SCI-IIGS, and the most complete. It has Sierra's picture transitions, the MT-32 music and effects for the whole game, and nine of
 Sierra's own digital recordings.
 
-| The scanner | Roger in the junk bay |
+| World O' Wonders on Phleebhut | Roger in the junk bay |
 | --- | --- |
-| ![Space Quest III: the scanner scene](SpaceQuest3/images/sq3-scanner.png) | ![Space Quest III: the escape pod in the junk bay](SpaceQuest3/images/sq3-junkbay.png) |
+| ![Space Quest III: Roger outside World O' Wonders on the planet Phleebhut](SpaceQuest3/images/sq3-phleebhut.png) | ![Space Quest III: the escape pod in the junk bay](SpaceQuest3/images/sq3-junkbay.png) |
 
 ### King's Quest IV
 
