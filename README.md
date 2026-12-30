@@ -271,12 +271,14 @@ Quest for the Crown, Sierra's 1990 remake, on SCI-IIGS. It starts, and typed com
 
 ## Reporting a problem
 
+**Please only raise issues for version 1.0 or later of a game.** Earlier versions are still being worked on.
+
 Please [open an issue on GitHub](https://github.com/virtualwebber/IIGS-Sierra-Ports/issues/new) in this repository. You need a free GitHub account. Have a look at the
 [issues already there](https://github.com/virtualwebber/IIGS-Sierra-Ports/issues) first: if yours is listed, add what you know to it.
 
 It helps to say:
 
-- **The game and its version**, for example Space Quest III 0.51.
+- **The game and its version**, for example Space Quest III 1.0.
 - **Where you were**, what you did or typed just before, and what happened. If you can make it happen again, say how.
 - **Your machine:** a real IIGS (ROM version, memory, accelerator and its speed, hard-disk card) or an emulator (which one, and its speed and memory settings).
 - **A picture of the screen**, if something looks wrong or an error is shown.
