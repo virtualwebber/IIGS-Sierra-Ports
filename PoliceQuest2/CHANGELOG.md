@@ -2,7 +2,7 @@
 
 ## 0.2
 
-### Engine changes (every SCI0 game gets these)
+### Engine changes (SCI-IIGS engine 0.51; every SCI0 game gets these)
 
 - Message boxes are where Sierra's original has them; they were 10 lines too low.
 - Random events now differ each time you start the game, as in Sierra's original.

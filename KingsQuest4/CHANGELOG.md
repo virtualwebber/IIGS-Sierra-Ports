@@ -1,8 +1,22 @@
 # King's Quest IV (IIGS) changelog
 
+## 0.26
+
+### Engine changes (SCI-IIGS engine 0.52; every SCI0 game gets these)
+
+- On a slow machine (a IIGS without an accelerator) a game that has lighter music plays that from the start.
+- The Sound menu has the two kinds of music, with a tick at the one in use; you can change it at any time, also in a saved game from an earlier version.
+- MT-32 music takes about 30% less of the processor's time and sounds the same, so the game runs more smoothly on slower machines.
+- After restoring a game, all the words that room knows are understood at once; before, some only after leaving the room and coming back.
+
+### This game only
+
+- The lighter music is Sierra's own IIGS music, now for the opening too; the MT-32 plays only the few sounds that version lacks.
+- The disk image is 8 MB; it was 32 MB.
+
 ## 0.25
 
-### Engine changes (every SCI0 game gets these)
+### Engine changes (SCI-IIGS engine 0.50; every SCI0 game gets these)
 
 - Random events, such as who turns up and when, now differ each time you start the game, as in Sierra's original; before, every start gave the same ones in the same order.
 - A new screen opens in one go: buttons that are pictures no longer show before the rest of it.

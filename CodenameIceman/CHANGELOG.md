@@ -2,7 +2,7 @@
 
 ## 0.2
 
-### Engine changes (every SCI0 game gets these)
+### Engine changes (SCI-IIGS engine 0.51; every SCI0 game gets these)
 
 - After restoring a game, all the words that room knows are understood at once; before, some only after leaving the room and coming back.
 - Saving and restoring keep working in a long game; from the submarine on, their boxes could stop opening.

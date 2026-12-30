@@ -1,8 +1,24 @@
 # Space Quest III (IIGS) changelog
 
+## 0.51
+
+### Engine changes (SCI-IIGS engine 0.52; every SCI0 game gets these)
+
+- On a slow machine (a IIGS without an accelerator) a game that has lighter music plays that from the start.
+- The Sound menu has the two kinds of music, with a tick at the one in use; you can change it at any time, also in a saved game from an earlier version.
+- MT-32 music takes about 30% less of the processor's time and sounds the same, so the game runs more smoothly on slower machines.
+- After restoring a game, all the words that room knows are understood at once; before, some only after leaving the room and coming back.
+
+### This game only
+
+- The lighter music is Sierra's AdLib music. At 2.8 MHz the opening, from the logo to the junk bay, takes just under 4 minutes; it took 5.
+- With the AdLib music, seven sounds are silent (0, 30, 31, 32, 71, 82, 89), as on a PC with an AdLib card: Sierra made no AdLib version of them.
+- On a slow machine the Sierra logo spells itself out letter by letter, as on a fast one; before, it appeared at once.
+- The disk image is 12 MB; it was 32 MB.
+
 ## 0.50
 
-### Engine changes (every SCI0 game gets these)
+### Engine changes (SCI-IIGS engine 0.50; every SCI0 game gets these)
 
 - Music with many notes, as in Monolith Burger, keeps steady time; it slowed and then hurried, and the game slowed with it.
 - A new screen opens in one go: its buttons no longer show before the rest of it, as on the Mallard's computer.
