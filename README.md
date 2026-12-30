@@ -30,17 +30,19 @@ How it was measured, and what was found: [How Cortland's sound was matched to a 
 
 | Game | Version | How far it plays | Music |
 | --- | --- | --- | --- |
-| [Space Quest III](#space-quest-iii) (1989) | [0.51](SpaceQuest3) | Start to finish | MT-32; AdLib on slow machines |
-| [King's Quest IV](#kings-quest-iv) (1988) | [0.26](KingsQuest4) | Start to finish | Sierra's IIGS music; MT-32 in the opening |
-| [Manhunter 2: San Francisco](#manhunter-2-san-francisco) (1989) | [0.21](ManHunter2) | Start to finish | PC music converted for the IIGS |
-| [Police Quest 2](#police-quest-2) (1988) | [0.2](PoliceQuest2) | Start to finish | MT-32 |
-| [Codename: Iceman](#codename-iceman) (1989) | [0.2](CodenameIceman) | Start to finish | MT-32 |
-| [Space Quest I, VGA remake](#space-quest-i-vga-remake) (1991) | [0.3](SpaceQuest1Enhanced) | The intro and first rooms; the rest is untested | MT-32 |
-| [King's Quest V](#kings-quest-v) (1990) | [0.3](KingsQuest5) | The intro and first scenes; the rest is untested | MT-32 |
-| [The Colonel's Bequest](#the-colonels-bequest) (1989) | [0.1](ColonelsBequest) | The start; the rest is untested | MT-32 |
-| [King's Quest I, SCI remake](#kings-quest-i-sci-remake) (1990) | [0.2](KingsQuest1) | The start; the rest is untested | AdLib, for now |
+| [Space Quest III](#space-quest-iii) (1989) | [0.51](SpaceQuest3/CHANGELOG.md) | Start to finish | MT-32; AdLib on slow machines |
+| [King's Quest IV](#kings-quest-iv) (1988) | [0.26](KingsQuest4/CHANGELOG.md) | Start to finish | Sierra's IIGS music; MT-32 in the opening |
+| [Manhunter 2: San Francisco](#manhunter-2-san-francisco) (1989) | [0.21](ManHunter2/CHANGELOG.md) | Start to finish | PC music converted for the IIGS, with some of Manhunter: New York's own IIGS sounds |
+| [Police Quest 2](#police-quest-2) (1988) | [0.2](PoliceQuest2/CHANGELOG.md) | Start to finish | MT-32 |
+| [Codename: Iceman](#codename-iceman) (1989) | [0.2](CodenameIceman/CHANGELOG.md) | Start to finish | MT-32 |
+| [Space Quest I, VGA remake](#space-quest-i-vga-remake) (1991) | [0.3](SpaceQuest1Enhanced/CHANGELOG.md) | The intro and first rooms; the rest is untested | MT-32 |
+| [King's Quest V](#kings-quest-v) (1990) | [0.3](KingsQuest5/CHANGELOG.md) | The intro and first scenes; the rest is untested | MT-32 |
+| [The Colonel's Bequest](#the-colonels-bequest) (1989) | [0.1](ColonelsBequest/CHANGELOG.md) | The start; the rest is untested | MT-32 |
+| [King's Quest I, SCI remake](#kings-quest-i-sci-remake) (1990) | [0.2](KingsQuest1/CHANGELOG.md) | The start; the rest is untested | AdLib, for now |
 
-- The version links to the game's folder, with the disk image, the changelog and pictures.
+- The version links to the game's changelog. The disk images are in the game folders: [Space Quest III](SpaceQuest3), [King's Quest IV](KingsQuest4),
+  [Manhunter 2](ManHunter2), [Police Quest 2](PoliceQuest2), [Codename: Iceman](CodenameIceman), [Space Quest I](SpaceQuest1Enhanced),
+  [King's Quest V](KingsQuest5), [The Colonel's Bequest](ColonelsBequest) and [King's Quest I](KingsQuest1).
 - **Start to finish** means that a script played the whole game, from the opening to the ending, in an emulator.
 - **MT-32** means the music written for the Roland MT-32, converted to the IIGS's own sound chip. You don't need an MT-32.
 - With a stereo card, the MT-32 music plays in stereo.
@@ -102,7 +104,9 @@ Space Quest III (from version 0.51) and King's Quest IV (from 0.26) play a light
 - **It is automatic.** The game measures the machine's speed as it starts, and picks the music.
 - **You can change it.** The Sound menu shows which music is playing, and lets you switch. The tick marks the one in use:
 
-<img src="SpaceQuest3/images/sq3-sound-menu.png" width="640" alt="Space Quest III's Sound menu, with a tick at MT-32 Music and AdLib Music below it">
+<p align="center">
+  <img src="SpaceQuest3/images/sq3-sound-menu.png" width="640" alt="Space Quest III's Sound menu, with a tick at MT-32 Music and AdLib Music below it">
+</p>
 
 In King's Quest IV, the second choice is Apple IIGS Music.
 
