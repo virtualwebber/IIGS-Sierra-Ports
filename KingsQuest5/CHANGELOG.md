@@ -1,5 +1,23 @@
 # King's Quest V (IIGS) changelog
 
+## 0.4
+
+### Engine changes (every SCI1 game gets these)
+
+- A long sitting no longer runs out of memory: characters' pictures not used for a while make room for new ones.
+- Saving with a full disk no longer destroys the saved game of that name: the old one stays until the new one is whole.
+- A saved game cut off by a full disk is refused with a message; restoring one stopped the game.
+- Restoring many times no longer fills the memory kept for pieces of picture, which stopped the game with an error.
+- After a quarter of an hour of play a character could leave a ghost behind, or lose its background.
+- Jumps to the side go to the side and land; they went straight up and never ended.
+- No white box where the pointer should be for a moment after saving or restoring.
+- Pieces of an old picture can no longer be put back on a new one.
+
+### This game only
+
+- The labyrinth has its own colours; its walls were green with black specks.
+- In the GS/OS Finder the game's folder has its own picture.
+
 ## 0.3
 
 - Music and sound effects in every room, close to a Roland MT-32, played by the IIGS's own sound chip. Version 0.2 had them only in the intro and the first room.

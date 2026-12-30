@@ -1,5 +1,26 @@
 # Space Quest I enhanced (IIGS) changelog
 
+## 0.4
+
+### Engine changes (every SCI1 game gets these)
+
+- A long sitting no longer runs out of memory: characters' pictures not used for a while make room for new ones.
+- Saving with a full disk no longer destroys the saved game of that name: the old one stays until the new one is whole.
+- A saved game cut off by a full disk is refused with a message; restoring one stopped the game.
+- Restoring many times no longer fills the memory kept for pieces of picture, which stopped the game with an error.
+- After a quarter of an hour of play a character could leave a ghost behind, or lose its background.
+- Jumps to the side go to the side and land; they went straight up and never ended (Space Quest I: the opened trunk on the Deltaur).
+- No white box where the pointer should be for a moment after saving or restoring.
+- Pieces of an old picture can no longer be put back on a new one. (Seen in King's Quest V.)
+- A long game no longer runs out of room for the pieces of picture saved under characters, which would have stopped it with an error.
+- Stereo on a real IIGS: notes heard on both sides are as loud as they should be; they were too quiet, and soft ones nearly lost a side.
+- Quitting stops every sound interrupt first, so none is left over for the next program.
+
+### This game only
+
+- In the GS/OS Finder the game's folder has its own picture.
+- Music keeps its soft and loud passages; it played too loud and flat.
+
 ## 0.3
 
 - The game and its music stand still while the Control Panel is open, and go on together from the same place.

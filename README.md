@@ -35,10 +35,10 @@ How it was measured, and what was found: [How Cortland's sound was matched to a 
 | [Manhunter 2: San Francisco](#manhunter-2-san-francisco) (1989) | [0.21](ManHunter2/CHANGELOG.md) | Start to finish | PC music converted for the IIGS, with some of Manhunter: New York's own IIGS sounds |
 | [Police Quest 2](#police-quest-2) (1988) | [0.2](PoliceQuest2/CHANGELOG.md) | Start to finish | MT-32 |
 | [Codename: Iceman](#codename-iceman) (1989) | [0.2](CodenameIceman/CHANGELOG.md) | Start to finish | MT-32 |
-| [Space Quest I, VGA remake](#space-quest-i-vga-remake) (1991) | [0.3](SpaceQuest1Enhanced/CHANGELOG.md) | The intro and first rooms; the rest is untested | MT-32 |
-| [King's Quest V](#kings-quest-v) (1990) | [0.3](KingsQuest5/CHANGELOG.md) | The intro and first scenes; the rest is untested | MT-32 |
-| [The Colonel's Bequest](#the-colonels-bequest) (1989) | [0.1](ColonelsBequest/CHANGELOG.md) | The start; the rest is untested | MT-32 |
-| [King's Quest I, SCI remake](#kings-quest-i-sci-remake) (1990) | [0.2](KingsQuest1/CHANGELOG.md) | The start; the rest is untested | AdLib, for now |
+| [Space Quest I, VGA remake](#space-quest-i-vga-remake) (1991) | [0.4](SpaceQuest1Enhanced/CHANGELOG.md) | Start to finish | MT-32 |
+| [King's Quest V](#kings-quest-v) (1990) | [0.4](KingsQuest5/CHANGELOG.md) | Start to finish | MT-32 |
+| [The Colonel's Bequest](#the-colonels-bequest) (1989) | [0.2](ColonelsBequest/CHANGELOG.md) | Start to finish | MT-32 |
+| [King's Quest I, SCI remake](#kings-quest-i-sci-remake) (1990) | [0.2](KingsQuest1/CHANGELOG.md) | Part of the way; it can freeze | AdLib, for now |
 
 - The version links to the game's changelog. The disk images are in the game folders: [Space Quest III](SpaceQuest3), [King's Quest IV](KingsQuest4),
   [Manhunter 2](ManHunter2), [Police Quest 2](PoliceQuest2), [Codename: Iceman](CodenameIceman), [Space Quest I](SpaceQuest1Enhanced),
@@ -55,7 +55,7 @@ How it was measured, and what was found: [How Cortland's sound was matched to a 
 | Space Quest I, King's Quest V | 12 MHz, 4 MB of memory | The same |
 | Manhunter 2 | 2.8 MHz, 512K of memory* | The same |
 
-- **Hard disk:** every game needs one, or a card or emulator that stands in for one. The disk images are 32 MB, except Space Quest III (12 MB) and King's Quest IV (8 MB). Each one has room for saved games.
+- **Hard disk:** every game needs one, or a card or emulator that stands in for one. The disk images are 32 MB, except The Colonel's Bequest (16 MB), Space Quest III (12 MB) and King's Quest IV (8 MB). Each one has room for saved games.
 - **Speed:** a standard IIGS runs at 2.8 MHz. To reach 8 or 12 MHz it needs an accelerator card, such as a ZipGS or TransWarp GS. Most of the games also start without one, but run slowly: see [Without an accelerator](#without-an-accelerator).
 - **Memory:** the 8 MHz games don't need more than this. If there is more, they use it to keep rooms you have visited ready, so going back to them is faster.
 - **Sound:** a stereo card is optional.
@@ -112,7 +112,7 @@ In King's Quest IV, the second choice is Apple IIGS Music.
 
 The other games play the same music at every speed: MT-32 music, or AdLib in King's Quest I.
 
-These two versions also play the MT-32 music with about 30% less work for the processor, which helps at every speed. In an emulator at 2.8 MHz, Space
+These two versions, and The Colonel's Bequest from 0.2, also play the MT-32 music with about 30% less work for the processor, which helps at every speed. In an emulator at 2.8 MHz, Space
 Quest III's opening, from the Sierra logo to the junk bay, takes just under 4 minutes; with version 0.50 it took 5. At 8 MHz it takes about 3 and a half.
 
 ### Slower machines show less animation
@@ -226,7 +226,7 @@ manual. A few rooms run a little under the PC's speed at 8 MHz. Not yet played t
 Star Generator, a device powerful enough to destroy worlds. The last of the crew, Roger has to escape before the ship blows up, and then get it back.
 
 The Sarien Encounter, Sierra's 1991 remake with 256 colours, icons and the mouse, and the first game on SCI1-IIGS. Click during the intro to skip it.
-The whole game has its music and effects, but the later rooms have not been played through.
+The whole game has its music and effects, and it plays to the end. Not yet played through on a real IIGS.
 
 | The Sarien Encounter | Roger Wilco |
 | --- | --- |
@@ -241,7 +241,7 @@ Absence Makes the Heart Go Yonder!, from the floppy release, so the characters t
 click skips it.
 
 Known issues: a character right at the top of the screen has the wrong colours, colours that shimmer on the PC stay still in the later scenes, and walking is
-a little slower than on the PC at 12 MHz. The later scenes have not been played through.
+a little slower than on the PC at 12 MHz. It plays to the end, but has not been played through on a real IIGS.
 
 | Cedric the owl | Crispin's house |
 | --- | --- |
@@ -253,8 +253,7 @@ a little slower than on the PC at 12 MHz. The later scenes have not been played 
 colonel has gathered his quarrelsome relatives to tell them about his will. One by one they start to die, and Laura has the night to find out why.
 
 The first Laura Bow mystery, on SCI-IIGS. After the title it asks whose fingerprint it shows, as on the PC. A wrong name shows Sierra's message, and then the
-game goes on. The start plays, and 60 rooms have been opened and checked, but the story has not been played through. A few rooms run a little under the
-PC's speed at 8 MHz.
+game goes on. All eight acts play, to the ending. A few rooms run a little under the PC's speed at 8 MHz. Not yet played through on a real IIGS.
 
 | Title screen | Laura's bedroom |
 | --- | --- |
@@ -265,7 +264,7 @@ PC's speed at 8 MHz.
 **The story:** The kingdom of Daventry has fallen on hard times since its three magic treasures were lost: a mirror, a shield and a chest of gold. The dying King
 Edward sends his bravest knight, Sir Graham, to bring them back. If he succeeds, he will be the next king.
 
-Quest for the Crown, Sierra's 1990 remake, on SCI-IIGS. It starts, and typed commands work. Its music is the AdLib version for now.
+Quest for the Crown, Sierra's 1990 remake, on SCI-IIGS. It can't be finished yet: this version can freeze partway. Its music is the AdLib version for now.
 
 ![King's Quest I title screen on the IIGS](KingsQuest1/images/kq1-title.png)
 

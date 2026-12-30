@@ -1,5 +1,28 @@
 # The Colonel's Bequest (IIGS) changelog
 
+## 0.2
+
+### Engine changes (SCI-IIGS engine 0.53; every SCI0 game gets these)
+
+- MT-32 music with smooth fades no longer clicks in fast passages when the machine falls behind (heard at about 10 MHz with a stereo card).
+- MT-32 music takes about 30% less of the processor's time and sounds the same, so the game runs more smoothly on slower machines.
+- Random events now differ each time you start the game, as in Sierra's original.
+- MT-32 music with many notes keeps steady time; it could fall behind and slow the game with it.
+- After restoring a game, all the words that room knows are understood at once; before, some only after leaving the room and coming back.
+- Characters meant to move slowly do: some moved up to several times too fast.
+- No white box where the pointer should be for a moment after saving or restoring.
+- No more small clicks when one sound cuts another off, or when music starts again after a sound.
+- Pausing the game stops the music and sounds, and they go on from the same place.
+- Sounds that play a set number of times tell the game when they have finished, so a scene waiting for one goes on.
+- Blocks of an old picture no longer stay on the screen when a scene draws its picture afresh.
+- A typed line ending in a plural or a word with an ending ("look at guys") is understood; leftovers of an earlier line were read after it.
+- After a long time going between busy rooms, message boxes and moving characters no longer stay behind on the picture.
+- Stereo on a real IIGS: notes heard on both sides are as loud as they should be; they were too quiet, and soft ones nearly lost a side.
+
+### This game only
+
+- In the GS/OS Finder the game's folder has its own picture.
+
 ## 0.1
 
 - First version: the game on the SCI-IIGS engine, with typed commands, menus and saved games.
