@@ -27,9 +27,9 @@ The games are listed from the most complete to the least.
 | King's Quest V (1990, SCI1 VGA, floppy release) | 0.3 | In progress | The same SCI1-IIGS engine | The whole intro, through to Crispin's house, then Graham walking in the first scenes with the mouse, icon bar, inventory and saved games; MT-32 music and sound effects in the whole game, stereo with a stereo card, much faster scenes, characters in their own colours and talking faces in the message boxes; the rest of the game has not been played through | 12 MHz, 4 MB RAM (tested) | `KQ5-SCI-IIGS-v0.3.po` |
 | King's Quest IV (1988, SCI) | 0.25 | In progress | The same SCI-IIGS engine as Space Quest III | Plays from the opening to the ending (checked with a scripted playthrough in an emulator), with the opening's music on MT-32 instruments and the rest from Sierra's own IIGS version; inventory items have descriptions, and skin and brown no longer clash; no longer stops when Lolotte's goons appear; faster animation when several characters move | 8 MHz, 1.25 MB RAM, hard disk | `KQ4-SCI-IIGS-v0.25.po` |
 | Manhunter 2: San Francisco (1989, AGI) | 0.21 | In progress | The DOS game data runs on Sierra's own IIGS AGI interpreter from Manhunter: New York | Plays from the opening to the ending (checked with a scripted playthrough in an emulator); the last puzzle, where one place could not be selected, is fixed. The PC sound is converted to IIGS music, with some of New York's own IIGS sound effects, and the menus show the IIGS keys | Stock IIGS (2.8 MHz), 512K RAM*, hard disk | `ManHunter2-SF-IIGS-v0.21.po` |
+| Police Quest 2: The Vengeance (1988, SCI) | 0.2 | In progress | The same SCI-IIGS engine as Space Quest III | Plays from the opening to the ending (checked with a scripted playthrough in an emulator), with walking, typed commands, menus and saved games; MT-32 music and effects; 0.1 could not be finished | 8 MHz, 1.25 MB RAM, hard disk | `PQ2-SCI-IIGS-v0.2.po` |
+| Codename: Iceman (1989, SCI) | 0.2 | In progress | The same SCI-IIGS engine | Plays from the opening to the ending (checked with a scripted playthrough in an emulator), the submarine voyage included, with walking, typed commands, menus and saved games; MT-32 music and effects; 0.1 could not be finished | 8 MHz, 1.25 MB RAM, hard disk | `ICE-SCI-IIGS-v0.2.po` |
 | King's Quest I (1990, SCI remake) | 0.2 | In progress | The same SCI-IIGS engine as Space Quest III | Boots to its title screen and starts the game; typed commands work again (0.1 understood none); the music is AdLib based for the moment | 8 MHz, 1.25 MB RAM, hard disk | `KQ1-SCI-IIGS-v0.2.po` |
-| Police Quest 2: The Vengeance (1988, SCI) | 0.1 | In progress | The same SCI-IIGS engine as Space Quest III | The title, the photo check, then Sonny Bonds at the Lytton police station, with walking, typed commands, menus and saved games; MT-32 music and effects; the story has not been played through | 8 MHz, 1.25 MB RAM, hard disk | `PQ2-SCI-IIGS-v0.1.po` |
-| Codename: Iceman (1989, SCI) | 0.1 | In progress | The same SCI-IIGS engine | The title and the opening story, then Commander Westland on the beach in Tahiti, with walking, typed commands, menus and saved games; MT-32 music and effects; the story has not been played through | 8 MHz, 1.25 MB RAM, hard disk | `ICE-SCI-IIGS-v0.1.po` |
 | The Colonel's Bequest (1989, SCI) | 0.1 | In progress | The same SCI-IIGS engine | The title, the fingerprint check, then Laura Bow in her bedroom as Act 1 begins, with walking, typed commands, menus and saved games; MT-32 music and effects; the story has not been played through | 8 MHz, 1.25 MB RAM, hard disk | `LB1-SCI-IIGS-v0.1.po` |
 
 Each game has its own folder: [SpaceQuest3](SpaceQuest3), [SpaceQuest1Enhanced](SpaceQuest1Enhanced), [KingsQuest5](KingsQuest5),
@@ -206,8 +206,8 @@ message, and then the game goes on.
 | --- | --- |
 | ![Police Quest 2 title screen on the IIGS](PoliceQuest2/images/pq2-title.png) | ![Police Quest 2 on the IIGS: Sonny Bonds outside the Lytton police station](PoliceQuest2/images/pq2-station.png) |
 
-**Status:** early version 0.1. The start plays, and 71 rooms have been opened and looked at; the story has not been
-played through.
+**Status:** version 0.2. The game plays from the opening to the ending, checked with a scripted playthrough in an
+emulator; 0.1 could not be finished. It has not been played through on a real IIGS yet.
 
 ## Codename: Iceman
 
@@ -219,8 +219,9 @@ file dialogs. As on the PC, the submarine's coded messages need the code words f
 | --- | --- |
 | ![Codename: Iceman title screen on the IIGS](CodenameIceman/images/ice-title.png) | ![Codename: Iceman on the IIGS: Commander Westland on the beach in Tahiti](CodenameIceman/images/ice-beach.png) |
 
-**Status:** early version 0.1. The start plays, and 81 rooms have been opened and checked; the story, the submarine's
-voyage included, has not been played through. A few rooms run a little under the PC's speed at 8 MHz.
+**Status:** version 0.2. The game plays from the opening to the ending, the submarine's voyage included, checked with a
+scripted playthrough in an emulator; 0.1 could not be finished. It has not been played through on a real IIGS yet. A few
+rooms run a little under the PC's speed at 8 MHz.
 
 ## The Colonel's Bequest
 
