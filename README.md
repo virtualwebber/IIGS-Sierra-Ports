@@ -23,10 +23,10 @@ emulator and expect much the same from a real machine.
 
 How it was measured, and what was found: [How Cortland's sound was matched to a real Apple IIGS](https://github.com/virtualwebber/Cortland-Emulator/blob/main/SoundAccuracy.md).
 
-[The games](#the-games) · [What you need](#what-you-need) · [Running a disk](#running-a-disk) · [Without an accelerator](#without-an-accelerator) · [How it was done](#how-it-was-done) · [About each game](#about-each-game) ·
+[In-progress games](#in-progress-games) · [What you need](#what-you-need) · [Running a disk](#running-a-disk) · [Without an accelerator](#without-an-accelerator) · [How it was done](#how-it-was-done) · [About each game](#about-each-game) ·
 [Reporting a problem](#reporting-a-problem) · [Credits](#credits) · [Legal](#legal)
 
-## The games
+## In-progress games
 
 | Game | Version | How far it plays | Music |
 | --- | --- | --- | --- |
