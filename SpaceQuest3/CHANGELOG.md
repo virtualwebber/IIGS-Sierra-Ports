@@ -1,5 +1,23 @@
 # Space Quest III (IIGS) changelog
 
+## 1.0
+
+### Engine changes (SCI-IIGS engine 1.0; every SCI0 game gets these)
+
+- Shorter pauses when a long piece of MT-32 music starts: it is read from the disk beforehand, a little at a time. Most noticeable on the way into the black hole.
+- Shorter pauses when MT-32 sounds follow each other quickly: the sound chip keeps several at once. Most noticeable when firing in the space battle.
+- Choosing AdLib in the Sound menu no longer can freeze a real IIGS (seen in the junkyard at the start).
+- AdLib music: drums and other short notes die away at the right moment, as on a PC's sound card; before, they rang on slightly too long.
+
+### This game only
+
+- Reworked the controls for the final space battle: the mouse moves the cross-hairs and its button fires. The direction keys and the space bar still work. The help text and the label under the FIRE button are updated to match.
+- The music of the flight home ends by itself in the scene at Sierra's building; it used to start again and be cut off as the ship landed.
+- The music at Sierra's building (MT-32) is in tune: the melody holds steady and the bass is no longer flat (sound 99).
+- The ScumSoft offices have their background sound of typing with the MT-32 music; it was missing (sounds 102 and 103).
+- The AdLib music is closer to the DOS version again: drums have their thump, their first click is as short as the PC's, and held notes buzz less.
+- With the AdLib music, every sound that has a digital recording by Sierra now plays it (12 more: 33, 39, 44, 55, 65, 67, 74, 79, 80, 95, 96 and 97).
+
 ## 0.60
 
 ### Engine changes (SCI-IIGS engine 0.53; every SCI0 game gets these)

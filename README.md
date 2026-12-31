@@ -9,7 +9,7 @@ Manhunter 2, runs on Sierra's own IIGS interpreter.
 | --- | --- | --- |
 | ![Space Quest III title screen on the IIGS](SpaceQuest3/images/sq3-title.png) | ![King's Quest IV title screen on the IIGS](KingsQuest4/images/kq4-title.png) | ![King's Quest V title screen on the IIGS](KingsQuest5/images/kq5-title.png) |
 
-**These are works in progress.** The music and sound effects are still being adjusted.
+**Space Quest III is finished: version 1.0 is the first full release.** The other games are works in progress, and their music and sound effects are still being adjusted.
 Found a problem? [Please report it](#reporting-a-problem).
 
 **Roland MT-32 music on the IIGS.** Sierra composed much of this music for the Roland MT-32, an expensive add-on synthesizer that few players had.
@@ -23,14 +23,19 @@ emulator and expect much the same from a real machine.
 
 How it was measured, and what was found: [How Cortland's sound was matched to a real Apple IIGS](https://github.com/virtualwebber/Cortland-Emulator/blob/main/SoundAccuracy.md).
 
-[In-progress games](#in-progress-games) · [What you need](#what-you-need) · [Running a disk](#running-a-disk) · [Without an accelerator](#without-an-accelerator) · [How it was done](#how-it-was-done) · [About each game](#about-each-game) ·
+[Completed games](#completed-games) · [In-progress games](#in-progress-games) · [What you need](#what-you-need) · [Running a disk](#running-a-disk) · [Without an accelerator](#without-an-accelerator) · [How it was done](#how-it-was-done) · [About each game](#about-each-game) ·
 [Reporting a problem](#reporting-a-problem) · [Credits](#credits) · [Legal](#legal)
+
+## Completed games
+
+| Game | Version | How far it plays | Music |
+| --- | --- | --- | --- |
+| [Space Quest III](#space-quest-iii) (1989) | [1.0](SpaceQuest3/CHANGELOG.md) | Start to finish | MT-32; AdLib on slow machines |
 
 ## In-progress games
 
 | Game | Version | How far it plays | Music |
 | --- | --- | --- | --- |
-| [Space Quest III](#space-quest-iii) (1989) | [0.60](SpaceQuest3/CHANGELOG.md) | Start to finish | MT-32; AdLib on slow machines |
 | [King's Quest IV](#kings-quest-iv) (1988) | [0.26](KingsQuest4/CHANGELOG.md) | Start to finish | Sierra's IIGS music; MT-32 in the opening |
 | [Manhunter 2: San Francisco](#manhunter-2-san-francisco) (1989) | [0.21](ManHunter2/CHANGELOG.md) | Start to finish | PC music converted for the IIGS, with some of Manhunter: New York's own IIGS sounds |
 | [Police Quest 2](#police-quest-2) (1988) | [0.2](PoliceQuest2/CHANGELOG.md) | Start to finish | MT-32 |
@@ -162,8 +167,10 @@ What changed in each version is in the `CHANGELOG.md` in the game's folder.
 **The story:** Roger Wilco, space janitor and accidental hero, is drifting in his escape pod when a robot garbage freighter scoops him up with the rest of the junk.
 Once he finds a way out, he learns that the Two Guys from Andromeda, his favourite game designers, are being held by the software pirates of ScumSoft, and sets off to rescue them.
 
-The first game on SCI-IIGS, and the most complete. It has Sierra's picture transitions, the MT-32 music and effects for the whole game, and nine of
-Sierra's own digital recordings.
+The first game on SCI-IIGS, and the first to be finished. It has Sierra's picture transitions, the MT-32 music and effects for the whole game, and nine of
+Sierra's own digital recordings; with the AdLib music, more of them play.
+
+One thing goes beyond the PC version: in the final space battle the mouse moves the cross-hairs and its button fires. The keys still work as well.
 
 | World O' Wonders on Phleebhut | Roger in the junk bay |
 | --- | --- |
