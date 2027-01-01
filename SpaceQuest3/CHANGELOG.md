@@ -1,5 +1,12 @@
 # Space Quest III (IIGS) changelog
 
+## 1.01
+
+### Engine changes (SCI-IIGS engine 1.01; every SCI0 game gets these)
+
+- New screens appear sooner: their pictures are drawn beforehand and kept on the disk.
+- Quit is now Option-Z, as in Sierra's own IIGS games (it was Ctrl-Q); the menu shows it.
+
 ## 1.0
 
 ### Engine changes (SCI-IIGS engine 1.0; every SCI0 game gets these)

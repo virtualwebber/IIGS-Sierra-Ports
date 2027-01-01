@@ -1,5 +1,22 @@
 # King's Quest IV (IIGS) changelog
 
+## 0.30
+
+### Engine changes (SCI-IIGS engine 1.01; every SCI0 game gets these)
+
+- New screens appear sooner: their pictures are drawn beforehand and kept on the disk.
+- Quit is now Option-Z, as in Sierra's own IIGS games (it was Ctrl-Q); the menu shows it.
+- Shorter pauses when effects follow each other with the MT-32 music: the sound chip keeps several sounds at once, and the next one is loaded while the game waits.
+- Shorter pauses when a long piece of MT-32 music starts: it is read from the disk beforehand, a little at a time.
+- Changing the music in the Sound menu can no longer freeze a real IIGS.
+- MT-32 music with smooth fades no longer clicks in fast passages when the machine falls behind (heard at about 10 MHz with a stereo card).
+
+### This game only
+
+- The ending can no longer stop before its last message on a slow machine.
+- On a fast IIGS more of the music and sounds play in their MT-32 versions: 5 to 30, 40, 58, 61, 69, 200 and the ending's music; a slow one still plays Sierra's IIGS music.
+- The disk image is 12 MB; it was 8 MB.
+
 ## 0.26
 
 ### Engine changes (SCI-IIGS engine 0.52; every SCI0 game gets these)

@@ -1,16 +1,19 @@
 # Sierra adventures on the Apple IIGS
 
-Nine Sierra On-Line adventure games, playing on the Apple IIGS from their original DOS game data. Sierra never released these versions for the IIGS.
+Ten Sierra On-Line adventure games, playing on the Apple IIGS from their original DOS game data. Sierra never released these versions for the IIGS.
 
-This is a personal, non-commercial fan project. Eight of the games run on new game engines, written from scratch in 65816 assembly. The ninth,
+This is a personal, non-commercial fan project. Nine of the games run on new game engines, written from scratch in 65816 assembly. The tenth,
 Manhunter 2, runs on Sierra's own IIGS interpreter.
 
-| Space Quest III | King's Quest IV | King's Quest V |
-| --- | --- | --- |
-| ![Space Quest III title screen on the IIGS](SpaceQuest3/images/sq3-title.png) | ![King's Quest IV title screen on the IIGS](KingsQuest4/images/kq4-title.png) | ![King's Quest V title screen on the IIGS](KingsQuest5/images/kq5-title.png) |
+| | | |
+| :---: | :---: | :---: |
+| ![Space Quest III title screen on the IIGS](SpaceQuest3/images/sq3-title.png)<br>**Space Quest III** | ![King's Quest IV title screen on the IIGS](KingsQuest4/images/kq4-title.png)<br>**King's Quest IV** | ![King's Quest V title screen on the IIGS](KingsQuest5/images/kq5-title.png)<br>**King's Quest V** |
+| ![Hero's Quest title screen on the IIGS](HerosQuest/images/hq1-title.png)<br>**Hero's Quest** | ![Police Quest 2 title screen on the IIGS](PoliceQuest2/images/pq2-title.png)<br>**Police Quest 2** | ![Codename: Iceman title screen on the IIGS](CodenameIceman/images/ice-title.png)<br>**Codename: Iceman** |
+| ![The Colonel's Bequest title screen on the IIGS](ColonelsBequest/images/lb1-title.png)<br>**The Colonel's Bequest** | ![King's Quest I title screen on the IIGS](KingsQuest1/images/kq1-title.png)<br>**King's Quest I** | ![Space Quest I title screen on the IIGS](SpaceQuest1Enhanced/images/sq1-demo-sarien.png)<br>**Space Quest I** |
+| ![Manhunter 2 title screen on the IIGS](ManHunter2/images/mh2-title.png)<br>**Manhunter 2** |  |  |
 
-**Space Quest III is finished: version 1.0 is the first full release.** The other games are works in progress, and their music and sound effects are still being adjusted.
-Found a problem? [Please report it](#reporting-a-problem).
+**Space Quest III is finished.** The other games are works in progress, and their music and sound effects are still being adjusted.
+Found a problem with a completed release? [Please report it](#reporting-a-problem).
 
 **Roland MT-32 music on the IIGS.** Sierra composed much of this music for the Roland MT-32, an expensive add-on synthesizer that few players had.
 These ports convert the MT-32 versions of the music and sound effects to play on the IIGS's own sound chip, so no MT-32 is needed. Each piece gets its
@@ -30,24 +33,25 @@ How it was measured, and what was found: [How Cortland's sound was matched to a 
 
 | Game | Version | How far it plays | Music |
 | --- | --- | --- | --- |
-| [Space Quest III](#space-quest-iii) (1989) | [1.0](SpaceQuest3/CHANGELOG.md) | Start to finish | MT-32; AdLib on slow machines |
+| [Space Quest III](#space-quest-iii) (1989) | [1.01](SpaceQuest3/CHANGELOG.md) | Start to finish | MT-32; AdLib on slow machines |
 
 ## In-progress games
 
 | Game | Version | How far it plays | Music |
 | --- | --- | --- | --- |
-| [King's Quest IV](#kings-quest-iv) (1988) | [0.26](KingsQuest4/CHANGELOG.md) | Start to finish | Sierra's IIGS music; MT-32 in the opening |
+| [King's Quest IV](#kings-quest-iv) (1988) | [0.30](KingsQuest4/CHANGELOG.md) | Start to finish | Sierra's IIGS music, and more and more of it MT-32; Sierra's on slow machines |
 | [Manhunter 2: San Francisco](#manhunter-2-san-francisco) (1989) | [0.21](ManHunter2/CHANGELOG.md) | Start to finish | PC music converted for the IIGS, with some of Manhunter: New York's own IIGS sounds |
-| [Police Quest 2](#police-quest-2) (1988) | [0.2](PoliceQuest2/CHANGELOG.md) | Start to finish | MT-32 |
-| [Codename: Iceman](#codename-iceman) (1989) | [0.2](CodenameIceman/CHANGELOG.md) | Start to finish | MT-32 |
+| [Police Quest 2](#police-quest-2) (1988) | [0.3](PoliceQuest2/CHANGELOG.md) | Start to finish | MT-32; AdLib on slow machines |
+| [Codename: Iceman](#codename-iceman) (1989) | [0.3](CodenameIceman/CHANGELOG.md) | Start to finish | MT-32; AdLib on slow machines |
 | [Space Quest I, VGA remake](#space-quest-i-vga-remake) (1991) | [0.4](SpaceQuest1Enhanced/CHANGELOG.md) | Start to finish | MT-32 |
 | [King's Quest V](#kings-quest-v) (1990) | [0.4](KingsQuest5/CHANGELOG.md) | Start to finish | MT-32 |
-| [The Colonel's Bequest](#the-colonels-bequest) (1989) | [0.2](ColonelsBequest/CHANGELOG.md) | Start to finish | MT-32 |
+| [The Colonel's Bequest](#the-colonels-bequest) (1989) | [0.3](ColonelsBequest/CHANGELOG.md) | Start to finish | MT-32; AdLib on slow machines |
+| [Hero's Quest](#heros-quest) (1989) | [0.1](HerosQuest/CHANGELOG.md) | Start to finish | MT-32; AdLib on slow machines |
 | [King's Quest I, SCI remake](#kings-quest-i-sci-remake) (1990) | [0.2](KingsQuest1/CHANGELOG.md) | Part of the way; it can freeze | AdLib, for now |
 
 - The version links to the game's changelog. The disk images are in the game folders: [Space Quest III](SpaceQuest3), [King's Quest IV](KingsQuest4),
   [Manhunter 2](ManHunter2), [Police Quest 2](PoliceQuest2), [Codename: Iceman](CodenameIceman), [Space Quest I](SpaceQuest1Enhanced),
-  [King's Quest V](KingsQuest5), [The Colonel's Bequest](ColonelsBequest) and [King's Quest I](KingsQuest1).
+  [King's Quest V](KingsQuest5), [The Colonel's Bequest](ColonelsBequest), [Hero's Quest](HerosQuest) and [King's Quest I](KingsQuest1).
 - **Start to finish** means that a script played the whole game, from the opening to the ending, in an emulator.
 - **MT-32** means the music written for the Roland MT-32, converted to the IIGS's own sound chip. You don't need an MT-32.
 - With a stereo card, the MT-32 music plays in stereo.
@@ -56,11 +60,11 @@ How it was measured, and what was found: [How Cortland's sound was matched to a 
 
 | Game | Minimum | Recommended |
 | --- | --- | --- |
-| Space Quest III, King's Quest I, King's Quest IV, Police Quest 2, Codename: Iceman, The Colonel's Bequest | 2.8 MHz (a standard IIGS; slow), 1.25 MB of memory | 8 MHz or faster, 1.5 MB of memory |
+| Space Quest III, King's Quest I, King's Quest IV, Police Quest 2, Codename: Iceman, The Colonel's Bequest, Hero's Quest | 2.8 MHz (a standard IIGS; slow), 1.25 MB of memory | 8 MHz or faster, 1.5 MB of memory |
 | Space Quest I, King's Quest V | 12 MHz, 4 MB of memory | The same |
 | Manhunter 2 | 2.8 MHz, 512K of memory* | The same |
 
-- **Hard disk:** every game needs one, or a card or emulator that stands in for one. The disk images are 32 MB, except The Colonel's Bequest (16 MB), Space Quest III (12 MB) and King's Quest IV (8 MB). Each one has room for saved games.
+- **Hard disk:** every game needs one, or a card or emulator that stands in for one. The disk images are 32 MB, except The Colonel's Bequest, Hero's Quest and King's Quest I (16 MB), and Space Quest III, King's Quest IV, Police Quest 2 and Codename: Iceman (12 MB). Each one has room for saved games.
 - **Speed:** a standard IIGS runs at 2.8 MHz. To reach 8 or 12 MHz it needs an accelerator card, such as a ZipGS or TransWarp GS. Most of the games also start without one, but run slowly: see [Without an accelerator](#without-an-accelerator).
 - **Memory:** the 8 MHz games don't need more than this. If there is more, they use it to keep rooms you have visited ready, so going back to them is faster.
 - **Sound:** a stereo card is optional.
@@ -99,15 +103,15 @@ A standard IIGS runs at 2.8 MHz. Manhunter 2 is made for that. The other games a
 ### Slower machines get lighter music: AdLib or Sierra's own IIGS music
 
 The converted MT-32 music sounds best, but playing it takes a large share of a 2.8 MHz processor's time, and that slows the game down. So on a slow machine
-Space Quest III (from version 0.51) and King's Quest IV (from 0.26) play a lighter version of their music instead:
+the SCI-IIGS games play a lighter version of their music instead:
 
 | Game | Fast machine (about 8 MHz) | Slow machine (2.8 MHz) |
 | --- | --- | --- |
-| Space Quest III | MT-32 | **AdLib**: Sierra's music for the PC's AdLib sound card, played on the IIGS's own sound chip |
-| King's Quest IV | Sierra's IIGS music, with the MT-32 in the opening | **Sierra's IIGS music** throughout; MT-32 only for the few sounds it lacks |
+| Space Quest III, King's Quest I, Police Quest 2, Codename: Iceman, The Colonel's Bequest, Hero's Quest | MT-32 | **AdLib**: Sierra's music for the PC's AdLib sound card, played on the IIGS's own sound chip |
+| King's Quest IV | MT-32 in the opening, the ending and about a third of the other sounds so far; Sierra's IIGS music for the rest | **Sierra's IIGS music** throughout; MT-32 only for the few sounds it lacks |
 
 - **It is automatic.** The game measures the machine's speed as it starts, and picks the music.
-- **You can change it.** The Sound menu shows which music is playing, and lets you switch. The tick marks the one in use:
+- **You can change it.** The Sound menu shows which music is playing, and lets you switch.
 
 <p align="center">
   <img src="SpaceQuest3/images/sq3-sound-menu.png" width="640" alt="Space Quest III's Sound menu, with a tick at MT-32 Music and AdLib Music below it">
@@ -115,10 +119,10 @@ Space Quest III (from version 0.51) and King's Quest IV (from 0.26) play a light
 
 In King's Quest IV, the second choice is Apple IIGS Music.
 
-The other games play the same music at every speed: MT-32 music, or AdLib in King's Quest I.
+Space Quest I and King's Quest V play their MT-32 music at every speed.
 
-These two versions, and The Colonel's Bequest from 0.2, also play the MT-32 music with about 30% less work for the processor, which helps at every speed. In an emulator at 2.8 MHz, Space
-Quest III's opening, from the Sierra logo to the junk bay, takes just under 4 minutes; with version 0.50 it took 5. At 8 MHz it takes about 3 and a half.
+The SCI-IIGS games also play the MT-32 music with about 30% less work than before for the processor, which helps at every speed. In an emulator at 2.8 MHz, Space
+Quest III's opening, from the Sierra logo to the junk bay, took 5 minutes with version 0.50 and just under 4 with 0.51, the first with this change.
 
 ### Slower machines show less animation
 
@@ -137,11 +141,11 @@ the interpreter, which plays that data. With an interpreter for the IIGS, the DO
 
 | Engine | Plays | Games here |
 | --- | --- | --- |
-| SCI-IIGS | Sierra's 16-colour SCI games | Space Quest III, King's Quest I and IV, Police Quest 2, Codename: Iceman, The Colonel's Bequest |
+| SCI-IIGS | Sierra's 16-colour SCI games | Space Quest III, King's Quest I and IV, Police Quest 2, Codename: Iceman, The Colonel's Bequest, Hero's Quest |
 | SCI1-IIGS, which grew out of it | The later 256-colour games | Space Quest I, King's Quest V |
 
 - **All assembly.** SCI-IIGS is more than 40,000 lines of 65816 assembly: the scripts, drawing, typed commands, menus, music and saved games.
-- **Pictures are drawn, not stored.** A Sierra picture is a list of lines, fills and brush strokes, and the engine draws it as you enter the room.
+- **Pictures are drawn beforehand.** A Sierra picture is a list of lines, fills and brush strokes. A PC draws each one once, and the IIGS only unpacks it, so rooms open sooner.
 - **One engine, many games.** Sierra kept changing its interpreter. The engine tells the versions apart from the game's data and behaves accordingly.
 - **The slow work is done beforehand.** A PC prepares what would be too much for a IIGS, mainly the instruments for the music. For the 256-colour games
   it also works out how each room's colours fit the IIGS, which shows 16 sets of 16 colours.
@@ -181,8 +185,8 @@ One thing goes beyond the PC version: in the final space battle the mouse moves 
 **The story:** King Graham falls gravely ill, and only a magic fruit from the distant land of Tamir can save him. His daughter, Princess Rosella, goes to find it.
 She has one day to do so, and to recover the good fairy Genesta's stolen talisman from the wicked Lolotte, or she can never go home.
 
-The Perils of Rosella, in its SCI version. Sierra did release an older AGI version of this game for the IIGS, and most of the music here comes from it, played the way
-that version plays it. The opening and three other sounds use the MT-32.
+The Perils of Rosella, in its SCI version. Sierra did release an older AGI version of this game for the IIGS, with music of its own. On a slow machine you hear that
+music, played the way that version plays it. On a fast one the opening, the ending and a growing part of the rest use the MT-32 versions instead.
 
 Two things go beyond Sierra's SCI version: inventory items have descriptions, taken from Sierra's IIGS release, and skin and brown are slightly different
 shades so that they no longer clash. The copy-protection question is skipped.
@@ -266,6 +270,22 @@ game goes on. All eight acts play, to the ending. A few rooms run a little under
 | --- | --- |
 | ![The Colonel's Bequest title screen on the IIGS](ColonelsBequest/images/lb1-title.png) | ![The Colonel's Bequest: Laura Bow in her bedroom](ColonelsBequest/images/lb1-bedroom.png) |
 
+### Hero's Quest
+
+**The story:** The valley of Spielburg needs a hero. Brigands rob its roads, the Baron's son and daughter have disappeared, and the witch Baba Yaga has laid a curse on
+him. You answer the advertisement as a fighter, a magic user or a thief, and each has their own way through the game.
+
+So You Want To Be A Hero, the first game of the series later called Quest for Glory, on SCI-IIGS. Part adventure, part role-playing game: your skills grow as you use
+them, and some monsters have to be fought. At the end you can save your hero to a file, as on the PC. Not yet played through on a real IIGS.
+
+| The town of Spielburg | The healer's house |
+| --- | --- |
+| ![Hero's Quest: the shops in the town of Spielburg](HerosQuest/images/hq1-street.png) | ![Hero's Quest: the healer's house in the forest](HerosQuest/images/hq1-healer.png) |
+
+| The Frost Giant | A fight with a brigand |
+| --- | --- |
+| ![Hero's Quest: the Frost Giant in the snow](HerosQuest/images/hq1-giant.png) | ![Hero's Quest: a fight with a brigand](HerosQuest/images/hq1-fight.png) |
+
 ### King's Quest I, SCI remake
 
 **The story:** The kingdom of Daventry has fallen on hard times since its three magic treasures were lost: a mirror, a shield and a chest of gold. The dying King
@@ -284,7 +304,7 @@ Please [open an issue on GitHub](https://github.com/virtualwebber/IIGS-Sierra-Po
 
 It helps to say:
 
-- **The game and its version**, for example Space Quest III 1.0.
+- **The game and its version**, for example Space Quest III 1.01.
 - **Where you were**, what you did or typed just before, and what happened. If you can make it happen again, say how.
 - **Your machine:** a real IIGS (ROM version, memory, accelerator and its speed, hard-disk card) or an emulator (which one, and its speed and memory settings).
 - **A picture of the screen**, if something looks wrong or an error is shown.

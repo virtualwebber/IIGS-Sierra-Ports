@@ -1,5 +1,20 @@
 # The Colonel's Bequest (IIGS) changelog
 
+## 0.3
+
+### Engine changes (SCI-IIGS engine 1.01; every SCI0 game gets these)
+
+- New screens appear sooner: their pictures are drawn beforehand and kept on the disk.
+- Quit is now Option-Z, as in Sierra's own IIGS games (it was Ctrl-Q); the menu shows it.
+- Shorter pauses when effects follow each other with the MT-32 music: the sound chip keeps several sounds at once, and the next one is loaded while the game waits.
+- Shorter pauses when a long piece of MT-32 music starts: it is read from the disk beforehand, a little at a time.
+- The Sound menu has a choice of two kinds of music, MT-32 and AdLib, with a tick at the one in use; it changes while the game plays.
+- A slow IIGS (one without an accelerator) starts with the AdLib music, which leaves the game more of the machine's time.
+
+### This game only
+
+- The game has AdLib music, made to sound as the DOS version does on an AdLib card.
+
 ## 0.2
 
 ### Engine changes (SCI-IIGS engine 0.53; every SCI0 game gets these)
