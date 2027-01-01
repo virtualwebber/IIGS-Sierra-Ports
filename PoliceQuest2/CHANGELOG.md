@@ -1,6 +1,6 @@
 # Police Quest 2 (IIGS) changelog
 
-## 0.3
+## 0.3 (1 January 2027)
 
 ### Engine changes (SCI-IIGS engine 1.01; every SCI0 game gets these)
 

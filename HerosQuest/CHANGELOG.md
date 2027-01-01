@@ -1,6 +1,6 @@
 # Hero's Quest (IIGS) changelog
 
-## 0.1
+## 0.1 (1 January 2027)
 
 ### Engine changes (SCI-IIGS engine 1.01; every SCI0 game gets these)
 
@@ -34,7 +34,7 @@
 - In the GS/OS Finder the game's folder has its own picture.
 - The volume box counts from 0 to 14, as the Control Panel does.
 - The dragon's breath sounds closer to the MT-32: a roar, not a smooth tone.
-- First version, 0.1 (2026-12-27): the game on the SCI-IIGS engine, with typed commands, menus and saved games.
+- First version: the game on the SCI-IIGS engine, with typed commands, menus and saved games.
 - Saving and restoring use Apple's Standard File dialogs.
 - At the end of the game the hero can be saved to a file for the sequel, as on the PC.
 - The music and effects are the MT-32 version's, made for the IIGS; the sounds with no MT-32 part use the AdLib version.

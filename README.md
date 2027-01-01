@@ -47,7 +47,7 @@ How it was measured, and what was found: [How Cortland's sound was matched to a 
 | [King's Quest V](#kings-quest-v) (1990) | [0.4](KingsQuest5/CHANGELOG.md) | Start to finish | MT-32 |
 | [The Colonel's Bequest](#the-colonels-bequest) (1989) | [0.3](ColonelsBequest/CHANGELOG.md) | Start to finish | MT-32; AdLib on slow machines |
 | [Hero's Quest](#heros-quest) (1989) | [0.1](HerosQuest/CHANGELOG.md) | Start to finish | MT-32; AdLib on slow machines |
-| [King's Quest I, SCI remake](#kings-quest-i-sci-remake) (1990) | [0.2](KingsQuest1/CHANGELOG.md) | Part of the way; it can freeze | AdLib, for now |
+| [King's Quest I, SCI remake](#kings-quest-i-sci-remake) (1990) | [0.3](KingsQuest1/CHANGELOG.md) | Start to finish | MT-32; AdLib on slow machines |
 
 - The version links to the game's changelog. The disk images are in the game folders: [Space Quest III](SpaceQuest3), [King's Quest IV](KingsQuest4),
   [Manhunter 2](ManHunter2), [Police Quest 2](PoliceQuest2), [Codename: Iceman](CodenameIceman), [Space Quest I](SpaceQuest1Enhanced),
@@ -291,7 +291,7 @@ them, and some monsters have to be fought. At the end you can save your hero to 
 **The story:** The kingdom of Daventry has fallen on hard times since its three magic treasures were lost: a mirror, a shield and a chest of gold. The dying King
 Edward sends his bravest knight, Sir Graham, to bring them back. If he succeeds, he will be the next king.
 
-Quest for the Crown, Sierra's 1990 remake, on SCI-IIGS. It can't be finished yet: this version can freeze partway. Its music is the AdLib version for now.
+Quest for the Crown, Sierra's 1990 remake, on SCI-IIGS. It can be played from start to finish, with its MT-32 music.
 
 ![King's Quest I title screen on the IIGS](KingsQuest1/images/kq1-title.png)
 
@@ -310,7 +310,7 @@ It helps to say:
 - **A picture of the screen**, if something looks wrong or an error is shown.
 - **For a sound that is wrong:** which music was playing, and whether you were using the built-in speaker, headphones or a stereo card.
 
-A saved game from just before the problem is a great help. Please don't attach Sierra's game files, disk images of the games, or ROM files.
+A saved game from just before the problem is a great help.
 
 ## Credits
 

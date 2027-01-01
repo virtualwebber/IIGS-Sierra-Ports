@@ -1,6 +1,6 @@
 # King's Quest IV (IIGS) changelog
 
-## 0.30
+## 0.30 (1 January 2027)
 
 ### Engine changes (SCI-IIGS engine 1.01; every SCI0 game gets these)
 

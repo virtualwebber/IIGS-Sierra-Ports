@@ -1,6 +1,6 @@
 # Space Quest III (IIGS) changelog
 
-## 1.01
+## 1.01 (1 January 2027)
 
 ### Engine changes (SCI-IIGS engine 1.01; every SCI0 game gets these)
 
